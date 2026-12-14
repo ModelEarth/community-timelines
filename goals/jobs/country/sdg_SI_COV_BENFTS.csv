@@ -1,0 +1,618 @@
+place,name,date,value
+country/ABW,Aruba,2019,87
+country/ABW,Aruba,2020,87
+country/ABW,Aruba,2021,94.3
+country/AFG,Afghanistan,2019,7.5
+country/AFG,Afghanistan,2020,7.5
+country/AGO,Angola,2022,8.7
+country/AIA,Anguilla,2019,57.7
+country/AIA,Anguilla,2020,68.9
+country/ALB,Albania,2021,78.1
+country/AND,Andorra,2022,86.7
+country/ARE,United Arab Emirates,2019,3.5
+country/ARE,United Arab Emirates,2022,4.1
+country/ARG,Argentina,2015,67
+country/ARG,Argentina,2019,63.8
+country/ARG,Argentina,2021,65.9
+country/ARM,Armenia,2015,47.3
+country/ARM,Armenia,2016,47.3
+country/ARM,Armenia,2019,54.4
+country/ARM,Armenia,2020,54.4
+country/ARM,Armenia,2021,49.2
+country/ATG,Antigua and Barbuda,2020,65.4
+country/AUS,Australia,2015,82
+country/AUS,Australia,2016,82
+country/AUS,Australia,2022,94
+country/AUT,Austria,2015,98.6
+country/AUT,Austria,2016,98.6
+country/AUT,Austria,2018,100
+country/AUT,Austria,2019,98.6
+country/AUT,Austria,2022,100
+country/AZE,Azerbaijan,2015,40.3
+country/AZE,Azerbaijan,2016,40.3
+country/AZE,Azerbaijan,2019,39
+country/AZE,Azerbaijan,2023,35.2
+country/BDI,Burundi,2022,16.1
+country/BEL,Belgium,2015,100
+country/BEL,Belgium,2016,100
+country/BEL,Belgium,2018,100
+country/BEL,Belgium,2019,100
+country/BEL,Belgium,2022,100
+country/BEN,Benin,2019,7.8
+country/BEN,Benin,2020,8.4
+country/BFA,Burkina Faso,2015,7.5
+country/BFA,Burkina Faso,2016,7.5
+country/BFA,Burkina Faso,2019,9.9
+country/BFA,Burkina Faso,2020,9.9
+country/BFA,Burkina Faso,2021,9.7
+country/BGD,Bangladesh,2015,28.4
+country/BGD,Bangladesh,2016,28.4
+country/BGD,Bangladesh,2021,22
+country/BGR,Bulgaria,2015,88.3
+country/BGR,Bulgaria,2016,88.3
+country/BGR,Bulgaria,2022,82.8
+country/BHR,Bahrain,2019,75.1
+country/BHR,Bahrain,2022,86.4
+country/BHS,Bahamas,2019,49.9
+country/BHS,Bahamas,2020,49.1
+country/BIH,Bosnia and Herzegovina,2021,54.5
+country/BLR,Belarus,2019,36
+country/BLR,Belarus,2020,36
+country/BLZ,Belize,2019,37.9
+country/BLZ,Belize,2020,37.9
+country/BLZ,Belize,2021,32
+country/BMU,Bermuda,2019,80.6
+country/BMU,Bermuda,2020,80.6
+country/BMU,Bermuda,2021,80
+country/BOL,Bolivia,2015,40.8
+country/BOL,Bolivia,2019,33.5
+country/BOL,Bolivia,2021,38.4
+country/BRA,Brazil,2015,59.8
+country/BRA,Brazil,2018,74.9
+country/BRA,Brazil,2019,69.9
+country/BRA,Brazil,2020,69.9
+country/BRA,Brazil,2021,72.7
+country/BRA,Brazil,2022,71.2
+country/BRB,Barbados,2020,56.7
+country/BRN,Brunei,2019,34.1
+country/BRN,Brunei,2020,34.1
+country/BRN,Brunei,2021,36
+country/BTN,Bhutan,2019,8.8
+country/BTN,Bhutan,2020,8.8
+country/BTN,Bhutan,2021,11.9
+country/BWA,Botswana,2015,15.4
+country/BWA,Botswana,2016,15.4
+country/BWA,Botswana,2019,14.7
+country/BWA,Botswana,2020,14.7
+country/BWA,Botswana,2022,13.5
+country/CAF,Central African Republic,2019,3.5
+country/CAF,Central African Republic,2020,3.5
+country/CAN,Canada,2015,99.8
+country/CAN,Canada,2018,100
+country/CAN,Canada,2022,95.6
+country/CHE,Switzerland,2015,92.7
+country/CHE,Switzerland,2016,92.7
+country/CHE,Switzerland,2018,96.6
+country/CHE,Switzerland,2019,92.7
+country/CHE,Switzerland,2021,100
+country/CHL,Chile,2015,69.2
+country/CHL,Chile,2017,69.2
+country/CHL,Chile,2018,70.2
+country/CHL,Chile,2019,70.2
+country/CHL,Chile,2022,75.3
+country/CHN,China,2015,63
+country/CHN,China,2016,63
+country/CHN,China,2017,67.4
+country/CHN,China,2019,70.8
+country/CHN,China,2020,70.8
+country/CHN,China,2021,75.6
+country/CIV,Côte d'Ivoire,2022,12.1
+country/CMR,Cameroon,2015,8.7
+country/CMR,Cameroon,2016,8.7
+country/CMR,Cameroon,2019,7.1
+country/CMR,Cameroon,2020,10.3
+country/CMR,Cameroon,2022,10
+country/COD,Congo [DRC],2021,6.3
+country/COD,Congo [DRC],2022,5.2
+country/COK,Cook Islands,2019,86.3
+country/COK,Cook Islands,2022,100
+country/COL,Colombia,2015,40.8
+country/COL,Colombia,2019,52.5
+country/COL,Colombia,2021,49.7
+country/COL,Colombia,2022,54.3
+country/COM,Comoros,2022,3.1
+country/CPV,Cape Verde,2016,43.6
+country/CPV,Cape Verde,2017,46
+country/CPV,Cape Verde,2018,48.4
+country/CPV,Cape Verde,2019,50
+country/CPV,Cape Verde,2020,51.5
+country/CRI,Costa Rica,2015,72
+country/CRI,Costa Rica,2017,72
+country/CRI,Costa Rica,2019,56.7
+country/CRI,Costa Rica,2021,60.5
+country/CRI,Costa Rica,2022,59.8
+country/CUB,Cuba,2019,48.7
+country/CUB,Cuba,2020,48.7
+country/CUB,Cuba,2022,63.9
+country/CUW,Curaçao,2020,47.9
+country/CYM,Cayman Islands,2021,94.2
+country/CYP,Cyprus,2015,85.8
+country/CYP,Cyprus,2022,98.8
+country/CZE,Czech Republic,2015,78.9
+country/CZE,Czech Republic,2019,77.9
+country/CZE,Czech Republic,2022,78.9
+country/CZE,Czech Republic,2023,78.9
+country/DEU,Germany,2015,99.5
+country/DEU,Germany,2016,99.5
+country/DEU,Germany,2018,100
+country/DEU,Germany,2019,100
+country/DEU,Germany,2022,100
+country/DJI,Djibouti,2019,12.3
+country/DMA,Dominica,2019,46.8
+country/DMA,Dominica,2020,53.2
+country/DNK,Denmark,2015,89.5
+country/DNK,Denmark,2016,89.5
+country/DNK,Denmark,2018,93.2
+country/DNK,Denmark,2019,89.5
+country/DNK,Denmark,2023,100
+country/DOM,Dominican Republic,2019,53.6
+country/DOM,Dominican Republic,2020,53.6
+country/DOM,Dominican Republic,2021,54.2
+country/DOM,Dominican Republic,2022,61
+country/DZA,Algeria,2021,60.2
+country/ECU,Ecuador,2015,31.7
+country/ECU,Ecuador,2019,40.8
+country/ECU,Ecuador,2021,46.8
+country/EGY,Egypt,2015,36.9
+country/EGY,Egypt,2016,36.9
+country/EGY,Egypt,2019,34.7
+country/EGY,Egypt,2020,34.7
+country/EGY,Egypt,2022,36.6
+country/ERI,Eritrea,2021,8.4
+country/ESP,Spain,2015,80.9
+country/ESP,Spain,2022,78.1
+country/EST,Estonia,2015,98.4
+country/EST,Estonia,2016,98.4
+country/EST,Estonia,2018,94.8
+country/EST,Estonia,2019,98.4
+country/EST,Estonia,2022,97
+country/ETH,Ethiopia,2019,7.4
+country/ETH,Ethiopia,2020,7.4
+country/FIN,Finland,2015,100
+country/FIN,Finland,2016,100
+country/FIN,Finland,2018,100
+country/FIN,Finland,2019,100
+country/FIN,Finland,2022,100
+country/FJI,Fiji,2019,58.9
+country/FJI,Fiji,2020,58.9
+country/FJI,Fiji,2022,65.6
+country/FRA,France,2015,100
+country/FRA,France,2016,100
+country/FRA,France,2018,100
+country/FRA,France,2019,100
+country/FRA,France,2021,99.4
+country/FSM,Federated States of Micronesia,2019,19.4
+country/FSM,Federated States of Micronesia,2020,19.4
+country/FSM,Federated States of Micronesia,2021,20
+country/GBR,United Kingdom,2015,93.5
+country/GBR,United Kingdom,2016,93.5
+country/GBR,United Kingdom,2018,92.1
+country/GBR,United Kingdom,2019,93.5
+country/GBR,United Kingdom,2023,93.6
+country/GEO,Georgia,2019,97.1
+country/GEO,Georgia,2022,94.6
+country/GGY,Guernsey,2022,91.4
+country/GHA,Ghana,2015,18.3
+country/GHA,Ghana,2016,18.3
+country/GHA,Ghana,2019,25.3
+country/GHA,Ghana,2020,25.3
+country/GHA,Ghana,2022,25.2
+country/GIN,Guinea,2021,3.7
+country/GLP,Guadeloupe,2019,82.2
+country/GLP,Guadeloupe,2020,82.2
+country/GLP,Guadeloupe,2021,88.2
+country/GMB,Gambia,2015,6.1
+country/GMB,Gambia,2019,6.5
+country/GNB,Guinea-Bissau,2019,0.9
+country/GNB,Guinea-Bissau,2020,2.5
+country/GNQ,Equatorial Guinea,2021,5.2
+country/GRC,Greece,2018,63.8
+country/GRC,Greece,2019,64
+country/GRC,Greece,2023,84.6
+country/GRD,Grenada,2019,66.1
+country/GRD,Grenada,2020,66.1
+country/GRD,Grenada,2022,54.3
+country/GRL,Greenland,2019,89.5
+country/GRL,Greenland,2020,89.5
+country/GRL,Greenland,2023,100
+country/GTM,Guatemala,2017,10.3
+country/GTM,Guatemala,2018,14.1
+country/GTM,Guatemala,2019,14.5
+country/GTM,Guatemala,2020,14.5
+country/GTM,Guatemala,2021,13.3
+country/GTM,Guatemala,2022,12.1
+country/GUF,French Guiana,2019,56.6
+country/GUF,French Guiana,2020,56.6
+country/GUF,French Guiana,2022,61.9
+country/GUY,Guyana,2019,100
+country/GUY,Guyana,2020,100
+country/HKG,Hong Kong,2019,59.7
+country/HKG,Hong Kong,2020,59.7
+country/HKG,Hong Kong,2023,63.3
+country/HND,Honduras,2019,26.6
+country/HND,Honduras,2020,26.6
+country/HND,Honduras,2022,30.1
+country/HRV,Croatia,2015,76.5
+country/HRV,Croatia,2019,79
+country/HRV,Croatia,2022,81.4
+country/HTI,Haiti,2019,5.8
+country/HTI,Haiti,2020,5.8
+country/HTI,Haiti,2022,6.6
+country/HUN,Hungary,2015,86.2
+country/HUN,Hungary,2016,86.2
+country/HUN,Hungary,2018,90
+country/HUN,Hungary,2019,86.2
+country/HUN,Hungary,2022,89
+country/IDN,Indonesia,2019,27.8
+country/IDN,Indonesia,2020,27.8
+country/IDN,Indonesia,2021,54.3
+country/IMN,Isle of Man,2022,100
+country/IND,India,2015,19
+country/IND,India,2016,22
+country/IND,India,2019,24.4
+country/IND,India,2020,24.4
+country/IND,India,2022,48.8
+country/IRL,Ireland,2015,90.1
+country/IRL,Ireland,2016,90.1
+country/IRL,Ireland,2018,89.9
+country/IRL,Ireland,2022,100
+country/IRN,Iran,2019,27.8
+country/IRN,Iran,2020,27.8
+country/IRN,Iran,2023,100
+country/IRQ,Iraq,2019,40.5
+country/IRQ,Iraq,2022,41.7
+country/ISL,Iceland,2018,85.3
+country/ISL,Iceland,2019,81
+country/ISL,Iceland,2023,81.9
+country/ISR,Israel,2015,89.6
+country/ISR,Israel,2022,100
+country/ITA,Italy,2018,85.7
+country/ITA,Italy,2019,82
+country/ITA,Italy,2022,88.8
+country/JAM,Jamaica,2019,30.8
+country/JAM,Jamaica,2020,30.8
+country/JAM,Jamaica,2022,32.6
+country/JEY,Jersey,2022,100
+country/JOR,Jordan,2019,27.8
+country/JOR,Jordan,2020,27.8
+country/JOR,Jordan,2021,26.6
+country/JPN,Japan,2015,75.4
+country/JPN,Japan,2016,75.4
+country/JPN,Japan,2018,92.5
+country/JPN,Japan,2019,98
+country/JPN,Japan,2020,94.6
+country/KAZ,Kazakhstan,2015,100
+country/KAZ,Kazakhstan,2019,100
+country/KAZ,Kazakhstan,2020,100
+country/KAZ,Kazakhstan,2023,94.3
+country/KEN,Kenya,2015,10.4
+country/KEN,Kenya,2019,10.1
+country/KEN,Kenya,2021,9
+country/KGZ,Kyrgyzstan,2019,41.7
+country/KGZ,Kyrgyzstan,2020,41.7
+country/KGZ,Kyrgyzstan,2022,42.9
+country/KHM,Cambodia,2019,6.2
+country/KHM,Cambodia,2022,20.8
+country/KIR,Kiribati,2019,21
+country/KIR,Kiribati,2020,21
+country/KNA,Saint Kitts and Nevis,2019,72.4
+country/KNA,Saint Kitts and Nevis,2020,90.2
+country/KOR,South Korea,2015,65.7
+country/KOR,South Korea,2016,65.7
+country/KOR,South Korea,2018,82.9
+country/KOR,South Korea,2019,77.3
+country/KOR,South Korea,2022,80.2
+country/KWT,Kuwait,2019,17.7
+country/KWT,Kuwait,2022,18.2
+country/LAO,Laos,2019,12.1
+country/LAO,Laos,2020,12.1
+country/LAO,Laos,2021,15.5
+country/LBN,Lebanon,2019,17
+country/LBN,Lebanon,2022,20
+country/LBR,Liberia,2019,6.2
+country/LBR,Liberia,2020,6.2
+country/LBY,Libya,2019,46.2
+country/LBY,Libya,2021,66.1
+country/LCA,Saint Lucia,2019,35.4
+country/LCA,Saint Lucia,2020,40.1
+country/LIE,Liechtenstein,2021,92
+country/LKA,Sri Lanka,2015,30.4
+country/LKA,Sri Lanka,2016,30.4
+country/LKA,Sri Lanka,2019,36.4
+country/LKA,Sri Lanka,2020,36.4
+country/LKA,Sri Lanka,2021,41.3
+country/LSO,Lesotho,2015,9.2
+country/LSO,Lesotho,2021,11.7
+country/LTU,Lithuania,2015,92.7
+country/LTU,Lithuania,2016,92.7
+country/LTU,Lithuania,2018,100
+country/LTU,Lithuania,2019,92.7
+country/LTU,Lithuania,2022,99.9
+country/LUX,Luxembourg,2018,100
+country/LUX,Luxembourg,2019,96
+country/LUX,Luxembourg,2021,100
+country/LVA,Latvia,2015,96.5
+country/LVA,Latvia,2016,96.5
+country/LVA,Latvia,2018,96.1
+country/LVA,Latvia,2019,96.5
+country/LVA,Latvia,2022,99.4
+country/MAC,Macau,2019,79.9
+country/MAC,Macau,2020,79.9
+country/MAC,Macau,2022,75.3
+country/MAF,Saint Martin,2019,68.8
+country/MAF,Saint Martin,2021,68.5
+country/MAR,Morocco,2019,20.5
+country/MAR,Morocco,2021,21.8
+country/MAR,Morocco,2023,42.6
+country/MCO,Monaco,2022,54.6
+country/MDA,Moldova,2019,42
+country/MDA,Moldova,2020,42
+country/MDA,Moldova,2022,47.5
+country/MDG,Madagascar,2022,15.4
+country/MDV,Maldives,2019,21.2
+country/MDV,Maldives,2021,30.1
+country/MEX,Mexico,2015,50.3
+country/MEX,Mexico,2018,62.4
+country/MEX,Mexico,2019,62.4
+country/MEX,Mexico,2021,65.7
+country/MEX,Mexico,2022,80.8
+country/MHL,Marshall Islands,2019,25.2
+country/MHL,Marshall Islands,2020,25.2
+country/MKD,Macedonia [FYROM],2019,39
+country/MKD,Macedonia [FYROM],2020,39
+country/MKD,Macedonia [FYROM],2022,50.5
+country/MLI,Mali,2019,9.3
+country/MLI,Mali,2020,9.3
+country/MLI,Mali,2022,12.6
+country/MLT,Malta,2021,86.7
+country/MMR,Myanmar,2019,6.3
+country/MMR,Myanmar,2020,6.3
+country/MNE,Montenegro,2019,41
+country/MNE,Montenegro,2022,72.2
+country/MNG,Mongolia,2015,72.4
+country/MNG,Mongolia,2016,72.4
+country/MNG,Mongolia,2019,100
+country/MNG,Mongolia,2020,100
+country/MNG,Mongolia,2021,93.5
+country/MOZ,Mozambique,2018,5.8
+country/MOZ,Mozambique,2019,6.1
+country/MOZ,Mozambique,2020,6.2
+country/MOZ,Mozambique,2021,6.8
+country/MOZ,Mozambique,2022,6
+country/MRT,Mauritania,2019,11.1
+country/MRT,Mauritania,2020,11.2
+country/MSR,Montserrat,2021,81.2
+country/MTQ,Martinique,2019,69.3
+country/MTQ,Martinique,2020,69.3
+country/MTQ,Martinique,2022,88.2
+country/MUS,Mauritius,2021,74.7
+country/MWI,Malawi,2015,21.3
+country/MWI,Malawi,2016,21.3
+country/MWI,Malawi,2019,21.3
+country/MWI,Malawi,2022,19.9
+country/MYS,Malaysia,2019,27.3
+country/MYS,Malaysia,2020,27.3
+country/MYS,Malaysia,2023,29.2
+country/NAM,Namibia,2019,24.2
+country/NAM,Namibia,2020,24.2
+country/NAM,Namibia,2022,52.1
+country/NCL,New Caledonia,2022,72.6
+country/NER,Niger,2015,20.6
+country/NER,Niger,2016,20.6
+country/NER,Niger,2019,20.6
+country/NGA,Nigeria,2015,4.4
+country/NGA,Nigeria,2019,11
+country/NGA,Nigeria,2022,14.8
+country/NIC,Nicaragua,2019,14.5
+country/NIC,Nicaragua,2020,14.5
+country/NIC,Nicaragua,2021,15.3
+country/NIU,Niue,2018,48.6
+country/NLD,Netherlands,2015,97.5
+country/NLD,Netherlands,2022,100
+country/NOR,Norway,2015,95.8
+country/NOR,Norway,2016,95.8
+country/NOR,Norway,2018,98.8
+country/NOR,Norway,2019,95.8
+country/NOR,Norway,2023,99.3
+country/NPL,Nepal,2019,17
+country/NPL,Nepal,2020,16.9
+country/NPL,Nepal,2022,21
+country/NRU,Nauru,2019,45.4
+country/NRU,Nauru,2020,65.8
+country/NZL,New Zealand,2015,100
+country/NZL,New Zealand,2016,100
+country/NZL,New Zealand,2018,100
+country/NZL,New Zealand,2019,100
+country/NZL,New Zealand,2023,100
+country/OMN,Oman,2022,21.8
+country/PAK,Pakistan,2019,9.2
+country/PAK,Pakistan,2022,20.2
+country/PAN,Panama,2017,38.2
+country/PAN,Panama,2019,49.7
+country/PAN,Panama,2020,49.7
+country/PAN,Panama,2021,61
+country/PAN,Panama,2022,66.1
+country/PER,Peru,2017,25.5
+country/PER,Peru,2019,29.3
+country/PER,Peru,2020,29.3
+country/PER,Peru,2021,25.1
+country/PHL,Philippines,2015,47.1
+country/PHL,Philippines,2016,47.1
+country/PHL,Philippines,2019,36.7
+country/PHL,Philippines,2020,36.7
+country/PHL,Philippines,2022,34.9
+country/PLW,Palau,2019,93.2
+country/PNG,Papua New Guinea,2019,9.6
+country/PNG,Papua New Guinea,2020,9.6
+country/PNG,Papua New Guinea,2022,9.1
+country/POL,Poland,2015,84.9
+country/POL,Poland,2016,84.9
+country/POL,Poland,2018,88
+country/POL,Poland,2019,84.9
+country/POL,Poland,2023,84.2
+country/PRI,Puerto Rico,2019,63.2
+country/PRI,Puerto Rico,2020,63.2
+country/PRI,Puerto Rico,2022,58.9
+country/PRT,Portugal,2015,90.2
+country/PRT,Portugal,2016,90.2
+country/PRT,Portugal,2018,92.6
+country/PRT,Portugal,2019,90.2
+country/PRT,Portugal,2022,100
+country/PRY,Paraguay,2019,31.4
+country/PRY,Paraguay,2020,31.4
+country/PRY,Paraguay,2021,36.1
+country/PSE,Palestinian Territories,2019,16.6
+country/PSE,Palestinian Territories,2022,16.5
+country/QAT,Qatar,2018,4
+country/QAT,Qatar,2019,4.3
+country/QAT,Qatar,2022,4.1
+country/ROU,Romania,2015,74.9
+country/ROU,Romania,2019,80.3
+country/ROU,Romania,2022,79.8
+country/RUS,Russia,2015,90.4
+country/RUS,Russia,2016,90.4
+country/RUS,Russia,2017,90.1
+country/RUS,Russia,2019,90.1
+country/RUS,Russia,2022,95.4
+country/RWA,Rwanda,2019,8.9
+country/RWA,Rwanda,2020,9.4
+country/RWA,Rwanda,2021,9.8
+country/RWA,Rwanda,2023,7.2
+country/SAU,Saudi Arabia,2019,64.2
+country/SAU,Saudi Arabia,2022,64
+country/SDN,Sudan,2019,9.3
+country/SDN,Sudan,2020,9.3
+country/SDN,Sudan,2021,10.4
+country/SEN,Senegal,2019,20
+country/SEN,Senegal,2022,19.9
+country/SGP,Singapore,2019,100
+country/SGP,Singapore,2020,100
+country/SGP,Singapore,2023,100
+country/SLB,Solomon Islands,2019,17.2
+country/SLE,Sierra Leone,2019,4.4
+country/SLE,Sierra Leone,2020,4.4
+country/SLV,El Salvador,2017,20.4
+country/SLV,El Salvador,2019,22
+country/SLV,El Salvador,2020,22
+country/SLV,El Salvador,2021,18.8
+country/SMR,San Marino,2023,88.7
+country/SOM,Somalia,2020,16.3
+country/SOM,Somalia,2023,0
+country/SPM,Saint Pierre and Miquelon,2019,100
+country/SPM,Saint Pierre and Miquelon,2020,100
+country/SPM,Saint Pierre and Miquelon,2021,92.9
+country/SRB,Serbia,2019,39
+country/SRB,Serbia,2021,48
+country/SRB,Serbia,2022,65.4
+country/SSD,South Sudan,2019,16.4
+country/SSD,South Sudan,2023,0
+country/STP,São Tomé and Príncipe,2019,14.8
+country/STP,São Tomé and Príncipe,2020,20.5
+country/STP,São Tomé and Príncipe,2021,22.1
+country/SUR,Suriname,2019,33.5
+country/SUR,Suriname,2020,33.5
+country/SUR,Suriname,2021,33.6
+country/SVK,Slovakia,2015,92.1
+country/SVK,Slovakia,2016,92.1
+country/SVK,Slovakia,2018,95.5
+country/SVK,Slovakia,2019,92.1
+country/SVK,Slovakia,2022,93.1
+country/SVN,Slovenia,2015,100
+country/SVN,Slovenia,2016,100
+country/SVN,Slovenia,2018,94.8
+country/SVN,Slovenia,2022,97
+country/SWE,Sweden,2015,100
+country/SWE,Sweden,2016,100
+country/SWE,Sweden,2018,100
+country/SWE,Sweden,2019,100
+country/SWE,Sweden,2022,100
+country/SWZ,Eswatini,2019,32
+country/SWZ,Eswatini,2020,32
+country/SWZ,Eswatini,2022,36.1
+country/SXM,Sint Maarten,2021,68.7
+country/SYC,Seychelles,2023,61.2
+country/TCA,Turks and Caicos Islands,2019,54.6
+country/TCA,Turks and Caicos Islands,2020,52.1
+country/TCD,Chad,2022,2.5
+country/TGO,Togo,2019,23.2
+country/TGO,Togo,2022,38.7
+country/THA,Thailand,2019,68
+country/THA,Thailand,2020,70.1
+country/TJK,Tajikistan,2019,26.6
+country/TJK,Tajikistan,2020,26.6
+country/TJK,Tajikistan,2021,29.8
+country/TKM,Turkmenistan,2021,42.7
+country/TLS,East Timor,2019,22.9
+country/TLS,East Timor,2020,30.6
+country/TLS,East Timor,2023,23.6
+country/TON,Tonga,2019,22.2
+country/TON,Tonga,2020,22.2
+country/TON,Tonga,2022,28.2
+country/TTO,Trinidad and Tobago,2019,55.2
+country/TTO,Trinidad and Tobago,2020,55.2
+country/TTO,Trinidad and Tobago,2022,57.2
+country/TUN,Tunisia,2019,50.2
+country/TUN,Tunisia,2020,50.2
+country/TUN,Tunisia,2021,53.8
+country/TUR,Turkey,2018,63.9
+country/TUR,Turkey,2019,65.6
+country/TUR,Turkey,2022,64
+country/TUV,Tuvalu,2019,4.5
+country/TZA,Tanzania,2019,14
+country/TZA,Tanzania,2021,11.4
+country/UGA,Uganda,2015,2.9
+country/UGA,Uganda,2016,2.9
+country/UGA,Uganda,2019,2.8
+country/UGA,Uganda,2020,2.8
+country/UGA,Uganda,2022,3.1
+country/UKR,Ukraine,2018,73
+country/UKR,Ukraine,2019,73
+country/URY,Uruguay,2015,94.5
+country/URY,Uruguay,2017,94.5
+country/URY,Uruguay,2019,93.8
+country/URY,Uruguay,2020,93.8
+country/URY,Uruguay,2021,95
+country/USA,United States,2015,76.1
+country/USA,United States,2016,76.1
+country/USA,United States,2019,76.1
+country/USA,United States,2023,78.8
+country/UZB,Uzbekistan,2019,42.7
+country/UZB,Uzbekistan,2022,56
+country/VCT,Saint Vincent and the Grenadines,2019,52
+country/VEN,Venezuela,2019,30.8
+country/VGB,British Virgin Islands,2022,78.3
+country/VIR,U.S. Virgin Islands,2019,63.7
+country/VIR,U.S. Virgin Islands,2022,66.7
+country/VNM,Vietnam,2015,37.9
+country/VNM,Vietnam,2016,37.9
+country/VNM,Vietnam,2019,38.8
+country/VNM,Vietnam,2020,38.8
+country/VNM,Vietnam,2022,38.3
+country/VUT,Vanuatu,2019,57.4
+country/WSM,Samoa,2019,21.1
+country/WSM,Samoa,2020,21.1
+country/WSM,Samoa,2023,20.2
+country/YEM,Yemen,2019,2.8
+country/YEM,Yemen,2020,2.8
+country/YEM,Yemen,2022,7
+country/ZAF,South Africa,2015,48
+country/ZAF,South Africa,2019,49.3
+country/ZAF,South Africa,2022,63.4
+country/ZMB,Zambia,2015,15.3
+country/ZMB,Zambia,2016,15.3
+country/ZMB,Zambia,2019,24.6
+country/ZMB,Zambia,2020,24.6
+country/ZMB,Zambia,2021,30.3
+country/ZWE,Zimbabwe,2019,16.3
+country/ZWE,Zimbabwe,2020,16.3
+country/ZWE,Zimbabwe,2021,16.4

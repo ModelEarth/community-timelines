@@ -1,0 +1,606 @@
+place,name,date,value
+country/AFG,Afghanistan,2017,18478222.26793
+country/AFG,Afghanistan,2018,223801678.19959
+country/AFG,Afghanistan,2019,2119177.10238
+country/AGO,Angola,2010,5149.53297
+country/AGO,Angola,2012,11483773.48562
+country/AGO,Angola,2013,74750870.78757
+country/AGO,Angola,2014,77382794.0483
+country/AGO,Angola,2015,66714331.38296
+country/AGO,Angola,2016,11783596.30591
+country/AGO,Angola,2017,35422827.85525
+country/AGO,Angola,2018,45486926.12309
+country/AGO,Angola,2019,6140.5055
+country/ALB,Albania,2022,266495.36899
+country/ARG,Argentina,2016,0
+country/ARG,Argentina,2017,0
+country/ARM,Armenia,2016,15453635.41498
+country/ARM,Armenia,2017,7088689.75655
+country/ARM,Armenia,2018,11975537.3292
+country/ARM,Armenia,2019,5140302.91911
+country/ARM,Armenia,2020,7481322.27655
+country/ARM,Armenia,2021,13412773.15045
+country/ARM,Armenia,2022,1184299.13713
+country/ATG,Antigua and Barbuda,2008,4302814.81481
+country/ATG,Antigua and Barbuda,2010,2809398.1608
+country/ATG,Antigua and Barbuda,2014,22390.544
+country/ATG,Antigua and Barbuda,2017,981481.48148
+country/AUS,Australia,2018,0
+country/AUS,Australia,2021,149587521.45683
+country/AUS,Australia,2022,1039996860
+country/AUT,Austria,2018,54180382.828
+country/AUT,Austria,2019,61866781.9
+country/AUT,Austria,2020,141014503.476
+country/BDI,Burundi,2022,112404106.2983
+country/BEN,Benin,2011,90793668.0728
+country/BEN,Benin,2012,38003667.50381
+country/BEN,Benin,2013,10049.36263
+country/BEN,Benin,2015,10261816.673
+country/BEN,Benin,2017,721523928.68938
+country/BEN,Benin,2018,15931192.38105
+country/BEN,Benin,2020,10209351.44649
+country/BGR,Bulgaria,2022,2279.18821
+country/BLR,Belarus,2016,0
+country/BLR,Belarus,2017,0
+country/BLR,Belarus,2018,0
+country/BLR,Belarus,2019,0
+country/BLR,Belarus,2021,0
+country/BOL,Bolivia,2015,3719831.6757
+country/BOL,Bolivia,2016,586626.3981
+country/BOL,Bolivia,2017,52044713.91102
+country/BOL,Bolivia,2018,345736339.79121
+country/BOL,Bolivia,2019,24552791.99093
+country/BOL,Bolivia,2020,37759636.25775
+country/BRA,Brazil,2005,5551391.40772
+country/BRA,Brazil,2006,2493119.94057
+country/BRA,Brazil,2007,2905238.1345
+country/BRA,Brazil,2008,4404192.6253
+country/BRA,Brazil,2009,5893944.45299
+country/BRA,Brazil,2010,2114567.25139
+country/BRA,Brazil,2011,1731996.61401
+country/BRA,Brazil,2012,6190314.75458
+country/BRA,Brazil,2013,6342088.42976
+country/BRA,Brazil,2014,4774150.95913
+country/BRB,Barbados,2008,42854.6624
+country/BRB,Barbados,2009,21345.7728
+country/BRB,Barbados,2010,1894.4728
+country/BRB,Barbados,2011,50972.6272
+country/BRB,Barbados,2013,0
+country/BRB,Barbados,2014,607639.1904
+country/BRB,Barbados,2015,0
+country/BRB,Barbados,2016,95209.708
+country/BRB,Barbados,2017,0
+country/BRB,Barbados,2018,0
+country/BTN,Bhutan,2015,6889942.90748
+country/BTN,Bhutan,2016,0
+country/BTN,Bhutan,2017,368531.95474
+country/BTN,Bhutan,2018,10966.59575
+country/BWA,Botswana,2018,75864.7945
+country/CHE,Switzerland,2005,217018222.77546
+country/CHE,Switzerland,2006,153529842.87765
+country/CHE,Switzerland,2007,90999731.75608
+country/CHE,Switzerland,2008,121025943.12621
+country/CHE,Switzerland,2009,267807587.53791
+country/CHE,Switzerland,2010,85450711.06343
+country/CHE,Switzerland,2011,149963947.38934
+country/CHE,Switzerland,2012,161794132.37727
+country/CHE,Switzerland,2013,200287729.45037
+country/CHE,Switzerland,2014,143220491.19416
+country/CHE,Switzerland,2015,150524314.82684
+country/CHE,Switzerland,2016,88941612.12188
+country/CHE,Switzerland,2017,184238725.82788
+country/CHE,Switzerland,2018,67587081.96274
+country/CHE,Switzerland,2019,150659837.48837
+country/CHE,Switzerland,2020,148226965.14322
+country/CHE,Switzerland,2021,514202421.08671
+country/CHL,Chile,2009,0
+country/CHL,Chile,2013,0
+country/CHL,Chile,2017,29177397.79278
+country/CHL,Chile,2018,0
+country/CHL,Chile,2019,0
+country/CHL,Chile,2020,0
+country/CHL,Chile,2021,0
+country/CMR,Cameroon,2006,62393.1
+country/CMR,Cameroon,2007,6278327.154
+country/CMR,Cameroon,2009,212633.22003
+country/CMR,Cameroon,2016,559377.09667
+country/CMR,Cameroon,2017,6066.85147
+country/CMR,Cameroon,2019,29987783.716
+country/COL,Colombia,2022,196386.26663
+country/COM,Comoros,2013,696.79479
+country/COM,Comoros,2018,0
+country/CRI,Costa Rica,2005,19827378.83988
+country/CRI,Costa Rica,2006,30638.63081
+country/CRI,Costa Rica,2007,14246820.57933
+country/CRI,Costa Rica,2008,22059313.64963
+country/CRI,Costa Rica,2009,14695956.2718
+country/CRI,Costa Rica,2010,6656149.94975
+country/CRI,Costa Rica,2011,0
+country/CRI,Costa Rica,2012,0
+country/CRI,Costa Rica,2013,0
+country/CRI,Costa Rica,2014,7441472.97523
+country/CRI,Costa Rica,2015,13446096.29335
+country/CRI,Costa Rica,2016,48493628.13927
+country/CRI,Costa Rica,2017,7140294.25233
+country/CRI,Costa Rica,2018,162919.37657
+country/CRI,Costa Rica,2019,1824433.39942
+country/CRI,Costa Rica,2020,873951.11032
+country/CRI,Costa Rica,2021,32699798.27983
+country/CRI,Costa Rica,2022,61958.45821
+country/CUB,Cuba,2005,893.4
+country/CUB,Cuba,2007,518.05556
+country/CUB,Cuba,2008,3338.7037
+country/CUB,Cuba,2012,2469
+country/CUB,Cuba,2016,519.5
+country/CUB,Cuba,2017,4292.9
+country/CUB,Cuba,2018,287.6
+country/CYP,Cyprus,2017,5724774.594
+country/CZE,Czech Republic,2016,5441917.08237
+country/CZE,Czech Republic,2017,299448159.81976
+country/DMA,Dominica,2007,13967260.3752
+country/DZA,Algeria,2005,1069510.16791
+country/DZA,Algeria,2006,1127781.43355
+country/DZA,Algeria,2007,805882.03035
+country/DZA,Algeria,2008,25423.8401
+country/DZA,Algeria,2009,1512221.86133
+country/DZA,Algeria,2010,5087388.29871
+country/DZA,Algeria,2011,936414.5668
+country/DZA,Algeria,2012,44714078.44869
+country/DZA,Algeria,2013,22739995.33291
+country/DZA,Algeria,2014,5945.41762
+country/DZA,Algeria,2015,25681444.73956
+country/DZA,Algeria,2016,23562039.76136
+country/DZA,Algeria,2017,144336821.64229
+country/DZA,Algeria,2018,39105760.59697
+country/DZA,Algeria,2019,663546.76986
+country/DZA,Algeria,2020,93724423.43423
+country/ECU,Ecuador,2017,0
+country/EGY,Egypt,2005,13595008.31947
+country/EGY,Egypt,2006,14212347.82609
+country/EGY,Egypt,2007,14532399.29947
+country/EGY,Egypt,2008,14855636.36364
+country/EGY,Egypt,2009,14943738.65699
+country/EGY,Egypt,2010,14.82868
+country/EGY,Egypt,2011,14065576.59208
+country/EGY,Egypt,2012,13796666.66667
+country/EGY,Egypt,2013,12865116.27907
+country/EGY,Egypt,2014,11977044.47633
+country/EGY,Egypt,2015,11277628.03235
+country/EGY,Egypt,2016,10365644.17178
+country/EGY,Egypt,2017,5902173.91304
+country/EGY,Egypt,2018,1534637.0287
+country/EGY,Egypt,2019,1091685.6492
+country/EGY,Egypt,2020,7882096.06987
+country/EGY,Egypt,2021,0
+country/EGY,Egypt,2022,0
+country/EST,Estonia,2005,0
+country/EST,Estonia,2006,12545477.35541
+country/EST,Estonia,2007,0
+country/EST,Estonia,2008,13388018.16318
+country/EST,Estonia,2009,0
+country/EST,Estonia,2010,0
+country/EST,Estonia,2011,0
+country/EST,Estonia,2012,0
+country/EST,Estonia,2013,0
+country/EST,Estonia,2014,0
+country/EST,Estonia,2015,3483870.47656
+country/EST,Estonia,2016,2401979.75486
+country/EST,Estonia,2017,3581089.32941
+country/EST,Estonia,2018,0
+country/ETH,Ethiopia,2005,0
+country/ETH,Ethiopia,2010,683377.8435
+country/ETH,Ethiopia,2011,970339.85675
+country/ETH,Ethiopia,2012,1921277.424
+country/ETH,Ethiopia,2013,91209302.19521
+country/ETH,Ethiopia,2014,34976303.94439
+country/ETH,Ethiopia,2015,284766200.0637
+country/ETH,Ethiopia,2016,126887479.3778
+country/ETH,Ethiopia,2017,110220476.82094
+country/ETH,Ethiopia,2018,107861071.11942
+country/ETH,Ethiopia,2019,85619222.61194
+country/FIN,Finland,2015,4041955.46055
+country/FIN,Finland,2016,5877655.52918
+country/FIN,Finland,2017,4257768.35412
+country/FIN,Finland,2018,0
+country/FJI,Fiji,2016,258748269.44193
+country/FJI,Fiji,2017,0
+country/FJI,Fiji,2018,37859889.33602
+country/FJI,Fiji,2019,3511066.38123
+country/FJI,Fiji,2020,80436443.4941
+country/FJI,Fiji,2021,7838386.94098
+country/FJI,Fiji,2022,4159802.29885
+country/FRA,France,2015,790549871.85919
+country/FRA,France,2016,1246883805.04533
+country/FRA,France,2017,110708755.29412
+country/FRA,France,2018,1066638113.2549
+country/FRA,France,2019,1130221465.09804
+country/FSM,Federated States of Micronesia,2019,1000000
+country/GEO,Georgia,2016,0
+country/GEO,Georgia,2019,0
+country/GEO,Georgia,2020,0
+country/GHA,Ghana,2019,5854900.55302
+country/GHA,Ghana,2020,49303375.54828
+country/GHA,Ghana,2021,13677181.8865
+country/GMB,Gambia,2019,51908.30242
+country/GTM,Guatemala,2005,0
+country/GTM,Guatemala,2006,0
+country/GTM,Guatemala,2007,0
+country/GTM,Guatemala,2008,0
+country/GTM,Guatemala,2009,0
+country/GTM,Guatemala,2010,0
+country/GTM,Guatemala,2011,0
+country/GTM,Guatemala,2012,0
+country/GTM,Guatemala,2013,0
+country/GTM,Guatemala,2014,0
+country/GTM,Guatemala,2015,46460576.46313
+country/GTM,Guatemala,2016,0
+country/GTM,Guatemala,2017,2631797.63198
+country/GTM,Guatemala,2018,98576484.88669
+country/GTM,Guatemala,2019,34105795.48508
+country/GTM,Guatemala,2020,118106155.81903
+country/GTM,Guatemala,2021,15232212.86327
+country/GTM,Guatemala,2022,51253465.05629
+country/GUY,Guyana,2005,17101362.7389
+country/GUY,Guyana,2006,17468199.73597
+country/GUY,Guyana,2007,10876075.66672
+country/GUY,Guyana,2008,56563.55454
+country/GUY,Guyana,2009,241014.0744
+country/GUY,Guyana,2010,12493.36
+country/GUY,Guyana,2011,524387.4944
+country/GUY,Guyana,2013,97600632.3072
+country/HND,Honduras,2014,30031116.36876
+country/HND,Honduras,2015,312682.93515
+country/HRV,Croatia,2017,366226352.24238
+country/HUN,Hungary,2021,0
+country/IDN,Indonesia,2005,364891752.78558
+country/IDN,Indonesia,2006,518149895.6865
+country/IDN,Indonesia,2007,625118809.21875
+country/IDN,Indonesia,2008,1020082090.9125
+country/IDN,Indonesia,2009,627875434.78275
+country/IDN,Indonesia,2010,859896837.3985
+country/IDN,Indonesia,2011,791222868.85125
+country/IDN,Indonesia,2012,900280012.28
+country/IDN,Indonesia,2013,791440115.17985
+country/IDN,Indonesia,2014,1152900753.52593
+country/IDN,Indonesia,2015,1528730970.07606
+country/IDN,Indonesia,2016,858851943.0719
+country/IDN,Indonesia,2017,520435025.06916
+country/IDN,Indonesia,2018,465183438.41896
+country/IDN,Indonesia,2019,434089147.5305
+country/IRL,Ireland,2015,0
+country/IRL,Ireland,2016,939831.5846
+country/IRQ,Iraq,2017,0
+country/IRQ,Iraq,2018,757115797.29444
+country/JAM,Jamaica,2007,130072464.8154
+country/JOR,Jordan,2005,27257.09168
+country/JOR,Jordan,2016,1954938.56479
+country/JOR,Jordan,2017,115694.50704
+country/JOR,Jordan,2018,0
+country/JOR,Jordan,2019,0
+country/JOR,Jordan,2022,32182988.68644
+country/JPN,Japan,2015,1063299070.50506
+country/JPN,Japan,2016,3876714379.50857
+country/JPN,Japan,2017,2210310505.54766
+country/JPN,Japan,2018,5607219459.67161
+country/JPN,Japan,2019,4608600492.88549
+country/JPN,Japan,2020,2774162106.03341
+country/JPN,Japan,2021,1890886780.03834
+country/KAZ,Kazakhstan,2017,335275.04517
+country/KAZ,Kazakhstan,2018,847389.28095
+country/KAZ,Kazakhstan,2019,1532993.17853
+country/KAZ,Kazakhstan,2020,17275532.71278
+country/KAZ,Kazakhstan,2022,4272334.57315
+country/KEN,Kenya,2019,291809339.90587
+country/KGZ,Kyrgyzstan,2015,11251744.8237
+country/KGZ,Kyrgyzstan,2016,914882.69176
+country/KGZ,Kyrgyzstan,2017,183815.98073
+country/KGZ,Kyrgyzstan,2018,1485512.12008
+country/KGZ,Kyrgyzstan,2019,186954.87704
+country/KGZ,Kyrgyzstan,2020,4973449.21076
+country/KHM,Cambodia,2005,3005.40965
+country/KHM,Cambodia,2006,3039.14531
+country/KHM,Cambodia,2007,6254.92044
+country/KHM,Cambodia,2008,265.96292
+country/KHM,Cambodia,2009,13652.46814
+country/KHM,Cambodia,2010,9263.47208
+country/KHM,Cambodia,2011,44252.80276
+country/KHM,Cambodia,2012,36372.3573
+country/KHM,Cambodia,2013,246983816.156
+country/KHM,Cambodia,2014,27558132.3864
+country/KHM,Cambodia,2015,15152.84105
+country/KHM,Cambodia,2016,9007.46995
+country/KHM,Cambodia,2017,5694.23882
+country/KHM,Cambodia,2018,34682.67457
+country/KHM,Cambodia,2019,25374.37558
+country/KHM,Cambodia,2020,45801.35102
+country/KOR,South Korea,2015,8837594.23422
+country/KOR,South Korea,2016,47093466.11361
+country/KOR,South Korea,2017,13621697.54621
+country/KOR,South Korea,2018,17999351.204
+country/KOR,South Korea,2019,31264305.58863
+country/KOR,South Korea,2020,32684218.04648
+country/KOR,South Korea,2021,7676028.05102
+country/KWT,Kuwait,2020,0
+country/LBN,Lebanon,2017,0
+country/LBN,Lebanon,2018,0
+country/LCA,Saint Lucia,2007,5432776.2104
+country/LTU,Lithuania,2020,158372.34368
+country/MCO,Monaco,2017,0
+country/MCO,Monaco,2018,0
+country/MDV,Maldives,2017,0
+country/MEX,Mexico,2015,0
+country/MEX,Mexico,2016,0
+country/MEX,Mexico,2017,519086.83592
+country/MEX,Mexico,2018,6743242.15482
+country/MEX,Mexico,2019,29866842240.2262
+country/MEX,Mexico,2020,10251203989.1835
+country/MEX,Mexico,2021,13237825404.6911
+country/MEX,Mexico,2022,32434232896.3435
+country/MHL,Marshall Islands,2016,1781682
+country/MHL,Marshall Islands,2017,0
+country/MHL,Marshall Islands,2019,0
+country/MHL,Marshall Islands,2020,0
+country/MMR,Myanmar,2022,128245081.96528
+country/MNG,Mongolia,2015,94910733.65947
+country/MNG,Mongolia,2016,101797392.59392
+country/MNG,Mongolia,2017,89137118.44877
+country/MNG,Mongolia,2018,10303884.25983
+country/MNG,Mongolia,2019,86020673.07833
+country/MNG,Mongolia,2020,154242643.04374
+country/MOZ,Mozambique,2015,3894206.23219
+country/MOZ,Mozambique,2017,586937.12994
+country/MUS,Mauritius,2015,527716.5278
+country/MUS,Mauritius,2016,984753.20678
+country/MUS,Mauritius,2017,2059081.1278
+country/MUS,Mauritius,2018,383092.08355
+country/MUS,Mauritius,2019,140978.47689
+country/MUS,Mauritius,2020,259867.99468
+country/MUS,Mauritius,2021,479707.18673
+country/MUS,Mauritius,2022,2692761.20392
+country/MWI,Malawi,2015,59246710.10625
+country/MWI,Malawi,2016,2404933.11328
+country/MWI,Malawi,2018,23064374.32044
+country/MWI,Malawi,2019,29498626.55388
+country/MWI,Malawi,2020,8398244.15366
+country/MYS,Malaysia,2007,7918482.37142
+country/MYS,Malaysia,2008,6567521.16434
+country/MYS,Malaysia,2009,4266570.39013
+country/MYS,Malaysia,2010,4057097.59089
+country/MYS,Malaysia,2011,7718717.97386
+country/MYS,Malaysia,2012,1035149.85107
+country/MYS,Malaysia,2013,6397600.97115
+country/MYS,Malaysia,2014,3628056.46369
+country/MYS,Malaysia,2015,551878.06939
+country/MYS,Malaysia,2016,6493082.306
+country/MYS,Malaysia,2017,8317818.34248
+country/MYS,Malaysia,2018,2417426.43553
+country/MYS,Malaysia,2019,10350152.57466
+country/MYS,Malaysia,2020,8276835.87487
+country/MYS,Malaysia,2021,27819434.6294
+country/NAM,Namibia,2019,151294.08447
+country/NER,Niger,2015,11839758.41479
+country/NER,Niger,2016,119481700.94241
+country/NER,Niger,2017,404725053.54713
+country/NER,Niger,2018,177300811.14923
+country/NLD,Netherlands,2017,0
+country/NLD,Netherlands,2019,0
+country/NOR,Norway,2017,8665726.37518
+country/NPL,Nepal,2015,367540227.94411
+country/NPL,Nepal,2016,1612194986.6434
+country/NPL,Nepal,2017,827437448.51124
+country/NPL,Nepal,2018,23121907.60062
+country/NPL,Nepal,2019,54399706.4931
+country/NZL,New Zealand,2017,25360363.90929
+country/NZL,New Zealand,2018,0
+country/NZL,New Zealand,2020,686744448.70764
+country/PER,Peru,2005,108903265.81062
+country/PER,Peru,2006,75243494.337
+country/PER,Peru,2007,41902478.134
+country/PER,Peru,2008,110152370.955
+country/PER,Peru,2009,63349967.17225
+country/PER,Peru,2010,139955499.2
+country/PER,Peru,2011,184118929.20025
+country/PER,Peru,2012,269847902.88775
+country/PER,Peru,2013,264141296.38694
+country/PER,Peru,2014,294836804.44747
+country/PER,Peru,2015,561142850.14079
+country/PER,Peru,2016,3487192994.58902
+country/PER,Peru,2017,525599088.77099
+country/PER,Peru,2018,382396358.62725
+country/PER,Peru,2019,179593602.9965
+country/PER,Peru,2020,420742558.5
+country/PHL,Philippines,2021,3464598260.24078
+country/PHL,Philippines,2022,3982392569.90786
+country/PLW,Palau,2021,7500000
+country/PRY,Paraguay,2005,49802869.31105
+country/PRY,Paraguay,2006,599889292.00492
+country/PRY,Paraguay,2007,200165488.95861
+country/PRY,Paraguay,2008,200050010.90096
+country/PRY,Paraguay,2009,800050446.59272
+country/PRY,Paraguay,2010,249045691.52527
+country/PRY,Paraguay,2012,1555.8466
+country/PRY,Paraguay,2013,23220513.16511
+country/PRY,Paraguay,2014,1145780.87748
+country/PRY,Paraguay,2015,3496772.95138
+country/PRY,Paraguay,2016,199980922.45486
+country/PRY,Paraguay,2017,20603.94384
+country/PSE,Palestinian Territories,2015,18472500
+country/PSE,Palestinian Territories,2016,19515000
+country/PSE,Palestinian Territories,2017,1165000
+country/PSE,Palestinian Territories,2018,99321838
+country/QAT,Qatar,2005,0
+country/QAT,Qatar,2006,0
+country/QAT,Qatar,2007,0
+country/QAT,Qatar,2008,0
+country/QAT,Qatar,2009,0
+country/QAT,Qatar,2010,0
+country/QAT,Qatar,2011,0
+country/QAT,Qatar,2012,0
+country/QAT,Qatar,2013,0
+country/QAT,Qatar,2014,0
+country/QAT,Qatar,2015,0
+country/QAT,Qatar,2016,0
+country/QAT,Qatar,2017,0
+country/QAT,Qatar,2018,0
+country/QAT,Qatar,2019,0
+country/ROU,Romania,2005,210830.90229
+country/ROU,Romania,2006,3308478.46209
+country/ROU,Romania,2007,37074769.30648
+country/ROU,Romania,2008,1341693.99341
+country/ROU,Romania,2009,14407336.10993
+country/ROU,Romania,2010,1006755.08984
+country/ROU,Romania,2011,411971.72473
+country/ROU,Romania,2012,4581419.17998
+country/ROU,Romania,2013,3491578.47291
+country/ROU,Romania,2014,1140012.54031
+country/ROU,Romania,2015,36655946.02691
+country/ROU,Romania,2016,24888536.16476
+country/ROU,Romania,2017,1510972.97964
+country/ROU,Romania,2018,777424527.0956
+country/ROU,Romania,2019,579411736.94519
+country/ROU,Romania,2020,453830348.72762
+country/ROU,Romania,2021,756915.71628
+country/RUS,Russia,2015,13359725.4409
+country/RUS,Russia,2016,32825497.44318
+country/RUS,Russia,2017,19177434.52491
+country/RUS,Russia,2018,127716939.33596
+country/RUS,Russia,2019,256891353.27638
+country/RUS,Russia,2020,3770451.10665
+country/RUS,Russia,2021,26497787.63765
+country/RUS,Russia,2022,2323209.08513
+country/SDN,Sudan,2016,128432.85091
+country/SDN,Sudan,2017,45753.8125
+country/SLB,Solomon Islands,2013,0
+country/SLB,Solomon Islands,2014,0
+country/SLB,Solomon Islands,2015,6891472.71625
+country/SLB,Solomon Islands,2016,7242058.14104
+country/SLB,Solomon Islands,2017,4106447.29086
+country/SLB,Solomon Islands,2018,1946677.53453
+country/SLB,Solomon Islands,2019,153397.68253
+country/SLB,Solomon Islands,2020,163983.4416
+country/SRB,Serbia,2014,19300.21569
+country/SRB,Serbia,2015,6142864.41494
+country/SRB,Serbia,2016,1254852.13602
+country/SRB,Serbia,2017,15545567.63293
+country/SRB,Serbia,2018,353962.28204
+country/SRB,Serbia,2019,6488549.41016
+country/SSD,South Sudan,2016,10699.95542
+country/SVN,Slovenia,2008,26177111.78407
+country/SVN,Slovenia,2009,16734369.35856
+country/SVN,Slovenia,2010,12570296.95307
+country/SVN,Slovenia,2011,9836993.7069
+country/SVN,Slovenia,2012,91642232.50662
+country/SVN,Slovenia,2013,141469393.70262
+country/SVN,Slovenia,2016,49155159.72697
+country/SVN,Slovenia,2017,129137612.60195
+country/SVN,Slovenia,2018,4580009.66569
+country/SVN,Slovenia,2019,2320846.41632
+country/SVN,Slovenia,2020,4797159.69461
+country/SVN,Slovenia,2021,47455711.58264
+country/SVN,Slovenia,2022,196729304.81604
+country/SWE,Sweden,2015,0
+country/SWE,Sweden,2016,0
+country/SWE,Sweden,2017,0
+country/SWE,Sweden,2018,709805808.09819
+country/SWE,Sweden,2019,0
+country/SWE,Sweden,2020,0
+country/SWE,Sweden,2022,940197.35018
+country/SWZ,Eswatini,2005,141723.14563
+country/SWZ,Eswatini,2006,26427.67481
+country/SWZ,Eswatini,2007,79604635.93267
+country/SWZ,Eswatini,2008,10401772.62383
+country/SWZ,Eswatini,2009,50927.35907
+country/SWZ,Eswatini,2010,37913.15187
+country/SWZ,Eswatini,2011,317289.39141
+country/SWZ,Eswatini,2012,3025995.98051
+country/SWZ,Eswatini,2013,978871.58082
+country/SWZ,Eswatini,2014,62914.29782
+country/SWZ,Eswatini,2015,22671677.27105
+country/SWZ,Eswatini,2016,15677856.63784
+country/SWZ,Eswatini,2017,13642024.3972
+country/SWZ,Eswatini,2019,1624494.56054
+country/SWZ,Eswatini,2020,42996.5453
+country/SWZ,Eswatini,2021,9207993.22213
+country/SWZ,Eswatini,2022,2642347.9413
+country/SYC,Seychelles,2005,646.75273
+country/TGO,Togo,2007,2126145.208
+country/TGO,Togo,2009,60445.792
+country/TGO,Togo,2010,1733851.82489
+country/TGO,Togo,2011,21600
+country/TGO,Togo,2013,774285.42775
+country/TGO,Togo,2014,237191.31582
+country/TGO,Togo,2016,119241.02641
+country/TGO,Togo,2017,288457.01772
+country/TGO,Togo,2018,2208483.06723
+country/TGO,Togo,2019,252180.27994
+country/TGO,Togo,2020,2335826.19105
+country/TJK,Tajikistan,2015,24421038.11394
+country/TJK,Tajikistan,2016,3436.45111
+country/TJK,Tajikistan,2017,250.8626
+country/TJK,Tajikistan,2018,996.09887
+country/TJK,Tajikistan,2019,404265.6132
+country/TJK,Tajikistan,2020,4401185.82819
+country/TKM,Turkmenistan,2019,0
+country/TLS,East Timor,2017,0
+country/TON,Tonga,2017,0
+country/TUN,Tunisia,2018,19174771.99743
+country/TUR,Turkey,2015,962859979.14611
+country/TUR,Turkey,2016,439765615.07213
+country/TUR,Turkey,2017,197537253.41675
+country/TUR,Turkey,2018,312727529.55516
+country/TUR,Turkey,2019,840782292.64039
+country/TUR,Turkey,2020,20808385.3879
+country/TUR,Turkey,2021,53953709.79346
+country/TUV,Tuvalu,2020,59940.29804
+country/TZA,Tanzania,2015,1652184.86096
+country/TZA,Tanzania,2016,2597467.24398
+country/TZA,Tanzania,2017,2368262.42309
+country/TZA,Tanzania,2018,4862552.6355
+country/UGA,Uganda,2019,14051.31992
+country/UGA,Uganda,2020,1211993.36076
+country/UGA,Uganda,2021,163708.48309
+country/UGA,Uganda,2022,6483798.28185
+country/UKR,Ukraine,2005,10963438.83544
+country/UKR,Ukraine,2006,24632079.20792
+country/UKR,Ukraine,2007,101822376.23762
+country/UKR,Ukraine,2008,269669959.3712
+country/UKR,Ukraine,2009,23555240.01438
+country/UKR,Ukraine,2010,42170062.75518
+country/UKR,Ukraine,2011,1404480.64662
+country/UKR,Ukraine,2012,8213990.73958
+country/UKR,Ukraine,2013,20993369.19805
+country/UKR,Ukraine,2014,548663.63246
+country/UKR,Ukraine,2015,1246938.61669
+country/UKR,Ukraine,2016,5125653.09789
+country/UKR,Ukraine,2017,12985671.10082
+country/UKR,Ukraine,2018,911797.57725
+country/UKR,Ukraine,2019,5770130.58316
+country/UKR,Ukraine,2020,892077819.53074
+country/UKR,Ukraine,2021,3871891.13911
+country/UKR,Ukraine,2022,1015212.58323
+country/URY,Uruguay,2009,1243160.80291
+country/URY,Uruguay,2010,76156404.51063
+country/URY,Uruguay,2011,10188454.09077
+country/URY,Uruguay,2012,141845618.00242
+country/URY,Uruguay,2013,8980120.35193
+country/URY,Uruguay,2014,32046339.15512
+country/URY,Uruguay,2015,87550275.87696
+country/URY,Uruguay,2016,7501092.44561
+country/URY,Uruguay,2017,474531840.53786
+country/URY,Uruguay,2018,5264751.03579
+country/URY,Uruguay,2019,62306262.50163
+country/URY,Uruguay,2020,209080960.67198
+country/URY,Uruguay,2021,6244253.47605
+country/USA,United States,2015,5557032554
+country/USA,United States,2016,3639485400
+country/USA,United States,2017,4646011127
+country/USA,United States,2018,2757489726
+country/USA,United States,2019,4581495957
+country/USA,United States,2020,4186348428
+country/USA,United States,2021,14751296028
+country/UZB,Uzbekistan,2019,0
+country/UZB,Uzbekistan,2020,0
+country/UZB,Uzbekistan,2021,0
+country/VCT,Saint Vincent and the Grenadines,2009,2342.2784
+country/VCT,Saint Vincent and the Grenadines,2010,12113045.67
+country/VCT,Saint Vincent and the Grenadines,2013,245745.8168

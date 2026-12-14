@@ -1,0 +1,533 @@
+place,name,date,value
+country/AFG,Afghanistan,2018,60
+country/AFG,Afghanistan,2019,80
+country/AFG,Afghanistan,2020,90
+country/AGO,Angola,2018,80
+country/AGO,Angola,2019,90
+country/AGO,Angola,2020,90
+country/ALB,Albania,2019,90
+country/ALB,Albania,2020,100
+country/AND,Andorra,2018,50
+country/AND,Andorra,2019,50
+country/AND,Andorra,2020,50
+country/ARE,United Arab Emirates,2018,100
+country/ARE,United Arab Emirates,2019,100
+country/ARE,United Arab Emirates,2020,100
+country/ARG,Argentina,2018,80
+country/ARG,Argentina,2019,70
+country/ARG,Argentina,2020,80
+country/ARM,Armenia,2018,100
+country/ARM,Armenia,2019,100
+country/ARM,Armenia,2020,100
+country/ATG,Antigua and Barbuda,2018,30
+country/AUS,Australia,2018,100
+country/AUS,Australia,2019,100
+country/AUS,Australia,2020,100
+country/AUT,Austria,2018,90
+country/AUT,Austria,2019,90
+country/AUT,Austria,2020,90
+country/AZE,Azerbaijan,2018,90
+country/AZE,Azerbaijan,2019,90
+country/AZE,Azerbaijan,2020,90
+country/BDI,Burundi,2018,30
+country/BDI,Burundi,2019,50
+country/BDI,Burundi,2020,60
+country/BEL,Belgium,2018,80
+country/BEL,Belgium,2019,80
+country/BEL,Belgium,2020,80
+country/BEN,Benin,2018,60
+country/BEN,Benin,2019,60
+country/BEN,Benin,2020,60
+country/BFA,Burkina Faso,2018,30
+country/BFA,Burkina Faso,2019,40
+country/BFA,Burkina Faso,2020,70
+country/BGD,Bangladesh,2018,80
+country/BGD,Bangladesh,2019,90
+country/BGD,Bangladesh,2020,90
+country/BGR,Bulgaria,2018,70
+country/BGR,Bulgaria,2019,70
+country/BGR,Bulgaria,2020,70
+country/BHR,Bahrain,2018,100
+country/BHR,Bahrain,2019,90
+country/BHS,Bahamas,2018,80
+country/BHS,Bahamas,2019,80
+country/BHS,Bahamas,2020,80
+country/BIH,Bosnia and Herzegovina,2018,30
+country/BIH,Bosnia and Herzegovina,2019,40
+country/BLR,Belarus,2018,100
+country/BLR,Belarus,2020,100
+country/BLZ,Belize,2018,20
+country/BLZ,Belize,2020,50
+country/BOL,Bolivia,2020,50
+country/BRA,Brazil,2018,100
+country/BRA,Brazil,2019,100
+country/BRA,Brazil,2020,100
+country/BRB,Barbados,2020,40
+country/BTN,Bhutan,2018,70
+country/BTN,Bhutan,2019,70
+country/BTN,Bhutan,2020,70
+country/BWA,Botswana,2018,10
+country/BWA,Botswana,2019,20
+country/BWA,Botswana,2020,20
+country/CAF,Central African Republic,2018,0
+country/CAF,Central African Republic,2019,20
+country/CAF,Central African Republic,2020,40
+country/CAN,Canada,2018,100
+country/CAN,Canada,2019,100
+country/CAN,Canada,2020,100
+country/CHE,Switzerland,2019,100
+country/CHL,Chile,2018,80
+country/CHL,Chile,2019,80
+country/CHL,Chile,2020,80
+country/CHN,China,2018,100
+country/CHN,China,2019,100
+country/CHN,China,2020,100
+country/CIV,Côte d'Ivoire,2018,20
+country/CIV,Côte d'Ivoire,2019,20
+country/CIV,Côte d'Ivoire,2020,30
+country/CMR,Cameroon,2018,40
+country/CMR,Cameroon,2019,50
+country/CMR,Cameroon,2020,80
+country/COD,Congo [DRC],2018,60
+country/COD,Congo [DRC],2019,60
+country/COD,Congo [DRC],2020,60
+country/COG,Congo [Republic],2018,60
+country/COG,Congo [Republic],2019,60
+country/COG,Congo [Republic],2020,60
+country/COK,Cook Islands,2018,50
+country/COK,Cook Islands,2019,60
+country/COK,Cook Islands,2020,70
+country/COL,Colombia,2018,70
+country/COL,Colombia,2019,70
+country/COL,Colombia,2020,70
+country/COM,Comoros,2018,40
+country/COM,Comoros,2019,20
+country/COM,Comoros,2020,60
+country/CPV,Cape Verde,2018,50
+country/CPV,Cape Verde,2019,40
+country/CPV,Cape Verde,2020,50
+country/CRI,Costa Rica,2018,70
+country/CRI,Costa Rica,2019,90
+country/CRI,Costa Rica,2020,80
+country/CUB,Cuba,2018,100
+country/CUB,Cuba,2019,20
+country/CYP,Cyprus,2018,70
+country/CYP,Cyprus,2019,70
+country/CYP,Cyprus,2020,70
+country/CZE,Czech Republic,2018,60
+country/CZE,Czech Republic,2019,70
+country/DEU,Germany,2018,100
+country/DEU,Germany,2019,100
+country/DEU,Germany,2020,100
+country/DJI,Djibouti,2018,50
+country/DJI,Djibouti,2019,50
+country/DJI,Djibouti,2020,30
+country/DMA,Dominica,2018,90
+country/DMA,Dominica,2019,90
+country/DNK,Denmark,2018,100
+country/DNK,Denmark,2019,100
+country/DNK,Denmark,2020,100
+country/DOM,Dominican Republic,2018,40
+country/DOM,Dominican Republic,2019,60
+country/DOM,Dominican Republic,2020,60
+country/DZA,Algeria,2018,90
+country/DZA,Algeria,2019,90
+country/DZA,Algeria,2020,50
+country/ECU,Ecuador,2018,80
+country/ECU,Ecuador,2019,90
+country/ECU,Ecuador,2020,90
+country/EGY,Egypt,2018,90
+country/EGY,Egypt,2019,90
+country/EGY,Egypt,2020,90
+country/ERI,Eritrea,2018,50
+country/ERI,Eritrea,2019,60
+country/ERI,Eritrea,2020,50
+country/ESP,Spain,2018,100
+country/ESP,Spain,2019,100
+country/ESP,Spain,2020,100
+country/EST,Estonia,2018,70
+country/EST,Estonia,2019,70
+country/EST,Estonia,2020,70
+country/ETH,Ethiopia,2018,60
+country/ETH,Ethiopia,2019,80
+country/ETH,Ethiopia,2020,80
+country/FIN,Finland,2018,100
+country/FIN,Finland,2019,100
+country/FIN,Finland,2020,90
+country/FJI,Fiji,2018,100
+country/FRA,France,2018,100
+country/FRA,France,2019,100
+country/FRA,France,2020,100
+country/FSM,Federated States of Micronesia,2019,10
+country/FSM,Federated States of Micronesia,2020,40
+country/GAB,Gabon,2018,50
+country/GAB,Gabon,2019,50
+country/GAB,Gabon,2020,60
+country/GBR,United Kingdom,2018,90
+country/GBR,United Kingdom,2019,90
+country/GBR,United Kingdom,2020,90
+country/GEO,Georgia,2018,80
+country/GEO,Georgia,2019,80
+country/GEO,Georgia,2020,80
+country/GHA,Ghana,2018,50
+country/GHA,Ghana,2019,60
+country/GHA,Ghana,2020,60
+country/GIN,Guinea,2018,60
+country/GIN,Guinea,2019,60
+country/GIN,Guinea,2020,50
+country/GMB,Gambia,2018,30
+country/GMB,Gambia,2019,40
+country/GMB,Gambia,2020,40
+country/GNB,Guinea-Bissau,2018,40
+country/GNB,Guinea-Bissau,2019,20
+country/GNB,Guinea-Bissau,2020,50
+country/GNQ,Equatorial Guinea,2018,0
+country/GNQ,Equatorial Guinea,2019,20
+country/GNQ,Equatorial Guinea,2020,20
+country/GRC,Greece,2019,50
+country/GRC,Greece,2020,50
+country/GTM,Guatemala,2018,30
+country/GTM,Guatemala,2019,40
+country/GTM,Guatemala,2020,40
+country/GUY,Guyana,2019,100
+country/GUY,Guyana,2020,100
+country/HND,Honduras,2018,80
+country/HND,Honduras,2019,50
+country/HND,Honduras,2020,80
+country/HRV,Croatia,2018,70
+country/HRV,Croatia,2019,70
+country/HRV,Croatia,2020,70
+country/HTI,Haiti,2018,60
+country/HTI,Haiti,2020,60
+country/HUN,Hungary,2018,90
+country/HUN,Hungary,2019,90
+country/HUN,Hungary,2020,70
+country/IDN,Indonesia,2018,60
+country/IDN,Indonesia,2019,60
+country/IDN,Indonesia,2020,60
+country/IND,India,2018,90
+country/IND,India,2019,90
+country/IND,India,2020,90
+country/IRL,Ireland,2018,70
+country/IRL,Ireland,2019,70
+country/IRL,Ireland,2020,70
+country/IRN,Iran,2018,80
+country/IRN,Iran,2020,90
+country/IRQ,Iraq,2018,90
+country/IRQ,Iraq,2019,70
+country/IRQ,Iraq,2020,70
+country/ISL,Iceland,2018,100
+country/ISL,Iceland,2019,100
+country/ISR,Israel,2018,90
+country/ISR,Israel,2019,90
+country/ITA,Italy,2018,90
+country/ITA,Italy,2019,90
+country/ITA,Italy,2020,80
+country/JAM,Jamaica,2018,90
+country/JAM,Jamaica,2019,100
+country/JAM,Jamaica,2020,100
+country/JOR,Jordan,2018,30
+country/JOR,Jordan,2019,50
+country/JOR,Jordan,2020,50
+country/JPN,Japan,2019,100
+country/JPN,Japan,2020,100
+country/KAZ,Kazakhstan,2018,40
+country/KAZ,Kazakhstan,2019,90
+country/KAZ,Kazakhstan,2020,100
+country/KEN,Kenya,2018,20
+country/KEN,Kenya,2019,20
+country/KEN,Kenya,2020,40
+country/KGZ,Kyrgyzstan,2018,60
+country/KGZ,Kyrgyzstan,2019,50
+country/KGZ,Kyrgyzstan,2020,50
+country/KHM,Cambodia,2018,60
+country/KHM,Cambodia,2019,80
+country/KHM,Cambodia,2020,70
+country/KIR,Kiribati,2018,60
+country/KIR,Kiribati,2020,60
+country/KNA,Saint Kitts and Nevis,2018,70
+country/KNA,Saint Kitts and Nevis,2019,80
+country/KNA,Saint Kitts and Nevis,2020,80
+country/KOR,South Korea,2018,80
+country/KOR,South Korea,2019,80
+country/KOR,South Korea,2020,80
+country/KWT,Kuwait,2018,80
+country/KWT,Kuwait,2019,90
+country/KWT,Kuwait,2020,100
+country/LAO,Laos,2018,50
+country/LAO,Laos,2019,40
+country/LAO,Laos,2020,60
+country/LBN,Lebanon,2018,100
+country/LBN,Lebanon,2019,80
+country/LBN,Lebanon,2020,60
+country/LBR,Liberia,2018,70
+country/LBR,Liberia,2019,70
+country/LBR,Liberia,2020,70
+country/LBY,Libya,2018,40
+country/LBY,Libya,2019,80
+country/LBY,Libya,2020,90
+country/LCA,Saint Lucia,2018,90
+country/LCA,Saint Lucia,2019,90
+country/LCA,Saint Lucia,2020,90
+country/LIE,Liechtenstein,2019,70
+country/LIE,Liechtenstein,2020,70
+country/LKA,Sri Lanka,2018,40
+country/LKA,Sri Lanka,2019,60
+country/LKA,Sri Lanka,2020,90
+country/LSO,Lesotho,2018,40
+country/LSO,Lesotho,2019,40
+country/LSO,Lesotho,2020,70
+country/LTU,Lithuania,2018,90
+country/LTU,Lithuania,2019,90
+country/LTU,Lithuania,2020,90
+country/LUX,Luxembourg,2018,90
+country/LUX,Luxembourg,2019,100
+country/LUX,Luxembourg,2020,90
+country/LVA,Latvia,2018,90
+country/LVA,Latvia,2019,90
+country/LVA,Latvia,2020,90
+country/MAR,Morocco,2018,50
+country/MAR,Morocco,2019,50
+country/MAR,Morocco,2020,50
+country/MCO,Monaco,2018,90
+country/MCO,Monaco,2019,80
+country/MDA,Moldova,2018,70
+country/MDA,Moldova,2019,70
+country/MDA,Moldova,2020,70
+country/MDG,Madagascar,2018,30
+country/MDG,Madagascar,2019,30
+country/MDG,Madagascar,2020,40
+country/MDV,Maldives,2018,70
+country/MDV,Maldives,2019,70
+country/MDV,Maldives,2020,70
+country/MEX,Mexico,2018,100
+country/MEX,Mexico,2019,100
+country/MEX,Mexico,2020,100
+country/MHL,Marshall Islands,2018,20
+country/MHL,Marshall Islands,2020,50
+country/MKD,Macedonia [FYROM],2018,90
+country/MKD,Macedonia [FYROM],2019,60
+country/MKD,Macedonia [FYROM],2020,90
+country/MLI,Mali,2018,50
+country/MLI,Mali,2019,50
+country/MLI,Mali,2020,50
+country/MLT,Malta,2018,70
+country/MLT,Malta,2019,70
+country/MLT,Malta,2020,80
+country/MMR,Myanmar,2018,70
+country/MMR,Myanmar,2019,70
+country/MMR,Myanmar,2020,70
+country/MNE,Montenegro,2018,50
+country/MNE,Montenegro,2019,50
+country/MNE,Montenegro,2020,50
+country/MNG,Mongolia,2018,100
+country/MNG,Mongolia,2019,100
+country/MNG,Mongolia,2020,100
+country/MOZ,Mozambique,2018,50
+country/MOZ,Mozambique,2019,40
+country/MOZ,Mozambique,2020,60
+country/MRT,Mauritania,2018,40
+country/MRT,Mauritania,2019,60
+country/MRT,Mauritania,2020,60
+country/MUS,Mauritius,2018,90
+country/MUS,Mauritius,2019,90
+country/MUS,Mauritius,2020,90
+country/MWI,Malawi,2018,40
+country/MWI,Malawi,2019,40
+country/MWI,Malawi,2020,40
+country/MYS,Malaysia,2018,100
+country/MYS,Malaysia,2019,100
+country/MYS,Malaysia,2020,90
+country/NAM,Namibia,2018,60
+country/NAM,Namibia,2019,60
+country/NAM,Namibia,2020,60
+country/NER,Niger,2018,60
+country/NER,Niger,2019,70
+country/NER,Niger,2020,0
+country/NGA,Nigeria,2018,100
+country/NGA,Nigeria,2019,100
+country/NGA,Nigeria,2020,80
+country/NIC,Nicaragua,2018,30
+country/NIC,Nicaragua,2019,30
+country/NIC,Nicaragua,2020,40
+country/NIU,Niue,2018,80
+country/NIU,Niue,2019,80
+country/NLD,Netherlands,2018,100
+country/NLD,Netherlands,2019,100
+country/NLD,Netherlands,2020,100
+country/NOR,Norway,2018,100
+country/NOR,Norway,2019,100
+country/NOR,Norway,2020,100
+country/NPL,Nepal,2018,20
+country/NPL,Nepal,2019,50
+country/NPL,Nepal,2020,70
+country/NRU,Nauru,2018,50
+country/NZL,New Zealand,2018,100
+country/NZL,New Zealand,2019,100
+country/NZL,New Zealand,2020,100
+country/OMN,Oman,2018,100
+country/OMN,Oman,2019,90
+country/OMN,Oman,2020,90
+country/PAK,Pakistan,2018,80
+country/PAK,Pakistan,2019,50
+country/PAK,Pakistan,2020,50
+country/PAN,Panama,2018,80
+country/PAN,Panama,2019,80
+country/PAN,Panama,2020,80
+country/PER,Peru,2018,50
+country/PER,Peru,2019,50
+country/PER,Peru,2020,50
+country/PHL,Philippines,2019,40
+country/PHL,Philippines,2020,90
+country/PLW,Palau,2018,60
+country/PLW,Palau,2019,30
+country/PLW,Palau,2020,30
+country/PNG,Papua New Guinea,2018,70
+country/PNG,Papua New Guinea,2019,10
+country/POL,Poland,2019,100
+country/POL,Poland,2020,100
+country/PRK,North Korea,2018,40
+country/PRK,North Korea,2019,70
+country/PRK,North Korea,2020,70
+country/PRT,Portugal,2018,100
+country/PRT,Portugal,2019,100
+country/PRT,Portugal,2020,100
+country/PRY,Paraguay,2018,90
+country/PRY,Paraguay,2019,100
+country/PRY,Paraguay,2020,100
+country/QAT,Qatar,2018,80
+country/QAT,Qatar,2019,100
+country/QAT,Qatar,2020,100
+country/ROU,Romania,2018,80
+country/ROU,Romania,2019,90
+country/ROU,Romania,2020,90
+country/RUS,Russia,2018,100
+country/RUS,Russia,2019,100
+country/RUS,Russia,2020,100
+country/RWA,Rwanda,2018,90
+country/RWA,Rwanda,2019,90
+country/RWA,Rwanda,2020,90
+country/SAU,Saudi Arabia,2018,70
+country/SAU,Saudi Arabia,2019,90
+country/SAU,Saudi Arabia,2020,90
+country/SDN,Sudan,2018,90
+country/SDN,Sudan,2019,90
+country/SDN,Sudan,2020,60
+country/SEN,Senegal,2018,70
+country/SEN,Senegal,2019,80
+country/SEN,Senegal,2020,80
+country/SGP,Singapore,2018,100
+country/SGP,Singapore,2019,100
+country/SGP,Singapore,2020,100
+country/SLB,Solomon Islands,2018,50
+country/SLB,Solomon Islands,2020,60
+country/SLE,Sierra Leone,2018,50
+country/SLE,Sierra Leone,2019,50
+country/SLE,Sierra Leone,2020,60
+country/SLV,El Salvador,2018,100
+country/SLV,El Salvador,2019,100
+country/SLV,El Salvador,2020,100
+country/SMR,San Marino,2018,40
+country/SMR,San Marino,2020,40
+country/SOM,Somalia,2018,50
+country/SRB,Serbia,2018,80
+country/SRB,Serbia,2019,90
+country/SRB,Serbia,2020,90
+country/SSD,South Sudan,2018,40
+country/SSD,South Sudan,2019,40
+country/SSD,South Sudan,2020,40
+country/STP,São Tomé and Príncipe,2018,50
+country/STP,São Tomé and Príncipe,2019,40
+country/STP,São Tomé and Príncipe,2020,40
+country/SUR,Suriname,2018,90
+country/SUR,Suriname,2019,70
+country/SUR,Suriname,2020,70
+country/SVK,Slovakia,2018,70
+country/SVK,Slovakia,2019,80
+country/SVK,Slovakia,2020,40
+country/SVN,Slovenia,2018,90
+country/SVN,Slovenia,2019,100
+country/SWE,Sweden,2018,100
+country/SWE,Sweden,2019,100
+country/SWE,Sweden,2020,100
+country/SWZ,Eswatini,2018,30
+country/SWZ,Eswatini,2019,20
+country/SWZ,Eswatini,2020,20
+country/SYC,Seychelles,2018,20
+country/SYC,Seychelles,2019,20
+country/SYC,Seychelles,2020,20
+country/SYR,Syria,2018,90
+country/SYR,Syria,2019,40
+country/SYR,Syria,2020,40
+country/TCD,Chad,2018,30
+country/TCD,Chad,2019,30
+country/TCD,Chad,2020,40
+country/TGO,Togo,2018,30
+country/TGO,Togo,2019,40
+country/TGO,Togo,2020,40
+country/THA,Thailand,2018,90
+country/THA,Thailand,2019,90
+country/THA,Thailand,2020,90
+country/TJK,Tajikistan,2018,40
+country/TJK,Tajikistan,2019,70
+country/TKM,Turkmenistan,2018,70
+country/TKM,Turkmenistan,2019,70
+country/TKM,Turkmenistan,2020,70
+country/TLS,East Timor,2018,70
+country/TLS,East Timor,2019,40
+country/TLS,East Timor,2020,60
+country/TON,Tonga,2018,50
+country/TON,Tonga,2020,50
+country/TTO,Trinidad and Tobago,2018,100
+country/TTO,Trinidad and Tobago,2019,80
+country/TUN,Tunisia,2018,70
+country/TUN,Tunisia,2019,70
+country/TUN,Tunisia,2020,70
+country/TUR,Turkey,2018,70
+country/TUR,Turkey,2019,70
+country/TUR,Turkey,2020,100
+country/TUV,Tuvalu,2018,30
+country/TUV,Tuvalu,2020,30
+country/TZA,Tanzania,2018,60
+country/TZA,Tanzania,2019,60
+country/TZA,Tanzania,2020,60
+country/UGA,Uganda,2018,50
+country/UGA,Uganda,2019,50
+country/UGA,Uganda,2020,60
+country/UKR,Ukraine,2018,90
+country/UKR,Ukraine,2019,70
+country/UKR,Ukraine,2020,90
+country/URY,Uruguay,2018,90
+country/URY,Uruguay,2019,90
+country/URY,Uruguay,2020,50
+country/USA,United States,2018,100
+country/USA,United States,2019,100
+country/USA,United States,2020,100
+country/UZB,Uzbekistan,2018,30
+country/UZB,Uzbekistan,2019,40
+country/UZB,Uzbekistan,2020,50
+country/VAT,Vatican City,2018,20
+country/VAT,Vatican City,2020,30
+country/VCT,Saint Vincent and the Grenadines,2018,70
+country/VCT,Saint Vincent and the Grenadines,2019,70
+country/VEN,Venezuela,2018,90
+country/VEN,Venezuela,2019,90
+country/VEN,Venezuela,2020,90
+country/VNM,Vietnam,2018,80
+country/VNM,Vietnam,2019,70
+country/VNM,Vietnam,2020,80
+country/VUT,Vanuatu,2018,30
+country/VUT,Vanuatu,2020,30
+country/WSM,Samoa,2018,70
+country/YEM,Yemen,2018,40
+country/YEM,Yemen,2019,40
+country/YEM,Yemen,2020,40
+country/ZAF,South Africa,2018,50
+country/ZAF,South Africa,2019,50
+country/ZAF,South Africa,2020,70
+country/ZMB,Zambia,2018,40
+country/ZMB,Zambia,2019,80
+country/ZMB,Zambia,2020,70
+country/ZWE,Zimbabwe,2018,50
+country/ZWE,Zimbabwe,2019,50
+country/ZWE,Zimbabwe,2020,40

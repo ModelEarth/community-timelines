@@ -1,0 +1,565 @@
+place,name,date,value
+country/AFG,Afghanistan,2021,47
+country/AFG,Afghanistan,2022,47
+country/AFG,Afghanistan,2023,47
+country/AGO,Angola,2021,20
+country/AGO,Angola,2022,40
+country/AGO,Angola,2023,27
+country/ALB,Albania,2021,60
+country/ALB,Albania,2022,80
+country/ALB,Albania,2023,80
+country/ARE,United Arab Emirates,2021,100
+country/ARE,United Arab Emirates,2022,100
+country/ARE,United Arab Emirates,2023,87
+country/ARG,Argentina,2021,67
+country/ARG,Argentina,2022,60
+country/ARG,Argentina,2023,53
+country/ARM,Armenia,2021,100
+country/ARM,Armenia,2022,100
+country/ARM,Armenia,2023,53
+country/ATG,Antigua and Barbuda,2021,40
+country/ATG,Antigua and Barbuda,2022,47
+country/ATG,Antigua and Barbuda,2023,33
+country/AUS,Australia,2021,100
+country/AUS,Australia,2022,100
+country/AUS,Australia,2023,100
+country/AUT,Austria,2021,87
+country/AUT,Austria,2022,87
+country/AUT,Austria,2023,87
+country/AZE,Azerbaijan,2021,47
+country/AZE,Azerbaijan,2022,40
+country/AZE,Azerbaijan,2023,40
+country/BDI,Burundi,2021,33
+country/BDI,Burundi,2022,53
+country/BDI,Burundi,2023,33
+country/BEL,Belgium,2021,87
+country/BEL,Belgium,2022,87
+country/BEL,Belgium,2023,93
+country/BEN,Benin,2021,40
+country/BEN,Benin,2022,33
+country/BEN,Benin,2023,20
+country/BFA,Burkina Faso,2021,67
+country/BFA,Burkina Faso,2022,67
+country/BFA,Burkina Faso,2023,60
+country/BGD,Bangladesh,2021,53
+country/BGD,Bangladesh,2022,53
+country/BGD,Bangladesh,2023,67
+country/BGR,Bulgaria,2021,73
+country/BGR,Bulgaria,2022,73
+country/BGR,Bulgaria,2023,73
+country/BHR,Bahrain,2021,73
+country/BHR,Bahrain,2022,87
+country/BHR,Bahrain,2023,80
+country/BHS,Bahamas,2021,53
+country/BHS,Bahamas,2022,20
+country/BHS,Bahamas,2023,33
+country/BIH,Bosnia and Herzegovina,2021,27
+country/BIH,Bosnia and Herzegovina,2022,27
+country/BIH,Bosnia and Herzegovina,2023,27
+country/BLR,Belarus,2021,80
+country/BLR,Belarus,2022,80
+country/BLR,Belarus,2023,87
+country/BLZ,Belize,2021,60
+country/BLZ,Belize,2022,80
+country/BLZ,Belize,2023,87
+country/BOL,Bolivia,2021,47
+country/BOL,Bolivia,2022,40
+country/BOL,Bolivia,2023,40
+country/BRA,Brazil,2021,80
+country/BRA,Brazil,2022,80
+country/BRA,Brazil,2023,80
+country/BRB,Barbados,2022,67
+country/BRB,Barbados,2023,67
+country/BRN,Brunei,2023,60
+country/BTN,Bhutan,2021,47
+country/BTN,Bhutan,2022,60
+country/BTN,Bhutan,2023,53
+country/BWA,Botswana,2021,27
+country/BWA,Botswana,2022,33
+country/BWA,Botswana,2023,47
+country/CAF,Central African Republic,2021,20
+country/CAF,Central African Republic,2022,20
+country/CAF,Central African Republic,2023,20
+country/CAN,Canada,2021,100
+country/CAN,Canada,2022,100
+country/CAN,Canada,2023,100
+country/CHE,Switzerland,2021,73
+country/CHE,Switzerland,2022,87
+country/CHE,Switzerland,2023,87
+country/CHL,Chile,2021,80
+country/CHL,Chile,2022,100
+country/CHL,Chile,2023,100
+country/CHN,China,2021,100
+country/CHN,China,2022,100
+country/CHN,China,2023,87
+country/CIV,Côte d'Ivoire,2021,40
+country/CIV,Côte d'Ivoire,2022,73
+country/CIV,Côte d'Ivoire,2023,60
+country/CMR,Cameroon,2021,20
+country/CMR,Cameroon,2022,27
+country/CMR,Cameroon,2023,27
+country/COD,Congo [DRC],2021,27
+country/COD,Congo [DRC],2022,40
+country/COD,Congo [DRC],2023,27
+country/COG,Congo [Republic],2021,47
+country/COG,Congo [Republic],2022,33
+country/COG,Congo [Republic],2023,33
+country/COK,Cook Islands,2021,53
+country/COK,Cook Islands,2022,80
+country/COK,Cook Islands,2023,80
+country/COL,Colombia,2021,67
+country/COL,Colombia,2022,73
+country/COL,Colombia,2023,67
+country/COM,Comoros,2021,40
+country/COM,Comoros,2022,40
+country/COM,Comoros,2023,60
+country/CPV,Cape Verde,2021,53
+country/CPV,Cape Verde,2022,40
+country/CPV,Cape Verde,2023,40
+country/CRI,Costa Rica,2021,53
+country/CRI,Costa Rica,2022,60
+country/CRI,Costa Rica,2023,60
+country/CUB,Cuba,2021,100
+country/CUB,Cuba,2022,100
+country/CUB,Cuba,2023,93
+country/CYP,Cyprus,2021,47
+country/CYP,Cyprus,2022,53
+country/CYP,Cyprus,2023,67
+country/CZE,Czech Republic,2021,87
+country/CZE,Czech Republic,2022,87
+country/CZE,Czech Republic,2023,87
+country/DEU,Germany,2021,100
+country/DEU,Germany,2022,93
+country/DEU,Germany,2023,93
+country/DJI,Djibouti,2021,33
+country/DJI,Djibouti,2022,33
+country/DJI,Djibouti,2023,27
+country/DMA,Dominica,2021,60
+country/DMA,Dominica,2022,60
+country/DMA,Dominica,2023,53
+country/DNK,Denmark,2021,100
+country/DNK,Denmark,2022,100
+country/DNK,Denmark,2023,100
+country/DOM,Dominican Republic,2021,40
+country/DOM,Dominican Republic,2022,40
+country/DOM,Dominican Republic,2023,47
+country/DZA,Algeria,2021,60
+country/DZA,Algeria,2022,60
+country/DZA,Algeria,2023,60
+country/ECU,Ecuador,2021,47
+country/ECU,Ecuador,2022,27
+country/ECU,Ecuador,2023,53
+country/EGY,Egypt,2021,80
+country/EGY,Egypt,2022,80
+country/EGY,Egypt,2023,80
+country/ERI,Eritrea,2021,27
+country/ERI,Eritrea,2022,47
+country/ERI,Eritrea,2023,60
+country/ESP,Spain,2021,100
+country/ESP,Spain,2022,73
+country/ESP,Spain,2023,73
+country/EST,Estonia,2021,60
+country/EST,Estonia,2022,60
+country/EST,Estonia,2023,53
+country/ETH,Ethiopia,2021,73
+country/ETH,Ethiopia,2022,67
+country/ETH,Ethiopia,2023,60
+country/FIN,Finland,2021,93
+country/FIN,Finland,2022,93
+country/FIN,Finland,2023,93
+country/FJI,Fiji,2021,27
+country/FJI,Fiji,2022,27
+country/FJI,Fiji,2023,27
+country/FRA,France,2021,80
+country/FRA,France,2022,80
+country/FRA,France,2023,80
+country/FSM,Federated States of Micronesia,2021,53
+country/FSM,Federated States of Micronesia,2022,53
+country/FSM,Federated States of Micronesia,2023,53
+country/GAB,Gabon,2021,27
+country/GAB,Gabon,2022,47
+country/GAB,Gabon,2023,40
+country/GBR,United Kingdom,2021,100
+country/GBR,United Kingdom,2022,100
+country/GBR,United Kingdom,2023,100
+country/GEO,Georgia,2021,60
+country/GEO,Georgia,2022,80
+country/GEO,Georgia,2023,87
+country/GHA,Ghana,2021,47
+country/GHA,Ghana,2022,47
+country/GHA,Ghana,2023,47
+country/GIN,Guinea,2021,40
+country/GIN,Guinea,2022,40
+country/GIN,Guinea,2023,40
+country/GMB,Gambia,2021,53
+country/GMB,Gambia,2022,33
+country/GMB,Gambia,2023,47
+country/GNB,Guinea-Bissau,2021,40
+country/GNB,Guinea-Bissau,2022,33
+country/GNB,Guinea-Bissau,2023,33
+country/GNQ,Equatorial Guinea,2021,33
+country/GNQ,Equatorial Guinea,2022,53
+country/GNQ,Equatorial Guinea,2023,40
+country/GRC,Greece,2021,73
+country/GRC,Greece,2022,73
+country/GRC,Greece,2023,60
+country/GRD,Grenada,2022,27
+country/GRD,Grenada,2023,33
+country/GTM,Guatemala,2021,27
+country/GTM,Guatemala,2022,33
+country/GTM,Guatemala,2023,20
+country/GUY,Guyana,2021,93
+country/GUY,Guyana,2022,40
+country/GUY,Guyana,2023,27
+country/HND,Honduras,2021,47
+country/HND,Honduras,2022,33
+country/HND,Honduras,2023,20
+country/HRV,Croatia,2021,60
+country/HRV,Croatia,2022,73
+country/HRV,Croatia,2023,73
+country/HTI,Haiti,2021,33
+country/HTI,Haiti,2022,40
+country/HTI,Haiti,2023,40
+country/HUN,Hungary,2021,87
+country/HUN,Hungary,2022,87
+country/HUN,Hungary,2023,87
+country/IDN,Indonesia,2021,60
+country/IDN,Indonesia,2022,60
+country/IDN,Indonesia,2023,60
+country/IND,India,2021,47
+country/IND,India,2022,53
+country/IND,India,2023,53
+country/IRL,Ireland,2021,93
+country/IRL,Ireland,2022,73
+country/IRL,Ireland,2023,80
+country/IRN,Iran,2021,73
+country/IRN,Iran,2022,73
+country/IRN,Iran,2023,80
+country/IRQ,Iraq,2021,33
+country/IRQ,Iraq,2022,47
+country/IRQ,Iraq,2023,53
+country/ISL,Iceland,2021,67
+country/ISL,Iceland,2022,67
+country/ISL,Iceland,2023,60
+country/ISR,Israel,2022,73
+country/ISR,Israel,2023,80
+country/ITA,Italy,2021,80
+country/ITA,Italy,2022,47
+country/ITA,Italy,2023,53
+country/JAM,Jamaica,2021,73
+country/JAM,Jamaica,2022,67
+country/JAM,Jamaica,2023,47
+country/JOR,Jordan,2021,53
+country/JOR,Jordan,2022,53
+country/JOR,Jordan,2023,53
+country/JPN,Japan,2021,100
+country/JPN,Japan,2022,100
+country/JPN,Japan,2023,100
+country/KAZ,Kazakhstan,2021,73
+country/KAZ,Kazakhstan,2022,67
+country/KAZ,Kazakhstan,2023,67
+country/KEN,Kenya,2021,73
+country/KEN,Kenya,2022,60
+country/KEN,Kenya,2023,60
+country/KGZ,Kyrgyzstan,2021,40
+country/KGZ,Kyrgyzstan,2022,40
+country/KGZ,Kyrgyzstan,2023,47
+country/KHM,Cambodia,2021,53
+country/KHM,Cambodia,2022,53
+country/KHM,Cambodia,2023,67
+country/KIR,Kiribati,2021,73
+country/KIR,Kiribati,2023,40
+country/KNA,Saint Kitts and Nevis,2021,80
+country/KNA,Saint Kitts and Nevis,2022,93
+country/KNA,Saint Kitts and Nevis,2023,60
+country/KOR,South Korea,2021,100
+country/KOR,South Korea,2022,100
+country/KOR,South Korea,2023,100
+country/KWT,Kuwait,2021,100
+country/KWT,Kuwait,2022,100
+country/KWT,Kuwait,2023,100
+country/LAO,Laos,2021,60
+country/LAO,Laos,2022,47
+country/LAO,Laos,2023,47
+country/LBN,Lebanon,2021,60
+country/LBN,Lebanon,2022,60
+country/LBN,Lebanon,2023,60
+country/LBR,Liberia,2021,53
+country/LBR,Liberia,2022,40
+country/LBR,Liberia,2023,33
+country/LBY,Libya,2021,33
+country/LBY,Libya,2022,40
+country/LBY,Libya,2023,40
+country/LCA,Saint Lucia,2021,33
+country/LCA,Saint Lucia,2022,33
+country/LCA,Saint Lucia,2023,33
+country/LIE,Liechtenstein,2021,53
+country/LIE,Liechtenstein,2022,60
+country/LIE,Liechtenstein,2023,67
+country/LKA,Sri Lanka,2021,47
+country/LKA,Sri Lanka,2022,33
+country/LKA,Sri Lanka,2023,60
+country/LSO,Lesotho,2021,40
+country/LSO,Lesotho,2022,27
+country/LSO,Lesotho,2023,33
+country/LTU,Lithuania,2021,60
+country/LTU,Lithuania,2022,67
+country/LTU,Lithuania,2023,73
+country/LUX,Luxembourg,2021,73
+country/LUX,Luxembourg,2022,67
+country/LUX,Luxembourg,2023,67
+country/LVA,Latvia,2021,67
+country/LVA,Latvia,2022,67
+country/LVA,Latvia,2023,67
+country/MAR,Morocco,2021,47
+country/MAR,Morocco,2022,47
+country/MAR,Morocco,2023,53
+country/MCO,Monaco,2021,73
+country/MCO,Monaco,2022,73
+country/MCO,Monaco,2023,93
+country/MDA,Moldova,2021,67
+country/MDA,Moldova,2022,60
+country/MDA,Moldova,2023,60
+country/MDG,Madagascar,2021,20
+country/MDG,Madagascar,2022,27
+country/MDG,Madagascar,2023,40
+country/MDV,Maldives,2021,47
+country/MDV,Maldives,2022,60
+country/MDV,Maldives,2023,60
+country/MEX,Mexico,2021,73
+country/MEX,Mexico,2022,53
+country/MEX,Mexico,2023,60
+country/MHL,Marshall Islands,2023,40
+country/MKD,Macedonia [FYROM],2021,60
+country/MKD,Macedonia [FYROM],2022,60
+country/MKD,Macedonia [FYROM],2023,60
+country/MLI,Mali,2021,40
+country/MLI,Mali,2022,40
+country/MLI,Mali,2023,47
+country/MLT,Malta,2021,93
+country/MLT,Malta,2022,93
+country/MLT,Malta,2023,93
+country/MMR,Myanmar,2021,53
+country/MMR,Myanmar,2022,60
+country/MMR,Myanmar,2023,67
+country/MNE,Montenegro,2021,27
+country/MNE,Montenegro,2022,53
+country/MNE,Montenegro,2023,53
+country/MNG,Mongolia,2021,80
+country/MNG,Mongolia,2022,80
+country/MNG,Mongolia,2023,60
+country/MOZ,Mozambique,2021,60
+country/MOZ,Mozambique,2022,80
+country/MOZ,Mozambique,2023,53
+country/MRT,Mauritania,2021,20
+country/MRT,Mauritania,2022,33
+country/MRT,Mauritania,2023,27
+country/MUS,Mauritius,2021,47
+country/MUS,Mauritius,2022,47
+country/MUS,Mauritius,2023,47
+country/MWI,Malawi,2021,60
+country/MWI,Malawi,2022,47
+country/MWI,Malawi,2023,47
+country/MYS,Malaysia,2021,80
+country/MYS,Malaysia,2022,87
+country/MYS,Malaysia,2023,87
+country/NAM,Namibia,2021,67
+country/NAM,Namibia,2022,67
+country/NAM,Namibia,2023,67
+country/NER,Niger,2021,40
+country/NER,Niger,2022,27
+country/NER,Niger,2023,40
+country/NGA,Nigeria,2021,47
+country/NGA,Nigeria,2022,33
+country/NGA,Nigeria,2023,40
+country/NIC,Nicaragua,2021,60
+country/NIC,Nicaragua,2022,60
+country/NIC,Nicaragua,2023,67
+country/NIU,Niue,2022,80
+country/NIU,Niue,2023,60
+country/NLD,Netherlands,2021,87
+country/NLD,Netherlands,2022,87
+country/NLD,Netherlands,2023,87
+country/NOR,Norway,2021,87
+country/NOR,Norway,2022,87
+country/NOR,Norway,2023,87
+country/NPL,Nepal,2021,27
+country/NPL,Nepal,2022,53
+country/NPL,Nepal,2023,53
+country/NRU,Nauru,2023,40
+country/NZL,New Zealand,2021,67
+country/NZL,New Zealand,2022,67
+country/NZL,New Zealand,2023,67
+country/OMN,Oman,2021,87
+country/OMN,Oman,2022,93
+country/OMN,Oman,2023,93
+country/PAK,Pakistan,2021,40
+country/PAK,Pakistan,2022,40
+country/PAK,Pakistan,2023,40
+country/PAN,Panama,2021,80
+country/PAN,Panama,2022,80
+country/PAN,Panama,2023,53
+country/PER,Peru,2021,40
+country/PER,Peru,2022,40
+country/PER,Peru,2023,47
+country/PHL,Philippines,2021,47
+country/PHL,Philippines,2022,60
+country/PHL,Philippines,2023,60
+country/PLW,Palau,2021,40
+country/PLW,Palau,2023,40
+country/PNG,Papua New Guinea,2023,47
+country/POL,Poland,2021,53
+country/POL,Poland,2022,87
+country/POL,Poland,2023,53
+country/PRK,North Korea,2021,80
+country/PRK,North Korea,2022,80
+country/PRK,North Korea,2023,47
+country/PRT,Portugal,2021,93
+country/PRT,Portugal,2022,93
+country/PRT,Portugal,2023,100
+country/PRY,Paraguay,2021,33
+country/PRY,Paraguay,2022,53
+country/PRY,Paraguay,2023,53
+country/QAT,Qatar,2021,67
+country/QAT,Qatar,2022,87
+country/QAT,Qatar,2023,93
+country/ROU,Romania,2021,80
+country/ROU,Romania,2022,80
+country/ROU,Romania,2023,40
+country/RUS,Russia,2021,100
+country/RUS,Russia,2022,100
+country/RUS,Russia,2023,100
+country/RWA,Rwanda,2021,60
+country/RWA,Rwanda,2022,60
+country/RWA,Rwanda,2023,60
+country/SAU,Saudi Arabia,2021,93
+country/SAU,Saudi Arabia,2022,100
+country/SAU,Saudi Arabia,2023,100
+country/SDN,Sudan,2021,33
+country/SDN,Sudan,2022,47
+country/SDN,Sudan,2023,47
+country/SEN,Senegal,2021,40
+country/SEN,Senegal,2022,33
+country/SEN,Senegal,2023,27
+country/SGP,Singapore,2021,100
+country/SGP,Singapore,2022,100
+country/SGP,Singapore,2023,100
+country/SLB,Solomon Islands,2021,47
+country/SLB,Solomon Islands,2023,40
+country/SLE,Sierra Leone,2021,40
+country/SLE,Sierra Leone,2022,40
+country/SLE,Sierra Leone,2023,33
+country/SLV,El Salvador,2021,67
+country/SLV,El Salvador,2022,80
+country/SLV,El Salvador,2023,87
+country/SMR,San Marino,2021,27
+country/SMR,San Marino,2023,27
+country/SOM,Somalia,2021,27
+country/SOM,Somalia,2022,40
+country/SOM,Somalia,2023,40
+country/SRB,Serbia,2021,67
+country/SRB,Serbia,2022,67
+country/SRB,Serbia,2023,67
+country/SSD,South Sudan,2021,40
+country/SSD,South Sudan,2022,27
+country/SSD,South Sudan,2023,40
+country/STP,São Tomé and Príncipe,2021,40
+country/STP,São Tomé and Príncipe,2022,40
+country/STP,São Tomé and Príncipe,2023,33
+country/SUR,Suriname,2021,73
+country/SUR,Suriname,2022,73
+country/SUR,Suriname,2023,73
+country/SVK,Slovakia,2021,80
+country/SVK,Slovakia,2022,53
+country/SVK,Slovakia,2023,60
+country/SVN,Slovenia,2021,87
+country/SVN,Slovenia,2022,93
+country/SVN,Slovenia,2023,93
+country/SWE,Sweden,2021,80
+country/SWE,Sweden,2022,80
+country/SWE,Sweden,2023,80
+country/SWZ,Eswatini,2021,60
+country/SWZ,Eswatini,2022,27
+country/SWZ,Eswatini,2023,73
+country/SYC,Seychelles,2021,60
+country/SYC,Seychelles,2022,67
+country/SYC,Seychelles,2023,67
+country/SYR,Syria,2021,53
+country/SYR,Syria,2022,53
+country/SYR,Syria,2023,40
+country/TCD,Chad,2021,53
+country/TCD,Chad,2022,53
+country/TCD,Chad,2023,33
+country/TGO,Togo,2021,60
+country/TGO,Togo,2022,53
+country/TGO,Togo,2023,60
+country/THA,Thailand,2021,80
+country/THA,Thailand,2022,80
+country/THA,Thailand,2023,80
+country/TJK,Tajikistan,2021,40
+country/TJK,Tajikistan,2022,73
+country/TJK,Tajikistan,2023,73
+country/TKM,Turkmenistan,2021,80
+country/TKM,Turkmenistan,2022,80
+country/TKM,Turkmenistan,2023,80
+country/TLS,East Timor,2021,40
+country/TLS,East Timor,2022,60
+country/TLS,East Timor,2023,53
+country/TON,Tonga,2021,60
+country/TON,Tonga,2022,73
+country/TON,Tonga,2023,73
+country/TTO,Trinidad and Tobago,2022,60
+country/TTO,Trinidad and Tobago,2023,60
+country/TUN,Tunisia,2021,47
+country/TUN,Tunisia,2022,53
+country/TUN,Tunisia,2023,53
+country/TUR,Turkey,2022,80
+country/TUR,Turkey,2023,87
+country/TUV,Tuvalu,2021,93
+country/TZA,Tanzania,2021,67
+country/TZA,Tanzania,2022,73
+country/TZA,Tanzania,2023,60
+country/UGA,Uganda,2021,33
+country/UGA,Uganda,2022,20
+country/UGA,Uganda,2023,27
+country/UKR,Ukraine,2021,40
+country/UKR,Ukraine,2022,47
+country/UKR,Ukraine,2023,60
+country/URY,Uruguay,2021,73
+country/URY,Uruguay,2022,73
+country/URY,Uruguay,2023,80
+country/USA,United States,2021,100
+country/USA,United States,2022,100
+country/USA,United States,2023,100
+country/UZB,Uzbekistan,2021,73
+country/UZB,Uzbekistan,2022,73
+country/UZB,Uzbekistan,2023,33
+country/VAT,Vatican City,2022,40
+country/VAT,Vatican City,2023,40
+country/VCT,Saint Vincent and the Grenadines,2021,20
+country/VCT,Saint Vincent and the Grenadines,2022,53
+country/VCT,Saint Vincent and the Grenadines,2023,53
+country/VEN,Venezuela,2021,53
+country/VEN,Venezuela,2022,80
+country/VEN,Venezuela,2023,40
+country/VNM,Vietnam,2021,53
+country/VNM,Vietnam,2022,53
+country/VNM,Vietnam,2023,53
+country/VUT,Vanuatu,2021,67
+country/VUT,Vanuatu,2022,33
+country/VUT,Vanuatu,2023,47
+country/WSM,Samoa,2021,33
+country/WSM,Samoa,2022,47
+country/WSM,Samoa,2023,47
+country/YEM,Yemen,2021,60
+country/YEM,Yemen,2022,40
+country/YEM,Yemen,2023,27
+country/ZAF,South Africa,2021,53
+country/ZAF,South Africa,2022,73
+country/ZAF,South Africa,2023,53
+country/ZMB,Zambia,2021,67
+country/ZMB,Zambia,2022,60
+country/ZMB,Zambia,2023,47
+country/ZWE,Zimbabwe,2021,53
+country/ZWE,Zimbabwe,2022,67
+country/ZWE,Zimbabwe,2023,60

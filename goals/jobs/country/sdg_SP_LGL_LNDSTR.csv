@@ -1,0 +1,362 @@
+place,name,date,value
+country/AFG,Afghanistan,2015,79.38922
+country/ALB,Albania,2018,64.0227
+country/ARM,Armenia,2016,71.32303
+country/AUS,Australia,2015,66.39903
+country/AUS,Australia,2016,65.76188
+country/AUS,Australia,2017,66.01131
+country/AUS,Australia,2018,66.16299
+country/AUS,Australia,2019,66.10037
+country/AUS,Australia,2020,66.39884
+country/AUS,Australia,2021,65.79302
+country/AUT,Austria,2015,55.6749
+country/AUT,Austria,2016,54.57056
+country/AUT,Austria,2017,54.49209
+country/AUT,Austria,2018,55.42986
+country/AUT,Austria,2019,54.68038
+country/AUT,Austria,2020,54.82099
+country/AUT,Austria,2021,53.94303
+country/AUT,Austria,2022,51.77149
+country/BDI,Burundi,2016,90.8661
+country/BEL,Belgium,2011,99
+country/BEL,Belgium,2015,71.19396
+country/BEL,Belgium,2016,70.86018
+country/BEL,Belgium,2017,72.76849
+country/BEL,Belgium,2018,72.24167
+country/BEL,Belgium,2019,71.11034
+country/BEL,Belgium,2020,71.21819
+country/BEL,Belgium,2021,71.44826
+country/BEL,Belgium,2022,72.74087
+country/BEN,Benin,2017,47.2252
+country/BEN,Benin,2018,63.44189
+country/BEN,Benin,2021,67.92159
+country/BFA,Burkina Faso,2018,83.00368
+country/BFA,Burkina Faso,2021,86.5118
+country/BGR,Bulgaria,2015,82.35374
+country/BGR,Bulgaria,2016,82.1879
+country/BGR,Bulgaria,2017,82.77627
+country/BGR,Bulgaria,2018,83.53625
+country/BGR,Bulgaria,2019,84.09413
+country/BGR,Bulgaria,2020,84.52653
+country/BGR,Bulgaria,2021,85.04169
+country/BGR,Bulgaria,2022,85.40822
+country/CAN,Canada,2015,74.65526
+country/CAN,Canada,2016,73.79548
+country/CAN,Canada,2017,74.54028
+country/CAN,Canada,2018,74.87113
+country/CAN,Canada,2019,75.57919
+country/CHE,Switzerland,2015,43.19727
+country/CHE,Switzerland,2016,42.34032
+country/CHE,Switzerland,2018,42.81253
+country/CHE,Switzerland,2019,42.34723
+country/CHE,Switzerland,2020,42.53205
+country/CHE,Switzerland,2021,42.13528
+country/CHL,Chile,2015,65.07889
+country/CHL,Chile,2017,61.71605
+country/CHL,Chile,2020,62.96553
+country/CHL,Chile,2022,58.83921
+country/CIV,Côte d'Ivoire,2018,56.00197
+country/CIV,Côte d'Ivoire,2021,59.07092
+country/CMR,Cameroon,2018,47.38027
+country/COL,Colombia,2015,42.64293
+country/COL,Colombia,2016,42.41818
+country/COL,Colombia,2017,41.03929
+country/COL,Colombia,2018,39.87058
+country/COL,Colombia,2019,39.30411
+country/COL,Colombia,2020,37.77468
+country/COL,Colombia,2021,35.93027
+country/COL,Colombia,2022,37.43346
+country/CRI,Costa Rica,2011,97.8
+country/CRI,Costa Rica,2015,71.14154
+country/CRI,Costa Rica,2016,71.88309
+country/CRI,Costa Rica,2017,72.82833
+country/CRI,Costa Rica,2018,70.91205
+country/CRI,Costa Rica,2019,70.6008
+country/CRI,Costa Rica,2020,72.1769
+country/CRI,Costa Rica,2021,73.9054
+country/CRI,Costa Rica,2022,73.86846
+country/CUB,Cuba,2019,90
+country/CYP,Cyprus,2015,73.02564
+country/CYP,Cyprus,2016,72.44306
+country/CYP,Cyprus,2017,70.71796
+country/CYP,Cyprus,2018,70.12947
+country/CYP,Cyprus,2019,67.86349
+country/CYP,Cyprus,2020,68.55947
+country/CYP,Cyprus,2021,69.8443
+country/CYP,Cyprus,2022,69.61746
+country/CZE,Czech Republic,2015,77.8726
+country/CZE,Czech Republic,2016,78.46455
+country/CZE,Czech Republic,2017,78.63926
+country/CZE,Czech Republic,2018,78.86182
+country/CZE,Czech Republic,2019,78.47563
+country/CZE,Czech Republic,2020,78.91713
+country/CZE,Czech Republic,2021,78.18571
+country/CZE,Czech Republic,2022,77.14654
+country/DEU,Germany,2015,51.74093
+country/DEU,Germany,2016,51.62527
+country/DEU,Germany,2017,51.31405
+country/DEU,Germany,2018,51.19743
+country/DEU,Germany,2019,50.8588
+country/DEU,Germany,2020,49.93466
+country/DEU,Germany,2021,49.45812
+country/DEU,Germany,2022,47.03395
+country/DNK,Denmark,2015,62.36698
+country/DNK,Denmark,2016,61.70595
+country/DNK,Denmark,2017,61.80906
+country/DNK,Denmark,2018,60.59954
+country/DNK,Denmark,2019,60.4016
+country/DNK,Denmark,2020,59.12201
+country/DNK,Denmark,2021,58.7137
+country/DNK,Denmark,2022,59.13825
+country/ESP,Spain,2015,78.30543
+country/ESP,Spain,2016,78.0463
+country/ESP,Spain,2017,77.31538
+country/ESP,Spain,2018,76.18508
+country/ESP,Spain,2019,75.98408
+country/ESP,Spain,2020,75.60799
+country/ESP,Spain,2021,76.2526
+country/ESP,Spain,2022,76.40063
+country/EST,Estonia,2015,81.37562
+country/EST,Estonia,2016,81.09175
+country/EST,Estonia,2017,81.34628
+country/EST,Estonia,2018,82.11863
+country/EST,Estonia,2019,81.27363
+country/EST,Estonia,2020,81.27439
+country/EST,Estonia,2021,81.2013
+country/EST,Estonia,2022,81.72999
+country/ETH,Ethiopia,2016,74.11411
+country/ETH,Ethiopia,2021,88.1721
+country/FIN,Finland,2015,72.69574
+country/FIN,Finland,2016,71.5716
+country/FIN,Finland,2017,71.42576
+country/FIN,Finland,2018,71.60531
+country/FIN,Finland,2019,71.05036
+country/FIN,Finland,2020,70.69381
+country/FIN,Finland,2021,70.33106
+country/FIN,Finland,2022,69.49308
+country/FRA,France,2015,64.17986
+country/FRA,France,2016,64.92274
+country/FRA,France,2017,64.37263
+country/FRA,France,2018,65.09639
+country/FRA,France,2019,64.01897
+country/FRA,France,2020,63.55722
+country/FRA,France,2021,64.65693
+country/FRA,France,2022,63.38668
+country/GAB,Gabon,2019,31.25969
+country/GBR,United Kingdom,2015,70.0409
+country/GBR,United Kingdom,2016,69.81575
+country/GBR,United Kingdom,2017,69.53203
+country/GBR,United Kingdom,2018,70.23579
+country/GBR,United Kingdom,2019,70.42594
+country/GBR,United Kingdom,2020,71.02427
+country/GBR,United Kingdom,2021,70.78803
+country/GHA,Ghana,2022,42.88607
+country/GIN,Guinea,2018,60.73917
+country/GMB,Gambia,2019,40.95928
+country/GNB,Guinea-Bissau,2018,78.84821
+country/GNB,Guinea-Bissau,2021,81.48997
+country/GRC,Greece,2015,75.08603
+country/GRC,Greece,2016,73.70474
+country/GRC,Greece,2017,73.23725
+country/GRC,Greece,2018,73.45844
+country/GRC,Greece,2019,75.41177
+country/GRC,Greece,2020,73.86388
+country/GRC,Greece,2021,73.30928
+country/GRC,Greece,2022,72.82485
+country/HRV,Croatia,2016,89.78624
+country/HRV,Croatia,2017,90.57561
+country/HRV,Croatia,2018,89.97114
+country/HRV,Croatia,2019,89.50433
+country/HRV,Croatia,2020,91.37841
+country/HRV,Croatia,2021,90.16981
+country/HRV,Croatia,2022,91.02712
+country/HUN,Hungary,2015,84.22997
+country/HUN,Hungary,2016,86.40071
+country/HUN,Hungary,2017,85.17567
+country/HUN,Hungary,2018,85.89527
+country/HUN,Hungary,2019,91.72552
+country/HUN,Hungary,2020,91.51434
+country/HUN,Hungary,2021,91.5094
+country/HUN,Hungary,2022,90.15586
+country/IDN,Indonesia,2017,80.44852
+country/IRL,Ireland,2015,69.96485
+country/IRL,Ireland,2016,70.92281
+country/IRL,Ireland,2017,70.69519
+country/IRL,Ireland,2018,70.3472
+country/IRL,Ireland,2019,68.64826
+country/IRL,Ireland,2020,69.32118
+country/IRL,Ireland,2021,70.05199
+country/IRL,Ireland,2022,70.37331
+country/ISL,Iceland,2015,77.10217
+country/ISL,Iceland,2016,78.62246
+country/ISL,Iceland,2018,73.05703
+country/ITA,Italy,2015,72.88556
+country/ITA,Italy,2016,72.27472
+country/ITA,Italy,2017,72.43387
+country/ITA,Italy,2018,72.38135
+country/ITA,Italy,2019,72.37317
+country/ITA,Italy,2020,75.12185
+country/ITA,Italy,2021,73.71928
+country/ITA,Italy,2022,74.26853
+country/JPN,Japan,2016,80.55249
+country/JPN,Japan,2018,80.39474
+country/JPN,Japan,2019,80.96264
+country/JPN,Japan,2020,81.63265
+country/JPN,Japan,2021,82.54386
+country/KEN,Kenya,2022,60.32243
+country/KGZ,Kyrgyzstan,2020,96.1
+country/KHM,Cambodia,2019,93.33044
+country/KHM,Cambodia,2021,76.599
+country/KOR,South Korea,2016,96
+country/LBR,Liberia,2019,52.7754
+country/LBY,Libya,2022,91.8
+country/LSO,Lesotho,2013,91.4
+country/LTU,Lithuania,2015,89.47106
+country/LTU,Lithuania,2016,90.42181
+country/LTU,Lithuania,2017,89.59734
+country/LTU,Lithuania,2018,90.02999
+country/LTU,Lithuania,2019,90.70115
+country/LTU,Lithuania,2020,91.2364
+country/LTU,Lithuania,2021,89.77865
+country/LTU,Lithuania,2022,88.64515
+country/LUX,Luxembourg,2015,73.23933
+country/LUX,Luxembourg,2016,73.82582
+country/LUX,Luxembourg,2017,74.41044
+country/LUX,Luxembourg,2018,71.11871
+country/LUX,Luxembourg,2019,70.68144
+country/LUX,Luxembourg,2020,68.62717
+country/LUX,Luxembourg,2021,70.9859
+country/LUX,Luxembourg,2022,72.22149
+country/LVA,Latvia,2015,80.08908
+country/LVA,Latvia,2016,80.94903
+country/LVA,Latvia,2017,81.10623
+country/LVA,Latvia,2018,81.62622
+country/LVA,Latvia,2019,80.23808
+country/LVA,Latvia,2020,81.30545
+country/LVA,Latvia,2021,82.85871
+country/LVA,Latvia,2022,82.88533
+country/MDG,Madagascar,2021,78.43593
+country/MEX,Mexico,2016,70.78714
+country/MEX,Mexico,2018,70.47409
+country/MEX,Mexico,2020,71.70172
+country/MEX,Mexico,2022,71.68474
+country/MLI,Mali,2018,83.53165
+country/MLI,Mali,2021,85.57666
+country/MLT,Malta,2015,80.87863
+country/MLT,Malta,2016,81.1883
+country/MLT,Malta,2017,81.64637
+country/MLT,Malta,2018,81.70293
+country/MLT,Malta,2019,80.21593
+country/MLT,Malta,2020,82.0805
+country/MLT,Malta,2021,81.40386
+country/MLT,Malta,2022,81.94247
+country/MNG,Mongolia,2012,80.9
+country/MOZ,Mozambique,2011,88.2
+country/MOZ,Mozambique,2022,87.79028
+country/MRT,Mauritania,2019,44.68987
+country/MWI,Malawi,2015,86.8
+country/MWI,Malawi,2019,74.71192
+country/NER,Niger,2018,88.12865
+country/NER,Niger,2021,88.53581
+country/NGA,Nigeria,2013,74.1
+country/NGA,Nigeria,2018,38.65168
+country/NGA,Nigeria,2019,79.368
+country/NLD,Netherlands,2011,96.8
+country/NLD,Netherlands,2015,67.67165
+country/NLD,Netherlands,2016,69.03497
+country/NLD,Netherlands,2017,69.42334
+country/NLD,Netherlands,2018,68.87376
+country/NLD,Netherlands,2019,68.87506
+country/NLD,Netherlands,2020,69.05637
+country/NLD,Netherlands,2021,70.09684
+country/NLD,Netherlands,2022,70.52193
+country/NOR,Norway,2015,80.98675
+country/NOR,Norway,2016,80.78486
+country/NOR,Norway,2017,79.49604
+country/NOR,Norway,2018,80.00126
+country/NOR,Norway,2019,78.93934
+country/NOR,Norway,2020,79.75953
+country/NPL,Nepal,2022,29.50872
+country/NZL,New Zealand,2013,93.4
+country/PAK,Pakistan,2017,34.62632
+country/PAK,Pakistan,2018,43.66575
+country/PNG,Papua New Guinea,2016,84.31417
+country/POL,Poland,2015,83.13194
+country/POL,Poland,2016,83.20139
+country/POL,Poland,2017,83.44771
+country/POL,Poland,2018,83.74075
+country/POL,Poland,2019,83.61424
+country/POL,Poland,2020,84.96225
+country/POL,Poland,2021,86.29869
+country/POL,Poland,2022,86.77295
+country/PRT,Portugal,2015,74.66512
+country/PRT,Portugal,2016,75.03573
+country/PRT,Portugal,2017,74.61402
+country/PRT,Portugal,2018,74.2662
+country/PRT,Portugal,2019,73.69743
+country/PRT,Portugal,2020,77.03021
+country/PRT,Portugal,2021,78.04159
+country/PRT,Portugal,2022,77.54379
+country/ROU,Romania,2015,96.42613
+country/ROU,Romania,2016,95.80149
+country/ROU,Romania,2017,96.7634
+country/ROU,Romania,2018,96.41313
+country/ROU,Romania,2019,95.79016
+country/ROU,Romania,2020,96.07689
+country/ROU,Romania,2021,94.99185
+country/ROU,Romania,2022,94.95248
+country/RWA,Rwanda,2015,88.6
+country/RWA,Rwanda,2019,78.42356
+country/SEN,Senegal,2018,77.36736
+country/SEN,Senegal,2021,80.79469
+country/SLE,Sierra Leone,2019,61.6209
+country/SVK,Slovakia,2015,89.24136
+country/SVK,Slovakia,2016,89.37509
+country/SVK,Slovakia,2017,90.00983
+country/SVK,Slovakia,2018,90.95382
+country/SVK,Slovakia,2019,91.08997
+country/SVK,Slovakia,2020,92.22319
+country/SVK,Slovakia,2021,92.94738
+country/SVK,Slovakia,2022,92.74585
+country/SVN,Slovenia,2015,76.23784
+country/SVN,Slovenia,2016,75.14397
+country/SVN,Slovenia,2017,75.59917
+country/SVN,Slovenia,2018,75.1461
+country/SVN,Slovenia,2019,74.84059
+country/SVN,Slovenia,2020,74.61813
+country/SVN,Slovenia,2021,76.14976
+country/SVN,Slovenia,2022,75.36769
+country/SWE,Sweden,2015,66.21151
+country/SWE,Sweden,2016,64.64931
+country/SWE,Sweden,2017,63.99765
+country/SWE,Sweden,2018,62.69914
+country/SWE,Sweden,2019,62.5239
+country/SWE,Sweden,2020,63.52589
+country/SWE,Sweden,2021,63.6636
+country/SWE,Sweden,2022,63.13567
+country/TCD,Chad,2018,88.1
+country/TCD,Chad,2022,85.4
+country/TGO,Togo,2018,54.51622
+country/TGO,Togo,2021,57.9468
+country/TUR,Turkey,2015,62.47532
+country/TUR,Turkey,2016,61.93612
+country/TUR,Turkey,2017,61.34059
+country/TUR,Turkey,2018,61.18004
+country/TUR,Turkey,2019,60.87384
+country/TUR,Turkey,2020,59.8965
+country/TZA,Tanzania,2013,83.9
+country/TZA,Tanzania,2020,75.69156
+country/TZA,Tanzania,2022,62.46306
+country/UGA,Uganda,2014,90.2
+country/UGA,Uganda,2016,72.73321
+country/UGA,Uganda,2019,79.80127
+country/USA,United States,2015,64.66432
+country/USA,United States,2016,64.86713
+country/USA,United States,2017,65.83768
+country/USA,United States,2018,66.08663
+country/USA,United States,2019,66.51493
+country/USA,United States,2020,68.60478
+country/USA,United States,2021,68.32978
+country/ZAF,South Africa,2016,25.35415
+country/ZMB,Zambia,2018,63.43105
+country/ZWE,Zimbabwe,2015,65.40049

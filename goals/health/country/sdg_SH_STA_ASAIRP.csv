@@ -1,0 +1,184 @@
+place,name,date,value
+country/AFG,Afghanistan,2019,266
+country/AGO,Angola,2019,143
+country/ALB,Albania,2019,92
+country/ARE,United Arab Emirates,2019,70
+country/ARG,Argentina,2019,30
+country/ARM,Armenia,2019,75
+country/ATG,Antigua and Barbuda,2019,19
+country/AUS,Australia,2019,10
+country/AUT,Austria,2019,17
+country/AZE,Azerbaijan,2019,125
+country/BDI,Burundi,2019,206
+country/BEL,Belgium,2019,15
+country/BEN,Benin,2019,202
+country/BFA,Burkina Faso,2019,201
+country/BGD,Bangladesh,2019,144
+country/BGR,Bulgaria,2019,63
+country/BHR,Bahrain,2019,68
+country/BHS,Bahamas,2019,10
+country/BIH,Bosnia and Herzegovina,2019,114
+country/BLR,Belarus,2019,70
+country/BLZ,Belize,2019,41
+country/BOL,Bolivia,2019,77
+country/BRA,Brazil,2019,29
+country/BRB,Barbados,2019,19
+country/BRN,Brunei,2019,20
+country/BTN,Bhutan,2019,94
+country/BWA,Botswana,2019,141
+country/CAF,Central African Republic,2019,305
+country/CAN,Canada,2019,8
+country/CHE,Switzerland,2019,10
+country/CHL,Chile,2019,18
+country/CHN,China,2019,95
+country/CIV,Côte d'Ivoire,2019,187
+country/CMR,Cameroon,2019,207
+country/COD,Congo [DRC],2019,210
+country/COG,Congo [Republic],2019,170
+country/COL,Colombia,2019,31
+country/COM,Comoros,2019,165
+country/CPV,Cape Verde,2019,91
+country/CRI,Costa Rica,2019,18
+country/CUB,Cuba,2019,42
+country/CYP,Cyprus,2019,16
+country/CZE,Czech Republic,2019,33
+country/DEU,Germany,2019,15
+country/DJI,Djibouti,2019,178
+country/DNK,Denmark,2019,13
+country/DOM,Dominican Republic,2019,41
+country/DZA,Algeria,2019,50
+country/ECU,Ecuador,2019,28
+country/EGY,Egypt,2019,106
+country/ERI,Eritrea,2019,237
+country/ESP,Spain,2019,10
+country/EST,Estonia,2019,13
+country/ETH,Ethiopia,2019,142
+country/FIN,Finland,2019,7
+country/FJI,Fiji,2019,119
+country/FRA,France,2019,10
+country/FSM,Federated States of Micronesia,2019,254
+country/GAB,Gabon,2019,78
+country/GBR,United Kingdom,2019,13
+country/GEO,Georgia,2019,93
+country/GHA,Ghana,2019,194
+country/GIN,Guinea,2019,238
+country/GMB,Gambia,2019,220
+country/GNB,Guinea-Bissau,2019,229
+country/GNQ,Equatorial Guinea,2019,166
+country/GRC,Greece,2019,23
+country/GRD,Grenada,2019,47
+country/GTM,Guatemala,2019,91
+country/GUY,Guyana,2019,96
+country/HND,Honduras,2019,112
+country/HRV,Croatia,2019,31
+country/HTI,Haiti,2019,206
+country/HUN,Hungary,2019,42
+country/IDN,Indonesia,2019,96
+country/IND,India,2019,139
+country/IRL,Ireland,2019,13
+country/IRN,Iran,2019,58
+country/IRQ,Iraq,2019,90
+country/ISL,Iceland,2019,8
+country/ISR,Israel,2019,15
+country/ITA,Italy,2019,15
+country/JAM,Jamaica,2019,36
+country/JOR,Jordan,2019,39
+country/JPN,Japan,2019,12
+country/KAZ,Kazakhstan,2019,83
+country/KEN,Kenya,2019,132
+country/KGZ,Kyrgyzstan,2019,125
+country/KHM,Cambodia,2019,163
+country/KIR,Kiribati,2019,247
+country/KOR,South Korea,2019,19
+country/KWT,Kuwait,2019,45
+country/LAO,Laos,2019,195
+country/LBN,Lebanon,2019,59
+country/LBR,Liberia,2019,153
+country/LBY,Libya,2019,54
+country/LCA,Saint Lucia,2019,28
+country/LKA,Sri Lanka,2019,92
+country/LSO,Lesotho,2019,288
+country/LTU,Lithuania,2019,39
+country/LUX,Luxembourg,2019,13
+country/LVA,Latvia,2019,40
+country/MAR,Morocco,2019,67
+country/MDA,Moldova,2019,69
+country/MDG,Madagascar,2019,208
+country/MDV,Maldives,2019,32
+country/MEX,Mexico,2019,45
+country/MKD,Macedonia [FYROM],2019,96
+country/MLI,Mali,2019,167
+country/MLT,Malta,2019,21
+country/MMR,Myanmar,2019,184
+country/MNE,Montenegro,2019,115
+country/MNG,Mongolia,2019,215
+country/MOZ,Mozambique,2019,228
+country/MRT,Mauritania,2019,128
+country/MUS,Mauritius,2019,35
+country/MWI,Malawi,2019,149
+country/MYS,Malaysia,2019,76
+country/NAM,Namibia,2019,142
+country/NER,Niger,2019,213
+country/NGA,Nigeria,2019,165
+country/NIC,Nicaragua,2019,84
+country/NLD,Netherlands,2019,13
+country/NOR,Norway,2019,8
+country/NPL,Nepal,2019,178
+country/NZL,New Zealand,2019,12
+country/OMN,Oman,2019,104
+country/PAK,Pakistan,2019,192
+country/PAN,Panama,2019,27
+country/PER,Peru,2019,38
+country/PHL,Philippines,2019,203
+country/PNG,Papua New Guinea,2019,190
+country/POL,Poland,2019,41
+country/PRK,North Korea,2019,213
+country/PRT,Portugal,2019,10
+country/PRY,Paraguay,2019,56
+country/QAT,Qatar,2019,91
+country/ROU,Romania,2019,68
+country/RUS,Russia,2019,67
+country/RWA,Rwanda,2019,166
+country/SAU,Saudi Arabia,2019,91
+country/SDN,Sudan,2019,145
+country/SEN,Senegal,2019,146
+country/SGP,Singapore,2019,23
+country/SLB,Solomon Islands,2019,281
+country/SLE,Sierra Leone,2019,239
+country/SLV,El Salvador,2019,40
+country/SOM,Somalia,2019,238
+country/SRB,Serbia,2019,72
+country/SSD,South Sudan,2019,134
+country/STP,São Tomé and Príncipe,2019,225
+country/SUR,Suriname,2019,51
+country/SVK,Slovakia,2019,30
+country/SVN,Slovenia,2019,19
+country/SWE,Sweden,2019,8
+country/SWZ,Eswatini,2019,174
+country/SYC,Seychelles,2019,43
+country/SYR,Syria,2019,95
+country/TCD,Chad,2019,227
+country/TGO,Togo,2019,223
+country/THA,Thailand,2019,46
+country/TJK,Tajikistan,2019,204
+country/TKM,Turkmenistan,2019,88
+country/TLS,East Timor,2019,186
+country/TON,Tonga,2019,52
+country/TTO,Trinidad and Tobago,2019,20
+country/TUN,Tunisia,2019,56
+country/TUR,Turkey,2019,46
+country/TZA,Tanzania,2019,128
+country/UGA,Uganda,2019,163
+country/UKR,Ukraine,2019,79
+country/URY,Uruguay,2019,16
+country/USA,United States,2019,14
+country/UZB,Uzbekistan,2019,152
+country/VCT,Saint Vincent and the Grenadines,2019,34
+country/VEN,Venezuela,2019,38
+country/VNM,Vietnam,2019,103
+country/VUT,Vanuatu,2019,260
+country/WSM,Samoa,2019,145
+country/YEM,Yemen,2019,186
+country/ZAF,South Africa,2019,75
+country/ZMB,Zambia,2019,174
+country/ZWE,Zimbabwe,2019,190

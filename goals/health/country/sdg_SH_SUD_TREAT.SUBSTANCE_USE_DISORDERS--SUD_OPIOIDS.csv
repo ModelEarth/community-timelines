@@ -1,0 +1,198 @@
+place,name,date,value
+country/AFG,Afghanistan,2015,1.15
+country/AGO,Angola,2018,0.82
+country/ALB,Albania,2017,6.58
+country/AND,Andorra,2015,7.66
+country/AND,Andorra,2017,8.06
+country/AND,Andorra,2018,10.18
+country/AND,Andorra,2019,14.5
+country/ARM,Armenia,2018,10.58
+country/AUT,Austria,2015,6.5
+country/AUT,Austria,2016,5.63
+country/AUT,Austria,2017,4.91
+country/AUT,Austria,2018,6.15
+country/AUT,Austria,2019,6.42
+country/AZE,Azerbaijan,2016,18.35
+country/AZE,Azerbaijan,2017,18.62
+country/AZE,Azerbaijan,2018,29.61
+country/BEL,Belgium,2015,12.49
+country/BEL,Belgium,2016,8.93
+country/BEL,Belgium,2017,7.86
+country/BEL,Belgium,2018,7.28
+country/BGR,Bulgaria,2016,28.14
+country/BGR,Bulgaria,2018,26.53
+country/BIH,Bosnia and Herzegovina,2019,13.1
+country/CHL,Chile,2015,0.2
+country/CHL,Chile,2016,0.38
+country/CHL,Chile,2017,0.52
+country/CHL,Chile,2018,0.73
+country/CHL,Chile,2019,0.71
+country/CHN,China,2018,2.92
+country/CHN,China,2019,2.53
+country/CRI,Costa Rica,2015,0.27
+country/CRI,Costa Rica,2016,0.4
+country/CRI,Costa Rica,2017,0.64
+country/CRI,Costa Rica,2018,0.42
+country/CRI,Costa Rica,2019,1.95
+country/CYP,Cyprus,2015,31.44
+country/CYP,Cyprus,2016,42.72
+country/CYP,Cyprus,2017,31.25
+country/CYP,Cyprus,2018,31.39
+country/CYP,Cyprus,2019,17.81
+country/CYP,Cyprus,2020,15.81
+country/CYP,Cyprus,2021,7.23
+country/CYP,Cyprus,2022,10.98
+country/CZE,Czech Republic,2019,13.36
+country/DEU,Germany,2015,46.22
+country/DEU,Germany,2016,46.15
+country/DEU,Germany,2017,46.16
+country/DEU,Germany,2018,46.47
+country/DEU,Germany,2019,46.08
+country/DEU,Germany,2020,46.34
+country/DEU,Germany,2021,46.45
+country/DEU,Germany,2022,46.46
+country/DNK,Denmark,2017,4.36
+country/DOM,Dominican Republic,2015,0.48
+country/DOM,Dominican Republic,2016,0.43
+country/ECU,Ecuador,2015,31.02
+country/ESP,Spain,2015,76.84
+country/ESP,Spain,2016,81.13
+country/ESP,Spain,2017,84.07
+country/ESP,Spain,2018,83.59
+country/ESP,Spain,2019,83.39
+country/ESP,Spain,2020,79.74
+country/ESP,Spain,2021,86.29
+country/EST,Estonia,2016,3.08
+country/EST,Estonia,2018,7.82
+country/EST,Estonia,2019,7.93
+country/FIN,Finland,2019,4.12
+country/FRA,France,2017,22.29
+country/GBR,United Kingdom,2016,56.08
+country/GIB,Gibraltar,2010,36.2
+country/GIB,Gibraltar,2011,41.6
+country/GIB,Gibraltar,2012,56.24
+country/GIB,Gibraltar,2013,73.52
+country/GIB,Gibraltar,2014,70
+country/GIB,Gibraltar,2019,0.05
+country/HRV,Croatia,2015,69.01
+country/HRV,Croatia,2016,66.73
+country/HRV,Croatia,2017,65.06
+country/HUN,Hungary,2015,1.29
+country/HUN,Hungary,2016,1.58
+country/HUN,Hungary,2017,1.49
+country/HUN,Hungary,2018,0.93
+country/IND,India,2017,0.11
+country/IRL,Ireland,2015,25.25
+country/IRL,Ireland,2016,22.75
+country/IRL,Ireland,2017,20.8
+country/IRL,Ireland,2018,22.55
+country/IRQ,Iraq,2019,0.47
+country/ISL,Iceland,2017,24.09
+country/ISR,Israel,2016,15.75
+country/ITA,Italy,2017,39.2
+country/ITA,Italy,2018,33.38
+country/ITA,Italy,2019,30.63
+country/ITA,Italy,2020,26.68
+country/ITA,Italy,2021,28.29
+country/ITA,Italy,2022,44.75
+country/JOR,Jordan,2019,0.39
+country/KGZ,Kyrgyzstan,2015,1.67
+country/KGZ,Kyrgyzstan,2016,0.99
+country/KGZ,Kyrgyzstan,2017,0.8
+country/KGZ,Kyrgyzstan,2018,0.79
+country/LBN,Lebanon,2015,2.07
+country/LBN,Lebanon,2016,2.39
+country/LBN,Lebanon,2017,3.8
+country/LBN,Lebanon,2018,2.43
+country/LKA,Sri Lanka,2019,3.91
+country/LKA,Sri Lanka,2020,1.8
+country/LKA,Sri Lanka,2021,2.07
+country/LKA,Sri Lanka,2022,2.45
+country/LTU,Lithuania,2016,52.74
+country/LUX,Luxembourg,2015,62.03
+country/LUX,Luxembourg,2018,75.99
+country/LUX,Luxembourg,2019,74.66
+country/LVA,Latvia,2017,5.62
+country/MAR,Morocco,2019,1.84
+country/MDA,Moldova,2019,41.34
+country/MEX,Mexico,2015,0.19
+country/MEX,Mexico,2016,1.8
+country/MEX,Mexico,2017,1.78
+country/MEX,Mexico,2018,2.32
+country/MEX,Mexico,2019,4.75
+country/MLT,Malta,2015,75.88
+country/MLT,Malta,2016,74.05
+country/MLT,Malta,2017,78.33
+country/MLT,Malta,2018,91.9
+country/MLT,Malta,2022,66.89
+country/MMR,Myanmar,2015,25.89
+country/MMR,Myanmar,2016,30.84
+country/MMR,Myanmar,2017,32.61
+country/MMR,Myanmar,2018,38.3
+country/MMR,Myanmar,2019,47.36
+country/MNE,Montenegro,2017,74.86
+country/NGA,Nigeria,2015,0.01
+country/NGA,Nigeria,2017,0.17
+country/NLD,Netherlands,2018,41.71
+country/NOR,Norway,2015,5.8
+country/NOR,Norway,2017,5.74
+country/NOR,Norway,2018,48.74
+country/NOR,Norway,2019,45.48
+country/OMN,Oman,2017,2.19
+country/OMN,Oman,2019,2.07
+country/POL,Poland,2019,6.68
+country/PRT,Portugal,2015,50.81
+country/PRT,Portugal,2016,49.89
+country/PRT,Portugal,2017,47.99
+country/PRT,Portugal,2018,53.28
+country/PRT,Portugal,2019,51.76
+country/ROU,Romania,2015,5.52
+country/ROU,Romania,2016,7.4
+country/ROU,Romania,2017,8.9
+country/ROU,Romania,2018,10.11
+country/ROU,Romania,2019,10.66
+country/RUS,Russia,2016,27.12
+country/RUS,Russia,2017,25.03
+country/RUS,Russia,2018,21.9
+country/RUS,Russia,2019,19.29
+country/SGP,Singapore,2016,23.17
+country/SGP,Singapore,2017,29.31
+country/SGP,Singapore,2018,22.41
+country/SGP,Singapore,2019,70.91
+country/SLV,El Salvador,2015,0.06
+country/SLV,El Salvador,2016,0.81
+country/SLV,El Salvador,2017,0.51
+country/SLV,El Salvador,2018,0.55
+country/SLV,El Salvador,2019,0.38
+country/SRB,Serbia,2017,12.64
+country/SRB,Serbia,2018,18.79
+country/SRB,Serbia,2019,7.2
+country/SVK,Slovakia,2018,16.43
+country/SVN,Slovenia,2015,24.38
+country/SVN,Slovenia,2016,28.68
+country/SVN,Slovenia,2017,28.16
+country/SVN,Slovenia,2018,21.89
+country/SVN,Slovenia,2019,31.49
+country/SWE,Sweden,2015,35.62
+country/SWE,Sweden,2016,30.66
+country/SWE,Sweden,2017,33.6
+country/SWE,Sweden,2018,34.53
+country/SWE,Sweden,2019,35.58
+country/TGO,Togo,2018,0.32
+country/THA,Thailand,2019,5.15
+country/TJK,Tajikistan,2015,8.48
+country/TJK,Tajikistan,2016,7.51
+country/TJK,Tajikistan,2018,74.28
+country/TKM,Turkmenistan,2016,18.24
+country/TUR,Turkey,2015,38.14
+country/TUR,Turkey,2017,55.37
+country/TUR,Turkey,2018,60.23
+country/TUR,Turkey,2019,65.58
+country/UKR,Ukraine,2017,22.26
+country/UKR,Ukraine,2019,22.6
+country/USA,United States,2016,27.03
+country/USA,United States,2017,32.33
+country/USA,United States,2018,29.39
+country/UZB,Uzbekistan,2016,20.98
+country/UZB,Uzbekistan,2017,30.92
+country/UZB,Uzbekistan,2019,18.48

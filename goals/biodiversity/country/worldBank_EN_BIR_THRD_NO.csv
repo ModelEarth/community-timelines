@@ -1,0 +1,431 @@
+place,name,date,value
+country/ABW,Aruba,2018,2
+country/ABW,Aruba,2022,1
+country/AFG,Afghanistan,2018,16
+country/AFG,Afghanistan,2022,16
+country/AGO,Angola,2018,32
+country/AGO,Angola,2022,33
+country/ALB,Albania,2018,8
+country/ALB,Albania,2022,8
+country/AND,Andorra,2018,3
+country/AND,Andorra,2022,3
+country/ARE,United Arab Emirates,2018,13
+country/ARE,United Arab Emirates,2022,13
+country/ARG,Argentina,2018,52
+country/ARG,Argentina,2022,54
+country/ARM,Armenia,2018,14
+country/ARM,Armenia,2022,15
+country/ASM,American Samoa,2018,8
+country/ASM,American Samoa,2022,6
+country/ATG,Antigua and Barbuda,2018,3
+country/ATG,Antigua and Barbuda,2022,3
+country/AUS,Australia,2018,52
+country/AUS,Australia,2022,66
+country/AUT,Austria,2018,13
+country/AUT,Austria,2022,13
+country/AZE,Azerbaijan,2018,17
+country/AZE,Azerbaijan,2022,18
+country/BDI,Burundi,2018,15
+country/BDI,Burundi,2022,18
+country/BEL,Belgium,2018,8
+country/BEL,Belgium,2022,8
+country/BEN,Benin,2018,12
+country/BEN,Benin,2022,14
+country/BFA,Burkina Faso,2018,12
+country/BFA,Burkina Faso,2022,15
+country/BGD,Bangladesh,2018,36
+country/BGD,Bangladesh,2022,36
+country/BGR,Bulgaria,2018,17
+country/BGR,Bulgaria,2022,18
+country/BHR,Bahrain,2018,7
+country/BHR,Bahrain,2022,8
+country/BHS,Bahamas,2018,10
+country/BHS,Bahamas,2022,9
+country/BIH,Bosnia and Herzegovina,2018,7
+country/BIH,Bosnia and Herzegovina,2022,9
+country/BLR,Belarus,2018,9
+country/BLR,Belarus,2022,11
+country/BLZ,Belize,2018,6
+country/BLZ,Belize,2022,8
+country/BMU,Bermuda,2018,3
+country/BMU,Bermuda,2022,3
+country/BOL,Bolivia,2018,55
+country/BOL,Bolivia,2022,47
+country/BRA,Brazil,2018,175
+country/BRA,Brazil,2022,155
+country/BRB,Barbados,2018,4
+country/BRB,Barbados,2022,3
+country/BRN,Brunei,2018,31
+country/BRN,Brunei,2022,39
+country/BTN,Bhutan,2018,21
+country/BTN,Bhutan,2022,19
+country/BWA,Botswana,2018,16
+country/BWA,Botswana,2022,18
+country/CAF,Central African Republic,2018,16
+country/CAF,Central African Republic,2022,18
+country/CAN,Canada,2018,24
+country/CAN,Canada,2022,22
+country/CHE,Switzerland,2018,9
+country/CHE,Switzerland,2022,10
+country/CHL,Chile,2018,35
+country/CHL,Chile,2022,34
+country/CHN,China,2018,96
+country/CHN,China,2022,94
+country/CIV,Côte d'Ivoire,2018,25
+country/CIV,Côte d'Ivoire,2022,26
+country/CMR,Cameroon,2018,29
+country/CMR,Cameroon,2022,31
+country/COD,Congo [DRC],2018,42
+country/COD,Congo [DRC],2022,40
+country/COG,Congo [Republic],2018,7
+country/COG,Congo [Republic],2022,6
+country/COL,Colombia,2018,126
+country/COL,Colombia,2022,102
+country/COM,Comoros,2018,14
+country/COM,Comoros,2022,13
+country/CPV,Cape Verde,2018,7
+country/CPV,Cape Verde,2022,7
+country/CRI,Costa Rica,2018,27
+country/CRI,Costa Rica,2022,25
+country/CUB,Cuba,2018,19
+country/CUB,Cuba,2022,17
+country/CUW,Curaçao,2018,2
+country/CUW,Curaçao,2022,1
+country/CYM,Cayman Islands,2018,3
+country/CYM,Cayman Islands,2022,1
+country/CYP,Cyprus,2018,7
+country/CYP,Cyprus,2022,9
+country/CZE,Czech Republic,2018,9
+country/CZE,Czech Republic,2022,10
+country/DEU,Germany,2018,11
+country/DEU,Germany,2022,12
+country/DJI,Djibouti,2018,12
+country/DJI,Djibouti,2022,15
+country/DMA,Dominica,2018,7
+country/DMA,Dominica,2022,6
+country/DNK,Denmark,2018,9
+country/DNK,Denmark,2022,10
+country/DOM,Dominican Republic,2018,17
+country/DOM,Dominican Republic,2022,17
+country/DZA,Algeria,2018,15
+country/DZA,Algeria,2022,20
+country/ECU,Ecuador,2018,106
+country/ECU,Ecuador,2022,86
+country/EGY,Egypt,2018,14
+country/EGY,Egypt,2022,17
+country/ERI,Eritrea,2018,21
+country/ERI,Eritrea,2022,22
+country/ESP,Spain,2018,19
+country/ESP,Spain,2022,24
+country/EST,Estonia,2018,9
+country/EST,Estonia,2022,11
+country/ETH,Ethiopia,2018,35
+country/ETH,Ethiopia,2022,35
+country/FIN,Finland,2018,11
+country/FIN,Finland,2022,12
+country/FJI,Fiji,2018,14
+country/FJI,Fiji,2022,14
+country/FRA,France,2018,16
+country/FRA,France,2022,19
+country/FRO,Faroe Islands,2018,6
+country/FRO,Faroe Islands,2022,5
+country/FSM,Federated States of Micronesia,2018,12
+country/FSM,Federated States of Micronesia,2022,13
+country/GAB,Gabon,2018,7
+country/GAB,Gabon,2022,5
+country/GBR,United Kingdom,2018,11
+country/GBR,United Kingdom,2022,11
+country/GEO,Georgia,2018,14
+country/GEO,Georgia,2022,15
+country/GHA,Ghana,2018,23
+country/GHA,Ghana,2022,25
+country/GIB,Gibraltar,2018,6
+country/GIB,Gibraltar,2022,10
+country/GIN,Guinea,2018,20
+country/GIN,Guinea,2022,22
+country/GMB,Gambia,2018,14
+country/GMB,Gambia,2022,20
+country/GNB,Guinea-Bissau,2018,12
+country/GNB,Guinea-Bissau,2022,15
+country/GNQ,Equatorial Guinea,2018,6
+country/GNQ,Equatorial Guinea,2022,3
+country/GRC,Greece,2018,17
+country/GRC,Greece,2022,19
+country/GRD,Grenada,2018,2
+country/GRD,Grenada,2022,2
+country/GRL,Greenland,2018,6
+country/GRL,Greenland,2022,6
+country/GTM,Guatemala,2018,17
+country/GTM,Guatemala,2022,19
+country/GUM,Guam,2018,14
+country/GUM,Guam,2022,12
+country/GUY,Guyana,2018,16
+country/GUY,Guyana,2022,11
+country/HKG,Hong Kong,2018,21
+country/HKG,Hong Kong,2022,21
+country/HND,Honduras,2018,14
+country/HND,Honduras,2022,18
+country/HRV,Croatia,2018,14
+country/HRV,Croatia,2022,16
+country/HTI,Haiti,2018,17
+country/HTI,Haiti,2022,17
+country/HUN,Hungary,2018,13
+country/HUN,Hungary,2022,14
+country/IDN,Indonesia,2018,160
+country/IDN,Indonesia,2022,161
+country/IMN,Isle of Man,2018,0
+country/IMN,Isle of Man,2022,0
+country/IND,India,2018,93
+country/IND,India,2022,92
+country/IRL,Ireland,2018,9
+country/IRL,Ireland,2022,9
+country/IRN,Iran,2018,28
+country/IRN,Iran,2022,29
+country/IRQ,Iraq,2018,17
+country/IRQ,Iraq,2022,18
+country/ISL,Iceland,2018,7
+country/ISL,Iceland,2022,7
+country/ISR,Israel,2018,18
+country/ISR,Israel,2022,19
+country/ITA,Italy,2018,17
+country/ITA,Italy,2022,19
+country/JAM,Jamaica,2018,11
+country/JAM,Jamaica,2022,10
+country/JOR,Jordan,2018,14
+country/JOR,Jordan,2022,16
+country/JPN,Japan,2018,49
+country/JPN,Japan,2022,50
+country/KAZ,Kazakhstan,2018,27
+country/KAZ,Kazakhstan,2022,28
+country/KEN,Kenya,2018,44
+country/KEN,Kenya,2022,45
+country/KGZ,Kyrgyzstan,2018,15
+country/KGZ,Kyrgyzstan,2022,15
+country/KHM,Cambodia,2018,31
+country/KHM,Cambodia,2022,32
+country/KIR,Kiribati,2018,6
+country/KIR,Kiribati,2022,6
+country/KNA,Saint Kitts and Nevis,2018,3
+country/KNA,Saint Kitts and Nevis,2022,2
+country/KOR,South Korea,2018,33
+country/KOR,South Korea,2022,34
+country/KWT,Kuwait,2018,11
+country/KWT,Kuwait,2022,11
+country/LAO,Laos,2018,29
+country/LAO,Laos,2022,30
+country/LBN,Lebanon,2018,11
+country/LBN,Lebanon,2022,12
+country/LBR,Liberia,2018,14
+country/LBR,Liberia,2022,14
+country/LBY,Libya,2018,8
+country/LBY,Libya,2022,11
+country/LCA,Saint Lucia,2018,7
+country/LCA,Saint Lucia,2022,7
+country/LIE,Liechtenstein,2018,2
+country/LIE,Liechtenstein,2022,3
+country/LKA,Sri Lanka,2018,16
+country/LKA,Sri Lanka,2022,14
+country/LSO,Lesotho,2018,8
+country/LSO,Lesotho,2022,9
+country/LTU,Lithuania,2018,10
+country/LTU,Lithuania,2022,11
+country/LUX,Luxembourg,2018,3
+country/LUX,Luxembourg,2022,3
+country/LVA,Latvia,2018,11
+country/LVA,Latvia,2022,13
+country/MAC,Macau,2018,4
+country/MAC,Macau,2022,4
+country/MAF,Saint Martin,2018,1
+country/MAF,Saint Martin,2022,1
+country/MAR,Morocco,2018,18
+country/MAR,Morocco,2022,22
+country/MCO,Monaco,2018,0
+country/MCO,Monaco,2022,0
+country/MDA,Moldova,2018,11
+country/MDA,Moldova,2022,12
+country/MDG,Madagascar,2018,37
+country/MDG,Madagascar,2022,37
+country/MDV,Maldives,2018,0
+country/MDV,Maldives,2022,0
+country/MEX,Mexico,2018,71
+country/MEX,Mexico,2022,68
+country/MHL,Marshall Islands,2018,4
+country/MHL,Marshall Islands,2022,5
+country/MKD,Macedonia [FYROM],2018,13
+country/MKD,Macedonia [FYROM],2022,14
+country/MLI,Mali,2018,17
+country/MLI,Mali,2022,20
+country/MLT,Malta,2018,5
+country/MLT,Malta,2022,6
+country/MMR,Myanmar,2018,56
+country/MMR,Myanmar,2022,57
+country/MNE,Montenegro,2018,13
+country/MNE,Montenegro,2022,13
+country/MNG,Mongolia,2018,24
+country/MNG,Mongolia,2022,24
+country/MNP,Northern Mariana Islands,2018,17
+country/MNP,Northern Mariana Islands,2022,13
+country/MOZ,Mozambique,2018,30
+country/MOZ,Mozambique,2022,32
+country/MRT,Mauritania,2018,19
+country/MRT,Mauritania,2022,24
+country/MUS,Mauritius,2018,12
+country/MUS,Mauritius,2022,12
+country/MWI,Malawi,2018,19
+country/MWI,Malawi,2022,20
+country/MYS,Malaysia,2018,63
+country/MYS,Malaysia,2022,67
+country/NAM,Namibia,2018,32
+country/NAM,Namibia,2022,33
+country/NCL,New Caledonia,2018,17
+country/NCL,New Caledonia,2022,17
+country/NER,Niger,2018,13
+country/NER,Niger,2022,16
+country/NGA,Nigeria,2018,21
+country/NGA,Nigeria,2022,23
+country/NIC,Nicaragua,2018,17
+country/NIC,Nicaragua,2022,19
+country/NLD,Netherlands,2018,10
+country/NLD,Netherlands,2022,10
+country/NOR,Norway,2018,11
+country/NOR,Norway,2022,11
+country/NPL,Nepal,2018,38
+country/NPL,Nepal,2022,38
+country/NRU,Nauru,2018,2
+country/NRU,Nauru,2022,3
+country/NZL,New Zealand,2018,69
+country/NZL,New Zealand,2022,67
+country/OMN,Oman,2018,13
+country/OMN,Oman,2022,13
+country/PAK,Pakistan,2018,33
+country/PAK,Pakistan,2022,33
+country/PAN,Panama,2018,25
+country/PAN,Panama,2022,19
+country/PER,Peru,2018,119
+country/PER,Peru,2022,93
+country/PHL,Philippines,2018,93
+country/PHL,Philippines,2022,91
+country/PLW,Palau,2018,6
+country/PLW,Palau,2022,6
+country/PNG,Papua New Guinea,2018,39
+country/PNG,Papua New Guinea,2022,38
+country/POL,Poland,2018,11
+country/POL,Poland,2022,13
+country/PRI,Puerto Rico,2018,11
+country/PRI,Puerto Rico,2022,12
+country/PRK,North Korea,2018,29
+country/PRK,North Korea,2022,30
+country/PRT,Portugal,2018,15
+country/PRT,Portugal,2022,17
+country/PRY,Paraguay,2018,27
+country/PRY,Paraguay,2022,28
+country/PSE,Palestinian Territories,2018,15
+country/PSE,Palestinian Territories,2022,16
+country/PYF,French Polynesia,2018,35
+country/PYF,French Polynesia,2022,34
+country/QAT,Qatar,2018,9
+country/QAT,Qatar,2022,10
+country/ROU,Romania,2018,17
+country/ROU,Romania,2022,18
+country/RUS,Russia,2018,57
+country/RUS,Russia,2022,58
+country/RWA,Rwanda,2018,20
+country/RWA,Rwanda,2022,20
+country/SAU,Saudi Arabia,2018,18
+country/SAU,Saudi Arabia,2022,19
+country/SDN,Sudan,2018,26
+country/SDN,Sudan,2022,27
+country/SEN,Senegal,2018,19
+country/SEN,Senegal,2022,24
+country/SGP,Singapore,2018,22
+country/SGP,Singapore,2022,23
+country/SLB,Solomon Islands,2018,24
+country/SLB,Solomon Islands,2022,21
+country/SLE,Sierra Leone,2018,16
+country/SLE,Sierra Leone,2022,17
+country/SLV,El Salvador,2018,7
+country/SLV,El Salvador,2022,9
+country/SMR,San Marino,2018,0
+country/SMR,San Marino,2022,1
+country/SOM,Somalia,2018,21
+country/SOM,Somalia,2022,20
+country/SRB,Serbia,2018,13
+country/SRB,Serbia,2022,14
+country/SSD,South Sudan,2018,21
+country/SSD,South Sudan,2022,23
+country/STP,São Tomé and Príncipe,2018,12
+country/STP,São Tomé and Príncipe,2022,12
+country/SUR,Suriname,2018,9
+country/SUR,Suriname,2022,5
+country/SVK,Slovakia,2018,12
+country/SVK,Slovakia,2022,13
+country/SVN,Slovenia,2018,10
+country/SVN,Slovenia,2022,11
+country/SWE,Sweden,2018,11
+country/SWE,Sweden,2022,12
+country/SWZ,Eswatini,2018,13
+country/SWZ,Eswatini,2022,15
+country/SXM,Sint Maarten,2018,1
+country/SXM,Sint Maarten,2022,1
+country/SYC,Seychelles,2018,13
+country/SYC,Seychelles,2022,13
+country/SYR,Syria,2018,17
+country/SYR,Syria,2022,18
+country/TCA,Turks and Caicos Islands,2018,4
+country/TCA,Turks and Caicos Islands,2022,3
+country/TCD,Chad,2018,16
+country/TCD,Chad,2022,20
+country/TGO,Togo,2018,13
+country/TGO,Togo,2022,15
+country/THA,Thailand,2018,62
+country/THA,Thailand,2022,66
+country/TJK,Tajikistan,2018,15
+country/TJK,Tajikistan,2022,15
+country/TKM,Turkmenistan,2018,19
+country/TKM,Turkmenistan,2022,19
+country/TLS,East Timor,2018,6
+country/TLS,East Timor,2022,7
+country/TON,Tonga,2018,5
+country/TON,Tonga,2022,5
+country/TTO,Trinidad and Tobago,2018,5
+country/TTO,Trinidad and Tobago,2022,5
+country/TUN,Tunisia,2018,11
+country/TUN,Tunisia,2022,14
+country/TUR,Turkey,2018,20
+country/TUR,Turkey,2022,22
+country/TUV,Tuvalu,2018,1
+country/TUV,Tuvalu,2022,0
+country/TZA,Tanzania,2018,49
+country/TZA,Tanzania,2022,46
+country/UGA,Uganda,2018,30
+country/UGA,Uganda,2022,33
+country/UKR,Ukraine,2018,17
+country/UKR,Ukraine,2022,18
+country/URY,Uruguay,2018,22
+country/URY,Uruguay,2022,22
+country/USA,United States,2018,91
+country/USA,United States,2022,87
+country/UZB,Uzbekistan,2018,19
+country/UZB,Uzbekistan,2022,19
+country/VCT,Saint Vincent and the Grenadines,2018,4
+country/VCT,Saint Vincent and the Grenadines,2022,4
+country/VEN,Venezuela,2018,52
+country/VEN,Venezuela,2022,43
+country/VGB,British Virgin Islands,2018,3
+country/VGB,British Virgin Islands,2022,2
+country/VIR,U.S. Virgin Islands,2018,3
+country/VIR,U.S. Virgin Islands,2022,3
+country/VNM,Vietnam,2018,52
+country/VNM,Vietnam,2022,51
+country/VUT,Vanuatu,2018,8
+country/VUT,Vanuatu,2022,8
+country/WSM,Samoa,2018,6
+country/WSM,Samoa,2022,5
+country/YEM,Yemen,2018,16
+country/YEM,Yemen,2022,17
+country/ZAF,South Africa,2018,54
+country/ZAF,South Africa,2022,54
+country/ZMB,Zambia,2018,20
+country/ZMB,Zambia,2022,22
+country/ZWE,Zimbabwe,2018,19
+country/ZWE,Zimbabwe,2022,22
