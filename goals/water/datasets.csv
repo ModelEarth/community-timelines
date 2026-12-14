@@ -1,0 +1,7 @@
+dcid,title,file,rows,places,first_date,last_date,data_type,unit,source,provenance_url,status
+sdg/SH_H2O_SAFE.URBANISATION--U,Drinking Water (Urban),country/sdg_SH_H2O_SAFE.URBANISATION--U.csv,2245,98,2000,2022,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SH_H2O_SAFE.URBANISATION--R,Drinking Water (Rural),country/sdg_SH_H2O_SAFE.URBANISATION--R.csv,1760,78,2000,2022,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SH_SAN_HNDWSH.URBANISATION--R,Basic handwashing facilities (Rural),country/sdg_SH_SAN_HNDWSH.URBANISATION--R.csv,1441,106,2000,2022,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SH_SAN_HNDWSH.URBANISATION--U,Basic handwashing facilities (Urban),country/sdg_SH_SAN_HNDWSH.URBANISATION--U.csv,1418,105,2000,2022,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SH_SAN_DEFECT.URBANISATION--R,Lack of Sanitation Facilities (Rural),country/sdg_SH_SAN_DEFECT.URBANISATION--R.csv,3868,174,2000,2022,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SH_SAN_DEFECT.URBANISATION--U,Lack of Sanitation Facilities (Urban),country/sdg_SH_SAN_DEFECT.URBANISATION--U.csv,4168,185,2000,2022,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok

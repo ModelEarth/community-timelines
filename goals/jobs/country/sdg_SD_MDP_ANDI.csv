@@ -1,0 +1,105 @@
+place,name,date,value
+country/AFG,Afghanistan,2016,52.5
+country/AFG,Afghanistan,2020,53.6
+country/AGO,Angola,2015,48.9
+country/BLZ,Belize,2021,39
+country/BTN,Bhutan,2012,40.1
+country/BTN,Bhutan,2017,39.4
+country/COL,Colombia,2010,42.9
+country/COL,Colombia,2011,42.8
+country/COL,Colombia,2012,42.3
+country/COL,Colombia,2013,42.2
+country/COL,Colombia,2014,41.6
+country/COL,Colombia,2015,41.7
+country/COL,Colombia,2016,41.3
+country/COL,Colombia,2018,41.7
+country/COL,Colombia,2019,41.4
+country/COL,Colombia,2020,41.4
+country/COL,Colombia,2021,40.8
+country/COL,Colombia,2022,40.3
+country/CRI,Costa Rica,2010,28.3
+country/CRI,Costa Rica,2011,28.1
+country/CRI,Costa Rica,2012,28.7
+country/CRI,Costa Rica,2013,27.6
+country/CRI,Costa Rica,2014,27.2
+country/CRI,Costa Rica,2015,27.7
+country/CRI,Costa Rica,2016,27.5
+country/CRI,Costa Rica,2017,27.3
+country/CRI,Costa Rica,2018,26.7
+country/CRI,Costa Rica,2019,26.8
+country/DOM,Dominican Republic,2010,40.2
+country/DOM,Dominican Republic,2011,40.2
+country/DOM,Dominican Republic,2012,39.8
+country/DOM,Dominican Republic,2013,39.8
+country/DOM,Dominican Republic,2014,39.3
+country/DOM,Dominican Republic,2015,39.2
+country/DOM,Dominican Republic,2016,38.4
+country/ECU,Ecuador,2010,52.1
+country/ECU,Ecuador,2011,50.7
+country/ECU,Ecuador,2012,50.5
+country/ECU,Ecuador,2013,49.1
+country/ECU,Ecuador,2014,48.5
+country/ECU,Ecuador,2015,48.8
+country/ECU,Ecuador,2016,48.2
+country/ECU,Ecuador,2017,48.8
+country/ECU,Ecuador,2018,49.3
+country/ECU,Ecuador,2019,49.8
+country/ECU,Ecuador,2020,50.6
+country/ECU,Ecuador,2021,50.3
+country/ECU,Ecuador,2022,49.3
+country/ECU,Ecuador,2023,50.9
+country/GHA,Ghana,2010,41.8
+country/GHA,Ghana,2016,51.7
+country/GHA,Ghana,2018,51.8
+country/GNB,Guinea-Bissau,2010,47.9
+country/GNB,Guinea-Bissau,2014,46.7
+country/GTM,Guatemala,2014,48.6
+country/HND,Honduras,2013,44.8
+country/IND,India,2015,47.1
+country/IND,India,2019,44.4
+country/LKA,Sri Lanka,2019,41.6
+country/MAR,Morocco,2011,40.9
+country/MAR,Morocco,2014,40.5
+country/MDV,Maldives,2016,51.1
+country/MEX,Mexico,2010,2.6
+country/MEX,Mexico,2012,2.4
+country/MEX,Mexico,2014,2.3
+country/MEX,Mexico,2018,2.3
+country/MEX,Mexico,2020,2.4
+country/MEX,Mexico,2022,2.6
+country/MLI,Mali,2016,46
+country/MLI,Mali,2021,44
+country/MOZ,Mozambique,2014,58
+country/MWI,Malawi,2016,54.6
+country/MWI,Malawi,2019,53.9
+country/NAM,Namibia,2015,44
+country/NGA,Nigeria,2021,40.9
+country/NPL,Nepal,2019,42.5
+country/PAK,Pakistan,2010,51
+country/PAK,Pakistan,2012,50.7
+country/PAK,Pakistan,2014,50.9
+country/PAN,Panama,2017,43.5
+country/PRY,Paraguay,2016,40.9
+country/PRY,Paraguay,2017,40.5
+country/PRY,Paraguay,2018,39.9
+country/PRY,Paraguay,2019,38.9
+country/PRY,Paraguay,2020,37.7
+country/PSE,Palestinian Territories,2016,42.4
+country/RWA,Rwanda,2012,44.9
+country/RWA,Rwanda,2013,51.7
+country/RWA,Rwanda,2022,42.5
+country/SLV,El Salvador,2014,43.9
+country/SLV,El Salvador,2016,43.7
+country/SLV,El Salvador,2017,43.2
+country/SUR,Suriname,2018,44.9
+country/SYC,Seychelles,2018,27.4
+country/THA,Thailand,2013,39.1
+country/THA,Thailand,2015,38.3
+country/THA,Thailand,2017,38.7
+country/THA,Thailand,2019,38
+country/THA,Thailand,2021,37.6
+country/UGA,Uganda,2016,56.4
+country/UGA,Uganda,2019,54.7
+country/WSM,Samoa,2018,43.9
+country/ZAF,South Africa,2011,42.3
+country/ZAF,South Africa,2016,42.8

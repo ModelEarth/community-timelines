@@ -1,0 +1,6 @@
+dcid,title,file,rows,places,first_date,last_date,data_type,unit,source,provenance_url,status
+Annual_Amount_Emissions_CarbonDioxide,Annual Carbon Emissions,country/Annual_Amount_Emissions_CarbonDioxide.csv,7834,155,1960,2024,,MetricTon,,https://data.oecd.org/air/air-and-ghg-emissions.htm,ok
+eia/INTL.4008-8-MMTCD.A,Annual CO2 emissions,country/eia_INTL.4008-8-MMTCD.A.csv,9409,217,1949,2024,,MillionMetricTonnesCarbonDioxide,,https://www.eia.gov/opendata/qb.php?category=2134384,ok
+Amount_Emissions_CarbonDioxide_PerCapita,Amount_Emissions_CarbonDioxide_PerCapita,country/Amount_Emissions_CarbonDioxide_PerCapita.csv,11165,203,1970,2024,,MetricTon,,https://datatopics.worldbank.org/world-development-indicators/,ok
+Annual_Emissions_GreenhouseGas,Annual_Emissions_GreenhouseGas,country/Annual_Emissions_GreenhouseGas.csv,2988,249,2015,2026,,MetricTonCO2e,,https://api.climatetrace.org/,ok
+Mean_PopulationWeighted_Concentration_AirPollutant_SmokePM25,Population-weighted Mean Concentration of Smoke PM2.5,,0,0,,,,,,,no data

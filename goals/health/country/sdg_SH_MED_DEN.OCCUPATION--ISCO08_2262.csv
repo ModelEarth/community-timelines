@@ -1,0 +1,2154 @@
+place,name,date,value
+country/AFG,Afghanistan,2001,0.267
+country/AFG,Afghanistan,2005,0.369
+country/AFG,Afghanistan,2006,0.326
+country/AFG,Afghanistan,2007,0.32
+country/AFG,Afghanistan,2008,0.314
+country/AFG,Afghanistan,2009,0.309
+country/AFG,Afghanistan,2010,0.289
+country/AFG,Afghanistan,2011,0.286
+country/AFG,Afghanistan,2012,0.277
+country/AFG,Afghanistan,2014,0.523
+country/AFG,Afghanistan,2015,0.507
+country/AFG,Afghanistan,2016,0.484
+country/AFG,Afghanistan,2018,0.292
+country/AGO,Angola,2004,0.49
+country/AGO,Angola,2018,0.736
+country/AGO,Angola,2022,0.272
+country/ALB,Albania,2000,3.375
+country/ALB,Albania,2001,3.444
+country/ALB,Albania,2002,3.496
+country/ALB,Albania,2003,3.556
+country/ALB,Albania,2006,3.906
+country/ALB,Albania,2007,4.156
+country/ALB,Albania,2008,3.591
+country/ALB,Albania,2009,4.115
+country/ALB,Albania,2010,4.545
+country/ALB,Albania,2011,4.785
+country/ALB,Albania,2013,8.455
+country/ALB,Albania,2018,10.862
+country/AND,Andorra,2000,9.682
+country/AND,Andorra,2001,9.44
+country/AND,Andorra,2002,9.463
+country/AND,Andorra,2003,9.202
+country/AND,Andorra,2004,9.363
+country/AND,Andorra,2005,9.023
+country/AND,Andorra,2006,8.978
+country/AND,Andorra,2007,9.335
+country/AND,Andorra,2009,10.555
+country/AND,Andorra,2015,11.018
+country/ARE,United Arab Emirates,2000,4.18
+country/ARE,United Arab Emirates,2001,4.38
+country/ARE,United Arab Emirates,2002,4.439
+country/ARE,United Arab Emirates,2003,4.791
+country/ARE,United Arab Emirates,2004,5.023
+country/ARE,United Arab Emirates,2005,6.517
+country/ARE,United Arab Emirates,2006,7.434
+country/ARE,United Arab Emirates,2007,5.742
+country/ARE,United Arab Emirates,2008,4.437
+country/ARE,United Arab Emirates,2009,6.483
+country/ARE,United Arab Emirates,2010,1.802
+country/ARE,United Arab Emirates,2011,0.583
+country/ARE,United Arab Emirates,2012,2.036
+country/ARE,United Arab Emirates,2013,4.32
+country/ARE,United Arab Emirates,2014,6.347
+country/ARE,United Arab Emirates,2015,5.884
+country/ARE,United Arab Emirates,2016,7.639
+country/ARE,United Arab Emirates,2017,8.745
+country/ARE,United Arab Emirates,2018,9.266
+country/ARE,United Arab Emirates,2019,12.839
+country/ARE,United Arab Emirates,2020,12.009
+country/ARE,United Arab Emirates,2021,13.327
+country/ARG,Argentina,2020,4.972
+country/ARG,Argentina,2022,4.88
+country/ARM,Armenia,2000,0.335
+country/ARM,Armenia,2001,0.306
+country/ARM,Armenia,2002,0.345
+country/ARM,Armenia,2003,0.305
+country/ARM,Armenia,2004,0.281
+country/ARM,Armenia,2005,0.312
+country/ARM,Armenia,2006,0.337
+country/ARM,Armenia,2007,0.363
+country/ARM,Armenia,2008,0.355
+country/ARM,Armenia,2009,0.371
+country/ARM,Armenia,2010,0.417
+country/ARM,Armenia,2011,0.413
+country/ARM,Armenia,2012,0.429
+country/ARM,Armenia,2013,0.51
+country/ARM,Armenia,2014,0.519
+country/ARM,Armenia,2015,0.497
+country/ARM,Armenia,2016,0.454
+country/ARM,Armenia,2017,0.484
+country/ARM,Armenia,2018,0.264
+country/ARM,Armenia,2019,0.262
+country/ATG,Antigua and Barbuda,2007,1.829
+country/AUS,Australia,2000,8.045
+country/AUS,Australia,2001,6.546
+country/AUS,Australia,2002,6.624
+country/AUS,Australia,2003,7.97
+country/AUS,Australia,2004,9.235
+country/AUS,Australia,2005,7.387
+country/AUS,Australia,2006,7.964
+country/AUS,Australia,2007,8.737
+country/AUS,Australia,2008,8.989
+country/AUS,Australia,2009,10.757
+country/AUS,Australia,2010,8.736
+country/AUS,Australia,2011,6.809
+country/AUS,Australia,2012,7.522
+country/AUS,Australia,2013,8.285
+country/AUS,Australia,2014,8.375
+country/AUS,Australia,2015,8.514
+country/AUS,Australia,2016,8.663
+country/AUS,Australia,2017,8.807
+country/AUS,Australia,2018,8.833
+country/AUS,Australia,2019,8.912
+country/AUS,Australia,2020,9.134
+country/AUS,Australia,2021,9.334
+country/AUT,Austria,2000,5.658
+country/AUT,Austria,2001,5.698
+country/AUT,Austria,2002,5.823
+country/AUT,Austria,2003,5.996
+country/AUT,Austria,2004,6.115
+country/AUT,Austria,2005,6.17
+country/AUT,Austria,2006,6.28
+country/AUT,Austria,2007,6.345
+country/AUT,Austria,2008,6.401
+country/AUT,Austria,2009,6.535
+country/AUT,Austria,2010,6.671
+country/AUT,Austria,2011,6.793
+country/AUT,Austria,2012,6.908
+country/AUT,Austria,2013,6.979
+country/AUT,Austria,2014,7.02
+country/AUT,Austria,2015,7.063
+country/AUT,Austria,2016,7.09
+country/AUT,Austria,2017,7.1
+country/AUT,Austria,2018,7.182
+country/AUT,Austria,2019,7.296
+country/AUT,Austria,2020,7.315
+country/AUT,Austria,2021,7.613
+country/AUT,Austria,2022,7.733
+country/AZE,Azerbaijan,2000,2.899
+country/AZE,Azerbaijan,2001,2.588
+country/AZE,Azerbaijan,2002,2.716
+country/AZE,Azerbaijan,2003,2.177
+country/AZE,Azerbaijan,2004,2.027
+country/AZE,Azerbaijan,2005,2.01
+country/AZE,Azerbaijan,2006,1.91
+country/AZE,Azerbaijan,2007,1.812
+country/AZE,Azerbaijan,2008,1.668
+country/AZE,Azerbaijan,2009,1.811
+country/AZE,Azerbaijan,2010,1.982
+country/AZE,Azerbaijan,2011,1.77
+country/AZE,Azerbaijan,2012,1.758
+country/AZE,Azerbaijan,2013,2.029
+country/AZE,Azerbaijan,2014,1.947
+country/BDI,Burundi,2004,0.103
+country/BDI,Burundi,2010,0.025
+country/BDI,Burundi,2011,0.024
+country/BDI,Burundi,2012,0.004
+country/BDI,Burundi,2018,0.104
+country/BDI,Burundi,2021,0.079
+country/BEL,Belgium,2000,10.448
+country/BEL,Belgium,2001,10.611
+country/BEL,Belgium,2002,10.807
+country/BEL,Belgium,2003,10.953
+country/BEL,Belgium,2004,11.111
+country/BEL,Belgium,2005,11.298
+country/BEL,Belgium,2006,11.442
+country/BEL,Belgium,2007,11.55
+country/BEL,Belgium,2008,11.748
+country/BEL,Belgium,2009,11.526
+country/BEL,Belgium,2010,11.61
+country/BEL,Belgium,2011,11.724
+country/BEL,Belgium,2012,11.809
+country/BEL,Belgium,2013,11.96
+country/BEL,Belgium,2014,12.086
+country/BEL,Belgium,2015,12.129
+country/BEL,Belgium,2016,12.261
+country/BEL,Belgium,2017,12.371
+country/BEL,Belgium,2018,12.473
+country/BEL,Belgium,2019,12.644
+country/BEL,Belgium,2020,12.837
+country/BEL,Belgium,2021,13.068
+country/BEL,Belgium,2022,20.728
+country/BEN,Benin,2004,0.014
+country/BEN,Benin,2008,0.022
+country/BEN,Benin,2010,0.017
+country/BEN,Benin,2011,0.015
+country/BEN,Benin,2013,1.29
+country/BEN,Benin,2016,0.012
+country/BEN,Benin,2018,0.256
+country/BEN,Benin,2021,0.31
+country/BEN,Benin,2022,0.286
+country/BFA,Burkina Faso,2004,0.169
+country/BFA,Burkina Faso,2008,0.051
+country/BFA,Burkina Faso,2009,0.103
+country/BFA,Burkina Faso,2010,0.114
+country/BFA,Burkina Faso,2011,0.134
+country/BFA,Burkina Faso,2012,0.119
+country/BFA,Burkina Faso,2013,0.117
+country/BFA,Burkina Faso,2014,0.119
+country/BFA,Burkina Faso,2015,0.138
+country/BFA,Burkina Faso,2016,0.122
+country/BFA,Burkina Faso,2017,0.143
+country/BFA,Burkina Faso,2018,0.117
+country/BFA,Burkina Faso,2019,0.149
+country/BFA,Burkina Faso,2020,0.334
+country/BFA,Burkina Faso,2021,0.313
+country/BFA,Burkina Faso,2022,0.254
+country/BGD,Bangladesh,2002,0.568
+country/BGD,Bangladesh,2008,0.55
+country/BGD,Bangladesh,2009,0.569
+country/BGD,Bangladesh,2010,0.82
+country/BGD,Bangladesh,2011,0.612
+country/BGD,Bangladesh,2012,0.609
+country/BGD,Bangladesh,2014,0.782
+country/BGD,Bangladesh,2015,0.773
+country/BGD,Bangladesh,2017,1.588
+country/BGD,Bangladesh,2018,1.779
+country/BGD,Bangladesh,2021,1.009
+country/BGR,Bulgaria,2009,7.335
+country/BGR,Bulgaria,2010,7.376
+country/BGR,Bulgaria,2011,7.371
+country/BGR,Bulgaria,2012,7.429
+country/BGR,Bulgaria,2013,7.486
+country/BGR,Bulgaria,2014,7.74
+country/BGR,Bulgaria,2015,8.239
+country/BGR,Bulgaria,2016,8.634
+country/BGR,Bulgaria,2017,8.909
+country/BGR,Bulgaria,2018,9.123
+country/BGR,Bulgaria,2019,8.353
+country/BGR,Bulgaria,2020,8.735
+country/BGR,Bulgaria,2021,8.86
+country/BGR,Bulgaria,2022,8.966
+country/BHR,Bahrain,2000,1.785
+country/BHR,Bahrain,2001,1.849
+country/BHR,Bahrain,2002,1.791
+country/BHR,Bahrain,2003,1.786
+country/BHR,Bahrain,2005,1.818
+country/BHR,Bahrain,2006,1.771
+country/BHR,Bahrain,2007,1.73
+country/BHR,Bahrain,2008,1.675
+country/BHR,Bahrain,2009,1.577
+country/BHR,Bahrain,2010,1.615
+country/BHR,Bahrain,2011,1.592
+country/BHR,Bahrain,2012,1.674
+country/BHR,Bahrain,2013,1.538
+country/BHR,Bahrain,2014,1.67
+country/BHR,Bahrain,2015,1.63
+country/BHS,Bahamas,2008,3.804
+country/BHS,Bahamas,2011,5.344
+country/BIH,Bosnia and Herzegovina,2000,0.909
+country/BIH,Bosnia and Herzegovina,2001,0.834
+country/BIH,Bosnia and Herzegovina,2002,0.886
+country/BIH,Bosnia and Herzegovina,2003,0.868
+country/BIH,Bosnia and Herzegovina,2004,0.888
+country/BIH,Bosnia and Herzegovina,2005,0.808
+country/BIH,Bosnia and Herzegovina,2006,0.85
+country/BIH,Bosnia and Herzegovina,2007,0.911
+country/BIH,Bosnia and Herzegovina,2008,0.918
+country/BIH,Bosnia and Herzegovina,2009,0.939
+country/BIH,Bosnia and Herzegovina,2010,0.973
+country/BIH,Bosnia and Herzegovina,2011,1.047
+country/BIH,Bosnia and Herzegovina,2012,1.148
+country/BIH,Bosnia and Herzegovina,2013,1.186
+country/BIH,Bosnia and Herzegovina,2014,1.235
+country/BIH,Bosnia and Herzegovina,2015,1.257
+country/BIH,Bosnia and Herzegovina,2016,1.281
+country/BIH,Bosnia and Herzegovina,2017,1.323
+country/BIH,Bosnia and Herzegovina,2018,1.368
+country/BIH,Bosnia and Herzegovina,2019,1.378
+country/BLR,Belarus,2000,3.118
+country/BLR,Belarus,2001,2.942
+country/BLR,Belarus,2002,2.828
+country/BLR,Belarus,2003,2.882
+country/BLR,Belarus,2004,2.896
+country/BLR,Belarus,2005,2.917
+country/BLR,Belarus,2006,2.967
+country/BLR,Belarus,2007,3.047
+country/BLR,Belarus,2008,3.064
+country/BLR,Belarus,2009,3.129
+country/BLR,Belarus,2010,2.806
+country/BLR,Belarus,2011,3.192
+country/BLR,Belarus,2012,3.331
+country/BLR,Belarus,2013,3.368
+country/BLR,Belarus,2014,3.342
+country/BLR,Belarus,2015,3.53
+country/BLR,Belarus,2016,3.796
+country/BLR,Belarus,2017,3.994
+country/BLR,Belarus,2018,4.151
+country/BLR,Belarus,2019,4.267
+country/BLR,Belarus,2020,4.344
+country/BLZ,Belize,2009,3.565
+country/BLZ,Belize,2017,6.779
+country/BLZ,Belize,2018,6.988
+country/BLZ,Belize,2022,7.649
+country/BOL,Bolivia,2001,2.965
+country/BOL,Bolivia,2007,0.341
+country/BOL,Bolivia,2010,0.555
+country/BOL,Bolivia,2011,0.635
+country/BOL,Bolivia,2016,2.199
+country/BOL,Bolivia,2019,1.936
+country/BOL,Bolivia,2020,1.376
+country/BOL,Bolivia,2021,2.386
+country/BRA,Brazil,2000,2.589
+country/BRA,Brazil,2001,3.744
+country/BRA,Brazil,2005,5.337
+country/BRA,Brazil,2006,5.513
+country/BRA,Brazil,2007,5.456
+country/BRA,Brazil,2008,5.403
+country/BRA,Brazil,2010,5.478
+country/BRA,Brazil,2017,6.809
+country/BRA,Brazil,2021,3.357
+country/BRB,Barbados,2001,6.971
+country/BRB,Barbados,2005,9.314
+country/BRN,Brunei,2002,0.863
+country/BRN,Brunei,2004,1.137
+country/BRN,Brunei,2005,1.118
+country/BRN,Brunei,2006,1.1
+country/BRN,Brunei,2007,1.109
+country/BRN,Brunei,2008,1.17
+country/BRN,Brunei,2009,1.076
+country/BRN,Brunei,2010,1.086
+country/BRN,Brunei,2011,1.196
+country/BRN,Brunei,2012,1.254
+country/BRN,Brunei,2015,1.685
+country/BRN,Brunei,2018,1.773
+country/BRN,Brunei,2021,2.133
+country/BTN,Bhutan,2004,0.108
+country/BTN,Bhutan,2007,0.147
+country/BTN,Bhutan,2008,0.203
+country/BTN,Bhutan,2012,0.153
+country/BTN,Bhutan,2013,0.123
+country/BTN,Bhutan,2014,0.19
+country/BTN,Bhutan,2015,0.202
+country/BTN,Bhutan,2016,0.307
+country/BTN,Bhutan,2017,0.476
+country/BTN,Bhutan,2018,0.564
+country/BTN,Bhutan,2019,0.599
+country/BTN,Bhutan,2020,0.66
+country/BTN,Bhutan,2021,0.63
+country/BTN,Bhutan,2022,0.677
+country/BWA,Botswana,2004,0.753
+country/BWA,Botswana,2008,0.663
+country/BWA,Botswana,2009,0.522
+country/BWA,Botswana,2011,2.015
+country/BWA,Botswana,2018,0.636
+country/BWA,Botswana,2019,0.552
+country/BWA,Botswana,2020,0.569
+country/BWA,Botswana,2021,0.61
+country/BWA,Botswana,2022,0.475
+country/CAF,Central African Republic,2004,0.041
+country/CAF,Central African Republic,2008,0.018
+country/CAF,Central African Republic,2009,0.022
+country/CAF,Central African Republic,2015,0.041
+country/CAF,Central African Republic,2018,0.071
+country/CAF,Central African Republic,2021,0.004
+country/CAN,Canada,2000,7.702
+country/CAN,Canada,2001,7.618
+country/CAN,Canada,2002,7.858
+country/CAN,Canada,2003,7.919
+country/CAN,Canada,2004,7.917
+country/CAN,Canada,2005,7.892
+country/CAN,Canada,2006,8.056
+country/CAN,Canada,2007,8.49
+country/CAN,Canada,2008,8.648
+country/CAN,Canada,2009,8.951
+country/CAN,Canada,2010,9.104
+country/CAN,Canada,2011,9.324
+country/CAN,Canada,2012,9.119
+country/CAN,Canada,2013,9.29
+country/CAN,Canada,2014,9.378
+country/CAN,Canada,2015,9.862
+country/CAN,Canada,2016,10.074
+country/CAN,Canada,2017,10.259
+country/CAN,Canada,2018,10.339
+country/CAN,Canada,2019,10.368
+country/CAN,Canada,2020,10.428
+country/CAN,Canada,2021,10.545
+country/CAN,Canada,2022,10.406
+country/CHE,Switzerland,2000,6.196
+country/CHE,Switzerland,2001,6.273
+country/CHE,Switzerland,2002,6.324
+country/CHE,Switzerland,2003,6.231
+country/CHE,Switzerland,2004,6.042
+country/CHE,Switzerland,2005,6.04
+country/CHE,Switzerland,2006,6.044
+country/CHE,Switzerland,2007,6.221
+country/CHE,Switzerland,2008,6.308
+country/CHE,Switzerland,2009,6.356
+country/CHE,Switzerland,2010,6.357
+country/CHE,Switzerland,2011,6.646
+country/CHE,Switzerland,2012,6.659
+country/CHE,Switzerland,2013,6.457
+country/CHE,Switzerland,2014,6.463
+country/CHE,Switzerland,2015,6.447
+country/CHE,Switzerland,2016,7.002
+country/CHE,Switzerland,2017,6.968
+country/CHE,Switzerland,2018,6.913
+country/CHE,Switzerland,2019,6.727
+country/CHE,Switzerland,2021,6.619
+country/CHL,Chile,2010,2.645
+country/CHL,Chile,2011,2.696
+country/CHL,Chile,2012,3.005
+country/CHL,Chile,2013,3.463
+country/CHL,Chile,2014,4.141
+country/CHL,Chile,2015,4.457
+country/CHL,Chile,2016,4.732
+country/CHL,Chile,2017,4.969
+country/CHL,Chile,2018,5.271
+country/CHL,Chile,2019,5.502
+country/CHL,Chile,2020,6.016
+country/CHL,Chile,2021,6.303
+country/CHL,Chile,2022,6.667
+country/CHN,China,2000,3.278
+country/CHN,China,2002,2.792
+country/CHN,China,2004,2.741
+country/CHN,China,2005,2.679
+country/CHN,China,2006,2.693
+country/CHN,China,2007,2.461
+country/CHN,China,2008,2.485
+country/CHN,China,2009,2.553
+country/CHN,China,2010,2.625
+country/CHN,China,2011,2.682
+country/CHN,China,2012,2.762
+country/CHN,China,2013,2.875
+country/CHN,China,2014,2.957
+country/CHN,China,2015,3.037
+country/CHN,China,2017,3.212
+country/CIV,Côte d'Ivoire,2004,0.425
+country/CIV,Côte d'Ivoire,2005,0.067
+country/CIV,Côte d'Ivoire,2008,0.204
+country/CIV,Côte d'Ivoire,2014,1.057
+country/CIV,Côte d'Ivoire,2018,0.979
+country/CIV,Côte d'Ivoire,2019,0.361
+country/CIV,Côte d'Ivoire,2020,0.384
+country/CIV,Côte d'Ivoire,2021,0.407
+country/CIV,Côte d'Ivoire,2022,0.413
+country/CMR,Cameroon,2005,0.016
+country/CMR,Cameroon,2007,0.021
+country/CMR,Cameroon,2009,0.014
+country/CMR,Cameroon,2010,0.021
+country/CMR,Cameroon,2011,0.079
+country/CMR,Cameroon,2016,0.084
+country/CMR,Cameroon,2018,0.006
+country/CMR,Cameroon,2020,0.127
+country/CMR,Cameroon,2021,0.097
+country/CMR,Cameroon,2022,0.216
+country/COD,Congo [DRC],2009,0.044
+country/COD,Congo [DRC],2013,0.039
+country/COD,Congo [DRC],2016,0.05
+country/COD,Congo [DRC],2018,0.194
+country/COD,Congo [DRC],2019,0.065
+country/COD,Congo [DRC],2021,0.071
+country/COD,Congo [DRC],2022,0.081
+country/COG,Congo [Republic],2004,0.268
+country/COG,Congo [Republic],2006,0.291
+country/COG,Congo [Republic],2007,0.096
+country/COG,Congo [Republic],2011,0.545
+country/COG,Congo [Republic],2016,0.141
+country/COG,Congo [Republic],2018,0.289
+country/COG,Congo [Republic],2022,0.047
+country/COK,Cook Islands,2001,1.307
+country/COK,Cook Islands,2004,1.325
+country/COK,Cook Islands,2009,0.602
+country/COK,Cook Islands,2014,0.562
+country/COL,Colombia,2001,0.673
+country/COL,Colombia,2002,0.683
+country/COL,Colombia,2003,0.716
+country/COL,Colombia,2004,0.748
+country/COL,Colombia,2005,0.804
+country/COL,Colombia,2006,0.855
+country/COL,Colombia,2007,0.914
+country/COL,Colombia,2008,0.969
+country/COL,Colombia,2009,1.026
+country/COL,Colombia,2010,1.087
+country/COL,Colombia,2011,1.138
+country/COL,Colombia,2012,1.213
+country/COL,Colombia,2013,1.262
+country/COL,Colombia,2014,1.326
+country/COL,Colombia,2015,1.408
+country/COL,Colombia,2016,1.493
+country/COL,Colombia,2017,1.542
+country/COL,Colombia,2018,1.625
+country/COL,Colombia,2019,1.698
+country/COL,Colombia,2020,1.773
+country/COL,Colombia,2021,1.852
+country/COM,Comoros,2004,0.258
+country/COM,Comoros,2005,0.253
+country/COM,Comoros,2009,0.28
+country/COM,Comoros,2012,0.234
+country/COM,Comoros,2018,0.464
+country/COM,Comoros,2020,0.434
+country/CPV,Cape Verde,2006,0.06
+country/CPV,Cape Verde,2007,0.04
+country/CPV,Cape Verde,2008,0.039
+country/CPV,Cape Verde,2009,0.058
+country/CPV,Cape Verde,2010,0.077
+country/CPV,Cape Verde,2011,0.057
+country/CPV,Cape Verde,2016,0.072
+country/CPV,Cape Verde,2018,3.011
+country/CPV,Cape Verde,2022,0.388
+country/CRI,Costa Rica,2000,2.875
+country/CRI,Costa Rica,2011,8.075
+country/CRI,Costa Rica,2013,7.636
+country/CRI,Costa Rica,2014,8.206
+country/CRI,Costa Rica,2015,8.751
+country/CRI,Costa Rica,2016,9.241
+country/CRI,Costa Rica,2017,9.668
+country/CRI,Costa Rica,2018,10.173
+country/CRI,Costa Rica,2019,10.658
+country/CRI,Costa Rica,2020,11.069
+country/CRI,Costa Rica,2021,11.562
+country/CRI,Costa Rica,2022,11.855
+country/CYP,Cyprus,2000,1.266
+country/CYP,Cyprus,2001,1.347
+country/CYP,Cyprus,2002,1.466
+country/CYP,Cyprus,2003,1.07
+country/CYP,Cyprus,2004,1.423
+country/CYP,Cyprus,2005,1.543
+country/CYP,Cyprus,2006,1.516
+country/CYP,Cyprus,2007,1.564
+country/CYP,Cyprus,2008,1.538
+country/CYP,Cyprus,2009,1.611
+country/CYP,Cyprus,2010,1.602
+country/CYP,Cyprus,2011,1.659
+country/CYP,Cyprus,2012,1.686
+country/CYP,Cyprus,2013,1.602
+country/CYP,Cyprus,2014,1.597
+country/CYP,Cyprus,2015,6.317
+country/CYP,Cyprus,2016,6.353
+country/CYP,Cyprus,2017,6.496
+country/CYP,Cyprus,2018,6.547
+country/CYP,Cyprus,2019,6.787
+country/CYP,Cyprus,2021,13.302
+country/CZE,Czech Republic,2000,4.943
+country/CZE,Czech Republic,2001,5.082
+country/CZE,Czech Republic,2002,5.271
+country/CZE,Czech Republic,2003,5.474
+country/CZE,Czech Republic,2004,5.53
+country/CZE,Czech Republic,2005,5.604
+country/CZE,Czech Republic,2006,5.669
+country/CZE,Czech Republic,2007,5.596
+country/CZE,Czech Republic,2008,5.647
+country/CZE,Czech Republic,2009,5.676
+country/CZE,Czech Republic,2010,5.792
+country/CZE,Czech Republic,2011,5.928
+country/CZE,Czech Republic,2012,6.019
+country/CZE,Czech Republic,2013,6.071
+country/CZE,Czech Republic,2014,6.393
+country/CZE,Czech Republic,2015,6.618
+country/CZE,Czech Republic,2016,6.813
+country/CZE,Czech Republic,2017,6.939
+country/CZE,Czech Republic,2018,6.974
+country/CZE,Czech Republic,2019,7.294
+country/CZE,Czech Republic,2020,7.211
+country/CZE,Czech Republic,2021,7.151
+country/DEU,Germany,2000,5.874
+country/DEU,Germany,2001,5.851
+country/DEU,Germany,2002,5.938
+country/DEU,Germany,2003,5.895
+country/DEU,Germany,2004,5.886
+country/DEU,Germany,2005,5.918
+country/DEU,Germany,2006,6.002
+country/DEU,Germany,2007,6.101
+country/DEU,Germany,2008,6.144
+country/DEU,Germany,2009,6.14
+country/DEU,Germany,2010,6.222
+country/DEU,Germany,2011,6.221
+country/DEU,Germany,2012,6.187
+country/DEU,Germany,2013,6.297
+country/DEU,Germany,2014,6.353
+country/DEU,Germany,2015,6.405
+country/DEU,Germany,2016,6.368
+country/DEU,Germany,2017,6.473
+country/DEU,Germany,2018,6.574
+country/DEU,Germany,2019,6.665
+country/DEU,Germany,2020,6.681
+country/DEU,Germany,2021,6.721
+country/DJI,Djibouti,2004,0.22
+country/DJI,Djibouti,2005,0.217
+country/DJI,Djibouti,2006,0.189
+country/DJI,Djibouti,2008,3.013
+country/DJI,Djibouti,2014,2.123
+country/DMA,Dominica,2001,2.639
+country/DNK,Denmark,2000,4.082
+country/DNK,Denmark,2001,4.35
+country/DNK,Denmark,2002,4.388
+country/DNK,Denmark,2003,4.47
+country/DNK,Denmark,2004,4.352
+country/DNK,Denmark,2005,4.595
+country/DNK,Denmark,2006,4.582
+country/DNK,Denmark,2007,4.551
+country/DNK,Denmark,2008,4.514
+country/DNK,Denmark,2009,4.54
+country/DNK,Denmark,2010,4.734
+country/DNK,Denmark,2011,4.822
+country/DNK,Denmark,2012,4.978
+country/DNK,Denmark,2013,5.063
+country/DNK,Denmark,2014,5.091
+country/DNK,Denmark,2015,5.157
+country/DNK,Denmark,2016,5.208
+country/DNK,Denmark,2017,5.339
+country/DNK,Denmark,2018,5.428
+country/DNK,Denmark,2019,5.556
+country/DNK,Denmark,2020,5.562
+country/DOM,Dominican Republic,2000,3.899
+country/DOM,Dominican Republic,2019,1.161
+country/DOM,Dominican Republic,2020,1.389
+country/DOM,Dominican Republic,2021,1.456
+country/DOM,Dominican Republic,2022,1.518
+country/DZA,Algeria,2002,1.712
+country/DZA,Algeria,2005,1.852
+country/DZA,Algeria,2007,2.183
+country/DZA,Algeria,2018,4.486
+country/DZA,Algeria,2019,0.505
+country/ECU,Ecuador,2000,0.386
+country/ECU,Ecuador,2001,0.379
+country/ECU,Ecuador,2002,0.378
+country/ECU,Ecuador,2003,0.374
+country/ECU,Ecuador,2009,0.45
+country/ECU,Ecuador,2011,0.532
+country/ECU,Ecuador,2015,0.415
+country/EGY,Egypt,2014,3.087
+country/EGY,Egypt,2015,3.742
+country/EGY,Egypt,2016,3.824
+country/EGY,Egypt,2017,4.133
+country/EGY,Egypt,2018,4.339
+country/ERI,Eritrea,2004,0.062
+country/ERI,Eritrea,2018,1.309
+country/ERI,Eritrea,2021,0.575
+country/ERI,Eritrea,2022,0.54
+country/ESP,Spain,2000,7.159
+country/ESP,Spain,2001,7.819
+country/ESP,Spain,2002,7.819
+country/ESP,Spain,2003,7.633
+country/ESP,Spain,2004,8.077
+country/ESP,Spain,2005,8.569
+country/ESP,Spain,2006,9.222
+country/ESP,Spain,2007,9.518
+country/ESP,Spain,2008,9.942
+country/ESP,Spain,2009,9.382
+country/ESP,Spain,2010,9.233
+country/ESP,Spain,2011,9.366
+country/ESP,Spain,2012,10.523
+country/ESP,Spain,2013,11.179
+country/ESP,Spain,2014,11.744
+country/ESP,Spain,2015,11.932
+country/ESP,Spain,2016,12.086
+country/ESP,Spain,2017,11.563
+country/ESP,Spain,2018,11.889
+country/ESP,Spain,2019,12.334
+country/ESP,Spain,2020,13.16
+country/ESP,Spain,2021,12.537
+country/EST,Estonia,2000,5.834
+country/EST,Estonia,2001,5.756
+country/EST,Estonia,2002,5.467
+country/EST,Estonia,2003,5.661
+country/EST,Estonia,2004,6.194
+country/EST,Estonia,2005,6.267
+country/EST,Estonia,2006,6.015
+country/EST,Estonia,2007,6.505
+country/EST,Estonia,2008,6.447
+country/EST,Estonia,2009,6.421
+country/EST,Estonia,2010,6.324
+country/EST,Estonia,2011,6.268
+country/EST,Estonia,2012,6.404
+country/EST,Estonia,2013,6.586
+country/EST,Estonia,2014,6.717
+country/EST,Estonia,2015,7.211
+country/EST,Estonia,2016,7.318
+country/EST,Estonia,2017,7.256
+country/EST,Estonia,2018,7.223
+country/EST,Estonia,2019,7.167
+country/EST,Estonia,2020,7.387
+country/EST,Estonia,2021,7.127
+country/ETH,Ethiopia,2003,0.024
+country/ETH,Ethiopia,2004,0.023
+country/ETH,Ethiopia,2005,0.025
+country/ETH,Ethiopia,2006,0.02
+country/ETH,Ethiopia,2007,0.022
+country/ETH,Ethiopia,2008,0.049
+country/ETH,Ethiopia,2009,0.073
+country/ETH,Ethiopia,2018,0.968
+country/ETH,Ethiopia,2020,0.46
+country/ETH,Ethiopia,2021,1.288
+country/ETH,Ethiopia,2022,0.476
+country/FIN,Finland,2000,15.434
+country/FIN,Finland,2001,15.719
+country/FIN,Finland,2002,15.971
+country/FIN,Finland,2003,16.461
+country/FIN,Finland,2004,10.218
+country/FIN,Finland,2005,9.985
+country/FIN,Finland,2006,10.047
+country/FIN,Finland,2007,10.173
+country/FIN,Finland,2008,10.026
+country/FIN,Finland,2009,10.07
+country/FIN,Finland,2010,10.081
+country/FIN,Finland,2011,9.996
+country/FIN,Finland,2012,10.325
+country/FIN,Finland,2013,10.313
+country/FIN,Finland,2014,10.197
+country/FIN,Finland,2015,10.039
+country/FIN,Finland,2016,10.149
+country/FIN,Finland,2017,10.301
+country/FIN,Finland,2018,10.329
+country/FIN,Finland,2019,10.193
+country/FIN,Finland,2020,10.918
+country/FIN,Finland,2021,20.3
+country/FJI,Fiji,2003,1.049
+country/FJI,Fiji,2009,0.843
+country/FJI,Fiji,2015,1.036
+country/FRA,France,2000,10.451
+country/FRA,France,2001,10.688
+country/FRA,France,2002,10.944
+country/FRA,France,2003,11.095
+country/FRA,France,2004,11.422
+country/FRA,France,2005,11.678
+country/FRA,France,2006,11.787
+country/FRA,France,2007,11.982
+country/FRA,France,2008,12.065
+country/FRA,France,2009,12.148
+country/FRA,France,2010,11.738
+country/FRA,France,2011,9.672
+country/FRA,France,2012,9.778
+country/FRA,France,2013,9.787
+country/FRA,France,2014,9.828
+country/FRA,France,2015,9.825
+country/FRA,France,2016,9.759
+country/FRA,France,2017,9.662
+country/FRA,France,2018,9.619
+country/FRA,France,2019,9.633
+country/FRA,France,2020,9.568
+country/FRA,France,2021,9.609
+country/GAB,Gabon,2004,0.233
+country/GAB,Gabon,2016,0.22
+country/GAB,Gabon,2017,0.565
+country/GAB,Gabon,2018,1.036
+country/GAB,Gabon,2019,0.624
+country/GAB,Gabon,2020,0.606
+country/GAB,Gabon,2022,0.703
+country/GBR,United Kingdom,2002,5.89
+country/GBR,United Kingdom,2003,6.019
+country/GBR,United Kingdom,2004,6.13
+country/GBR,United Kingdom,2005,6.039
+country/GBR,United Kingdom,2006,6.201
+country/GBR,United Kingdom,2007,6.225
+country/GBR,United Kingdom,2008,6.303
+country/GBR,United Kingdom,2009,6.369
+country/GBR,United Kingdom,2010,6.476
+country/GBR,United Kingdom,2011,7.591
+country/GBR,United Kingdom,2012,7.794
+country/GBR,United Kingdom,2013,7.98
+country/GBR,United Kingdom,2014,8.223
+country/GBR,United Kingdom,2015,8.337
+country/GBR,United Kingdom,2016,8.612
+country/GBR,United Kingdom,2017,8.47
+country/GBR,United Kingdom,2018,8.614
+country/GBR,United Kingdom,2019,8.721
+country/GBR,United Kingdom,2020,8.532
+country/GBR,United Kingdom,2021,8.449
+country/GBR,United Kingdom,2022,9.057
+country/GEO,Georgia,2000,1.006
+country/GEO,Georgia,2001,0.953
+country/GEO,Georgia,2002,0.928
+country/GEO,Georgia,2003,0.928
+country/GEO,Georgia,2004,0.938
+country/GEO,Georgia,2005,0.856
+country/GEO,Georgia,2006,0.864
+country/GEO,Georgia,2007,0.847
+country/GEO,Georgia,2008,0.817
+country/GEO,Georgia,2009,0.892
+country/GEO,Georgia,2010,0.92
+country/GEO,Georgia,2011,0.874
+country/GEO,Georgia,2012,0.802
+country/GEO,Georgia,2013,0.906
+country/GEO,Georgia,2014,0.816
+country/GEO,Georgia,2015,0.835
+country/GEO,Georgia,2016,1.148
+country/GEO,Georgia,2017,1.315
+country/GEO,Georgia,2018,1.047
+country/GEO,Georgia,2019,0.997
+country/GEO,Georgia,2021,0.918
+country/GEO,Georgia,2022,0.935
+country/GHA,Ghana,2007,0.438
+country/GHA,Ghana,2008,0.225
+country/GHA,Ghana,2016,0.193
+country/GHA,Ghana,2017,0.238
+country/GHA,Ghana,2018,0.297
+country/GHA,Ghana,2019,0.361
+country/GHA,Ghana,2020,0.431
+country/GHA,Ghana,2021,0.315
+country/GHA,Ghana,2022,0.355
+country/GIN,Guinea,2000,0.17
+country/GIN,Guinea,2005,0.194
+country/GIN,Guinea,2015,0.122
+country/GIN,Guinea,2016,0.09
+country/GIN,Guinea,2018,0.203
+country/GMB,Gambia,2003,0.115
+country/GMB,Gambia,2004,0.093
+country/GMB,Gambia,2005,0.066
+country/GMB,Gambia,2006,0.064
+country/GMB,Gambia,2007,0.074
+country/GMB,Gambia,2008,0.071
+country/GMB,Gambia,2015,0.022
+country/GMB,Gambia,2018,0.008
+country/GMB,Gambia,2019,0.008
+country/GMB,Gambia,2021,0.015
+country/GNB,Guinea-Bissau,2008,0.074
+country/GNB,Guinea-Bissau,2009,0.059
+country/GNB,Guinea-Bissau,2016,0.027
+country/GNB,Guinea-Bissau,2018,0.057
+country/GNB,Guinea-Bissau,2020,0.064
+country/GNB,Guinea-Bissau,2021,0.01
+country/GNB,Guinea-Bissau,2022,0.009
+country/GNQ,Equatorial Guinea,2004,0.145
+country/GNQ,Equatorial Guinea,2018,0.067
+country/GNQ,Equatorial Guinea,2022,0.084
+country/GRC,Greece,2004,8.512
+country/GRC,Greece,2005,8.612
+country/GRC,Greece,2006,8.857
+country/GRC,Greece,2007,8.837
+country/GRC,Greece,2008,9.568
+country/GRC,Greece,2009,9.758
+country/GRC,Greece,2010,10.114
+country/GRC,Greece,2011,10.207
+country/GRC,Greece,2012,10.212
+country/GRC,Greece,2013,10.501
+country/GRC,Greece,2014,10.659
+country/GRC,Greece,2015,10.456
+country/GRC,Greece,2016,10.512
+country/GRC,Greece,2017,10.523
+country/GRC,Greece,2018,10.284
+country/GRC,Greece,2019,10.771
+country/GRC,Greece,2020,10.859
+country/GRC,Greece,2021,10.927
+country/GRD,Grenada,2016,6.25
+country/GTM,Guatemala,2018,0.04
+country/GTM,Guatemala,2020,1.216
+country/GUY,Guyana,2009,0.2
+country/GUY,Guyana,2018,0.089
+country/GUY,Guyana,2019,0.138
+country/GUY,Guyana,2020,0.59
+country/HND,Honduras,2000,0.527
+country/HRV,Croatia,2000,4.709
+country/HRV,Croatia,2001,4.959
+country/HRV,Croatia,2002,5.104
+country/HRV,Croatia,2003,5.263
+country/HRV,Croatia,2004,5.433
+country/HRV,Croatia,2005,5.599
+country/HRV,Croatia,2006,5.77
+country/HRV,Croatia,2007,5.918
+country/HRV,Croatia,2008,6.009
+country/HRV,Croatia,2009,6.1
+country/HRV,Croatia,2010,6.526
+country/HRV,Croatia,2011,6.829
+country/HRV,Croatia,2012,6.935
+country/HRV,Croatia,2013,6.921
+country/HRV,Croatia,2014,7.059
+country/HRV,Croatia,2015,7.15
+country/HRV,Croatia,2016,7.249
+country/HRV,Croatia,2017,7.327
+country/HRV,Croatia,2018,7.497
+country/HRV,Croatia,2019,7.521
+country/HRV,Croatia,2020,7.764
+country/HRV,Croatia,2021,8.226
+country/HRV,Croatia,2022,10.607
+country/HTI,Haiti,2011,0.085
+country/HTI,Haiti,2018,0.305
+country/HUN,Hungary,2000,4.808
+country/HUN,Hungary,2001,4.936
+country/HUN,Hungary,2002,4.996
+country/HUN,Hungary,2003,5.065
+country/HUN,Hungary,2004,5.108
+country/HUN,Hungary,2005,5.274
+country/HUN,Hungary,2006,5.334
+country/HUN,Hungary,2007,5.461
+country/HUN,Hungary,2008,5.759
+country/HUN,Hungary,2009,5.726
+country/HUN,Hungary,2010,5.829
+country/HUN,Hungary,2011,5.768
+country/HUN,Hungary,2012,5.728
+country/HUN,Hungary,2013,7.604
+country/HUN,Hungary,2014,7.696
+country/HUN,Hungary,2015,7.15
+country/HUN,Hungary,2016,7.492
+country/HUN,Hungary,2017,7.72
+country/HUN,Hungary,2018,8.021
+country/HUN,Hungary,2019,8.313
+country/HUN,Hungary,2020,7.841
+country/HUN,Hungary,2021,8.141
+country/IDN,Indonesia,2003,0.061
+country/IDN,Indonesia,2009,0.083
+country/IDN,Indonesia,2015,1.171
+country/IDN,Indonesia,2017,1.733
+country/IDN,Indonesia,2018,0.854
+country/IDN,Indonesia,2019,0.821
+country/IDN,Indonesia,2020,0.943
+country/IDN,Indonesia,2021,3.106
+country/IDN,Indonesia,2022,1.157
+country/IND,India,2003,5.006
+country/IND,India,2004,1.144
+country/IND,India,2006,4.932
+country/IND,India,2009,5.359
+country/IND,India,2010,5.289
+country/IND,India,2011,5.226
+country/IND,India,2012,4.949
+country/IND,India,2013,5.144
+country/IND,India,2016,5.54
+country/IND,India,2017,6.709
+country/IND,India,2018,8.762
+country/IND,India,2020,8.599
+country/IRL,Ireland,2000,8.076
+country/IRL,Ireland,2001,8.266
+country/IRL,Ireland,2002,8.073
+country/IRL,Ireland,2003,8.551
+country/IRL,Ireland,2004,8.842
+country/IRL,Ireland,2005,9.221
+country/IRL,Ireland,2006,9.701
+country/IRL,Ireland,2007,10.255
+country/IRL,Ireland,2008,10.028
+country/IRL,Ireland,2009,9.892
+country/IRL,Ireland,2010,10.094
+country/IRL,Ireland,2011,10.547
+country/IRL,Ireland,2012,10.963
+country/IRL,Ireland,2013,11.43
+country/IRL,Ireland,2014,11.767
+country/IRL,Ireland,2015,12.099
+country/IRL,Ireland,2016,12.528
+country/IRL,Ireland,2017,12.777
+country/IRL,Ireland,2018,12.92
+country/IRL,Ireland,2019,10.823
+country/IRL,Ireland,2020,13.681
+country/IRL,Ireland,2021,11.104
+country/IRL,Ireland,2022,11.381
+country/IRN,Iran,2004,1.397
+country/IRN,Iran,2005,1.981
+country/IRN,Iran,2006,1.005
+country/IRN,Iran,2014,2.22
+country/IRN,Iran,2015,1.941
+country/IRN,Iran,2017,2.25
+country/IRN,Iran,2018,2.803
+country/IRQ,Iraq,2010,1.815
+country/IRQ,Iraq,2014,2.343
+country/IRQ,Iraq,2015,2.119
+country/IRQ,Iraq,2016,2.186
+country/IRQ,Iraq,2017,2.761
+country/IRQ,Iraq,2018,3.092
+country/IRQ,Iraq,2019,3.755
+country/IRQ,Iraq,2020,3.88
+country/IRQ,Iraq,2021,4.896
+country/IRQ,Iraq,2022,6.129
+country/ISL,Iceland,2000,9.591
+country/ISL,Iceland,2001,9.888
+country/ISL,Iceland,2002,10.841
+country/ISL,Iceland,2003,10.939
+country/ISL,Iceland,2004,10.978
+country/ISL,Iceland,2005,11.178
+country/ISL,Iceland,2006,11.345
+country/ISL,Iceland,2007,5.13
+country/ISL,Iceland,2008,5.162
+country/ISL,Iceland,2009,5.113
+country/ISL,Iceland,2010,4.87
+country/ISL,Iceland,2011,4.917
+country/ISL,Iceland,2012,4.642
+country/ISL,Iceland,2013,4.722
+country/ISL,Iceland,2014,4.67
+country/ISL,Iceland,2015,4.832
+country/ISL,Iceland,2016,4.945
+country/ISL,Iceland,2017,4.977
+country/ISL,Iceland,2018,5.157
+country/ISL,Iceland,2019,5.377
+country/ISL,Iceland,2020,5.672
+country/ISL,Iceland,2021,5.941
+country/ISL,Iceland,2022,11.156
+country/ISR,Israel,2000,6.539
+country/ISR,Israel,2001,6.733
+country/ISR,Israel,2002,6.45
+country/ISR,Israel,2003,6.126
+country/ISR,Israel,2004,6.469
+country/ISR,Israel,2005,6.702
+country/ISR,Israel,2006,6.488
+country/ISR,Israel,2007,6.185
+country/ISR,Israel,2008,6.549
+country/ISR,Israel,2009,6.991
+country/ISR,Israel,2010,7.823
+country/ISR,Israel,2011,7.775
+country/ISR,Israel,2012,7.859
+country/ISR,Israel,2013,6.902
+country/ISR,Israel,2014,6.867
+country/ISR,Israel,2015,6.785
+country/ISR,Israel,2016,7.067
+country/ISR,Israel,2017,7.943
+country/ISR,Israel,2018,9.046
+country/ISR,Israel,2019,8.093
+country/ISR,Israel,2020,9.478
+country/ISR,Israel,2021,8.427
+country/ISR,Israel,2022,7.524
+country/ITA,Italy,2000,11.035
+country/ITA,Italy,2001,11.055
+country/ITA,Italy,2002,11.23
+country/ITA,Italy,2003,11.514
+country/ITA,Italy,2004,9.16
+country/ITA,Italy,2005,8.591
+country/ITA,Italy,2006,7.53
+country/ITA,Italy,2007,9.37
+country/ITA,Italy,2008,10.06
+country/ITA,Italy,2009,8.917
+country/ITA,Italy,2010,8.664
+country/ITA,Italy,2011,9.594
+country/ITA,Italy,2012,9.584
+country/ITA,Italy,2013,11.353
+country/ITA,Italy,2014,11.65
+country/ITA,Italy,2015,11.611
+country/ITA,Italy,2016,11.656
+country/ITA,Italy,2017,11.822
+country/ITA,Italy,2018,12.017
+country/ITA,Italy,2019,12.557
+country/ITA,Italy,2020,12.409
+country/ITA,Italy,2021,12.814
+country/JAM,Jamaica,2008,0.354
+country/JAM,Jamaica,2012,0.254
+country/JAM,Jamaica,2013,0.267
+country/JAM,Jamaica,2014,0.259
+country/JAM,Jamaica,2015,0.293
+country/JAM,Jamaica,2016,0.225
+country/JAM,Jamaica,2018,0.16
+country/JOR,Jordan,2000,8.562
+country/JOR,Jordan,2001,9.659
+country/JOR,Jordan,2002,11.307
+country/JOR,Jordan,2003,11.736
+country/JOR,Jordan,2005,12.503
+country/JOR,Jordan,2006,11.064
+country/JOR,Jordan,2007,12.492
+country/JOR,Jordan,2008,11.631
+country/JOR,Jordan,2009,12.402
+country/JOR,Jordan,2010,13.202
+country/JOR,Jordan,2012,19.191
+country/JOR,Jordan,2013,15.126
+country/JOR,Jordan,2014,14.108
+country/JOR,Jordan,2015,12.719
+country/JOR,Jordan,2016,14.708
+country/JOR,Jordan,2017,15.338
+country/JOR,Jordan,2019,9.847
+country/JPN,Japan,2000,11.27
+country/JPN,Japan,2002,12.131
+country/JPN,Japan,2004,12.877
+country/JPN,Japan,2006,13.621
+country/JPN,Japan,2008,14.527
+country/JPN,Japan,2010,15.426
+country/JPN,Japan,2012,16.09
+country/JPN,Japan,2014,16.95
+country/JPN,Japan,2016,18.126
+country/JPN,Japan,2018,19.038
+country/JPN,Japan,2020,20.008
+country/KAZ,Kazakhstan,2000,2.992
+country/KAZ,Kazakhstan,2001,3.083
+country/KAZ,Kazakhstan,2002,4.219
+country/KAZ,Kazakhstan,2003,6.739
+country/KAZ,Kazakhstan,2004,7.466
+country/KAZ,Kazakhstan,2005,9.982
+country/KAZ,Kazakhstan,2006,8.878
+country/KAZ,Kazakhstan,2007,7.904
+country/KAZ,Kazakhstan,2008,7.949
+country/KAZ,Kazakhstan,2009,7.456
+country/KAZ,Kazakhstan,2010,6.775
+country/KAZ,Kazakhstan,2011,7.831
+country/KAZ,Kazakhstan,2012,7.917
+country/KAZ,Kazakhstan,2013,7.972
+country/KAZ,Kazakhstan,2014,8.051
+country/KAZ,Kazakhstan,2015,8.018
+country/KAZ,Kazakhstan,2016,6.865
+country/KAZ,Kazakhstan,2017,4.7
+country/KAZ,Kazakhstan,2018,5.049
+country/KAZ,Kazakhstan,2019,3.04
+country/KAZ,Kazakhstan,2020,3.373
+country/KEN,Kenya,2004,0.51
+country/KEN,Kenya,2008,0.73
+country/KEN,Kenya,2009,0.724
+country/KEN,Kenya,2010,0.746
+country/KEN,Kenya,2012,0.475
+country/KEN,Kenya,2013,0.492
+country/KEN,Kenya,2014,0.514
+country/KEN,Kenya,2018,0.193
+country/KEN,Kenya,2021,0.215
+country/KEN,Kenya,2022,0.164
+country/KGZ,Kyrgyzstan,2000,0.284
+country/KGZ,Kyrgyzstan,2001,0.295
+country/KGZ,Kyrgyzstan,2002,0.275
+country/KGZ,Kyrgyzstan,2003,0.27
+country/KGZ,Kyrgyzstan,2004,0.257
+country/KGZ,Kyrgyzstan,2005,0.231
+country/KGZ,Kyrgyzstan,2006,0.252
+country/KGZ,Kyrgyzstan,2007,0.162
+country/KGZ,Kyrgyzstan,2008,0.239
+country/KGZ,Kyrgyzstan,2009,0.292
+country/KGZ,Kyrgyzstan,2010,0.308
+country/KGZ,Kyrgyzstan,2011,0.324
+country/KGZ,Kyrgyzstan,2012,0.501
+country/KGZ,Kyrgyzstan,2013,0.554
+country/KGZ,Kyrgyzstan,2014,0.416
+country/KGZ,Kyrgyzstan,2015,0.392
+country/KGZ,Kyrgyzstan,2016,0.331
+country/KGZ,Kyrgyzstan,2017,0.315
+country/KGZ,Kyrgyzstan,2018,0.313
+country/KGZ,Kyrgyzstan,2019,0.316
+country/KGZ,Kyrgyzstan,2020,0.321
+country/KHM,Cambodia,2000,0.465
+country/KHM,Cambodia,2008,0.408
+country/KHM,Cambodia,2009,0.386
+country/KHM,Cambodia,2010,0.382
+country/KHM,Cambodia,2011,0.399
+country/KHM,Cambodia,2012,0.329
+country/KHM,Cambodia,2013,0.35
+country/KHM,Cambodia,2014,0.346
+country/KIR,Kiribati,2004,0.208
+country/KIR,Kiribati,2006,0.1
+country/KIR,Kiribati,2010,0.37
+country/KIR,Kiribati,2011,0.364
+country/KIR,Kiribati,2013,0.265
+country/KIR,Kiribati,2016,0.253
+country/KOR,South Korea,2000,10.82
+country/KOR,South Korea,2001,11.021
+country/KOR,South Korea,2002,11.236
+country/KOR,South Korea,2003,11.439
+country/KOR,South Korea,2004,6.26
+country/KOR,South Korea,2005,6.39
+country/KOR,South Korea,2006,6.501
+country/KOR,South Korea,2007,6.484
+country/KOR,South Korea,2008,6.536
+country/KOR,South Korea,2009,6.585
+country/KOR,South Korea,2010,6.587
+country/KOR,South Korea,2011,6.842
+country/KOR,South Korea,2012,6.56
+country/KOR,South Korea,2013,6.495
+country/KOR,South Korea,2014,6.457
+country/KOR,South Korea,2015,6.512
+country/KOR,South Korea,2016,6.616
+country/KOR,South Korea,2017,7.179
+country/KOR,South Korea,2018,7.322
+country/KOR,South Korea,2019,7.517
+country/KOR,South Korea,2020,7.67
+country/KOR,South Korea,2021,7.792
+country/KWT,Kuwait,2001,3.625
+country/KWT,Kuwait,2006,3.03
+country/KWT,Kuwait,2007,2.96
+country/KWT,Kuwait,2008,3.033
+country/KWT,Kuwait,2009,3.176
+country/KWT,Kuwait,2014,4.822
+country/LAO,Laos,2012,1.827
+country/LAO,Laos,2014,1.907
+country/LAO,Laos,2017,2.445
+country/LAO,Laos,2020,2.273
+country/LBN,Lebanon,2001,7.653
+country/LBN,Lebanon,2004,6.558
+country/LBN,Lebanon,2005,8.841
+country/LBN,Lebanon,2007,9.704
+country/LBN,Lebanon,2009,9.198
+country/LBN,Lebanon,2010,11.025
+country/LBN,Lebanon,2011,13.254
+country/LBN,Lebanon,2013,12.326
+country/LBN,Lebanon,2014,11.785
+country/LBN,Lebanon,2015,11.861
+country/LBN,Lebanon,2016,12.653
+country/LBN,Lebanon,2017,13.697
+country/LBN,Lebanon,2018,14.902
+country/LBR,Liberia,2004,0.093
+country/LBR,Liberia,2008,0.024
+country/LBR,Liberia,2009,0.118
+country/LBR,Liberia,2010,0.114
+country/LBR,Liberia,2018,0.19
+country/LBR,Liberia,2019,0.108
+country/LBR,Liberia,2020,0.25
+country/LBR,Liberia,2021,0.239
+country/LBR,Liberia,2022,0.321
+country/LBY,Libya,2004,1.987
+country/LBY,Libya,2008,3.584
+country/LBY,Libya,2009,3.577
+country/LBY,Libya,2014,6.442
+country/LBY,Libya,2015,5.034
+country/LBY,Libya,2017,6.202
+country/LCA,Saint Lucia,2001,1.432
+country/LCA,Saint Lucia,2017,4.458
+country/LKA,Sri Lanka,2004,0.465
+country/LKA,Sri Lanka,2007,0.441
+country/LKA,Sri Lanka,2011,0.64
+country/LKA,Sri Lanka,2012,0.649
+country/LKA,Sri Lanka,2013,0.638
+country/LKA,Sri Lanka,2014,0.692
+country/LKA,Sri Lanka,2015,0.705
+country/LKA,Sri Lanka,2016,0.722
+country/LKA,Sri Lanka,2017,0.756
+country/LKA,Sri Lanka,2018,0.811
+country/LKA,Sri Lanka,2019,0.841
+country/LKA,Sri Lanka,2020,1.003
+country/LKA,Sri Lanka,2021,1.063
+country/LSO,Lesotho,2003,0.015
+country/LSO,Lesotho,2018,1.811
+country/LSO,Lesotho,2022,0.872
+country/LTU,Lithuania,2000,5.77
+country/LTU,Lithuania,2001,6.045
+country/LTU,Lithuania,2002,5.982
+country/LTU,Lithuania,2003,6.542
+country/LTU,Lithuania,2004,6.72
+country/LTU,Lithuania,2005,7.108
+country/LTU,Lithuania,2006,7.719
+country/LTU,Lithuania,2007,8.382
+country/LTU,Lithuania,2008,8.439
+country/LTU,Lithuania,2009,8.703
+country/LTU,Lithuania,2010,9.162
+country/LTU,Lithuania,2011,9.633
+country/LTU,Lithuania,2012,9.957
+country/LTU,Lithuania,2013,10.141
+country/LTU,Lithuania,2014,10.391
+country/LTU,Lithuania,2015,10.77
+country/LTU,Lithuania,2016,11.167
+country/LTU,Lithuania,2017,9.651
+country/LTU,Lithuania,2018,10.014
+country/LTU,Lithuania,2019,10.091
+country/LTU,Lithuania,2020,10.169
+country/LTU,Lithuania,2021,10.249
+country/LTU,Lithuania,2022,13.287
+country/LUX,Luxembourg,2000,6.428
+country/LUX,Luxembourg,2001,6.685
+country/LUX,Luxembourg,2002,6.952
+country/LUX,Luxembourg,2003,7.111
+country/LUX,Luxembourg,2004,7.012
+country/LUX,Luxembourg,2005,7.012
+country/LUX,Luxembourg,2006,7.113
+country/LUX,Luxembourg,2007,7.126
+country/LUX,Luxembourg,2008,7.041
+country/LUX,Luxembourg,2009,7.21
+country/LUX,Luxembourg,2010,7.375
+country/LUX,Luxembourg,2011,7.217
+country/LUX,Luxembourg,2012,7.162
+country/LUX,Luxembourg,2013,7.034
+country/LUX,Luxembourg,2014,6.869
+country/LUX,Luxembourg,2015,6.972
+country/LUX,Luxembourg,2016,6.959
+country/LUX,Luxembourg,2017,6.976
+country/LVA,Latvia,2000,5.994
+country/LVA,Latvia,2001,6.159
+country/LVA,Latvia,2002,6.345
+country/LVA,Latvia,2003,5.549
+country/LVA,Latvia,2004,5.478
+country/LVA,Latvia,2005,5.727
+country/LVA,Latvia,2006,6.094
+country/LVA,Latvia,2007,5.79
+country/LVA,Latvia,2008,6.231
+country/LVA,Latvia,2009,6.405
+country/LVA,Latvia,2010,6.819
+country/LVA,Latvia,2011,6.538
+country/LVA,Latvia,2012,6.827
+country/LVA,Latvia,2013,7.935
+country/LVA,Latvia,2014,7.698
+country/LVA,Latvia,2015,7.902
+country/LVA,Latvia,2016,8.325
+country/LVA,Latvia,2017,9.463
+country/LVA,Latvia,2018,8.524
+country/LVA,Latvia,2019,8.416
+country/LVA,Latvia,2020,8.666
+country/LVA,Latvia,2021,8.811
+country/LVA,Latvia,2022,8.829
+country/MAR,Morocco,2004,2.401
+country/MAR,Morocco,2009,2.811
+country/MAR,Morocco,2017,2.602
+country/MCO,Monaco,2011,27.434
+country/MCO,Monaco,2012,27.666
+country/MCO,Monaco,2013,27.401
+country/MCO,Monaco,2014,27.147
+country/MCO,Monaco,2018,23.514
+country/MCO,Monaco,2019,23.784
+country/MCO,Monaco,2020,24.119
+country/MDA,Moldova,2000,3.105
+country/MDA,Moldova,2001,3.316
+country/MDA,Moldova,2002,3.226
+country/MDA,Moldova,2003,3.127
+country/MDA,Moldova,2004,4.008
+country/MDA,Moldova,2005,4.124
+country/MDA,Moldova,2006,4.061
+country/MDA,Moldova,2007,4.297
+country/MDA,Moldova,2008,4.666
+country/MDA,Moldova,2009,4.726
+country/MDA,Moldova,2010,4.837
+country/MDA,Moldova,2011,5.213
+country/MDA,Moldova,2013,5.564
+country/MDA,Moldova,2016,5.107
+country/MDA,Moldova,2017,5.169
+country/MDA,Moldova,2018,5.408
+country/MDA,Moldova,2019,5.834
+country/MDA,Moldova,2020,3.948
+country/MDA,Moldova,2022,5.411
+country/MDG,Madagascar,2002,0.005
+country/MDG,Madagascar,2003,0.005
+country/MDG,Madagascar,2004,0.004
+country/MDG,Madagascar,2005,0.004
+country/MDG,Madagascar,2006,0.004
+country/MDG,Madagascar,2007,0.004
+country/MDG,Madagascar,2008,0.003
+country/MDG,Madagascar,2009,0.003
+country/MDG,Madagascar,2010,0.003
+country/MDG,Madagascar,2011,0.002
+country/MDG,Madagascar,2012,0.003
+country/MDG,Madagascar,2013,0.007
+country/MDG,Madagascar,2016,0.002
+country/MDG,Madagascar,2018,0.01
+country/MDG,Madagascar,2022,0.009
+country/MDV,Maldives,2004,7.977
+country/MDV,Maldives,2007,8.767
+country/MDV,Maldives,2009,5.903
+country/MDV,Maldives,2010,6.831
+country/MDV,Maldives,2015,4.568
+country/MDV,Maldives,2016,0.55
+country/MDV,Maldives,2017,5.038
+country/MDV,Maldives,2018,2.123
+country/MDV,Maldives,2019,5.887
+country/MDV,Maldives,2020,6.843
+country/MEX,Mexico,2010,0.497
+country/MHL,Marshall Islands,2007,1.111
+country/MHL,Marshall Islands,2010,0.375
+country/MHL,Marshall Islands,2012,0.766
+country/MKD,Macedonia [FYROM],2000,1.526
+country/MKD,Macedonia [FYROM],2001,1.505
+country/MKD,Macedonia [FYROM],2002,1.56
+country/MKD,Macedonia [FYROM],2003,1.54
+country/MKD,Macedonia [FYROM],2004,1.551
+country/MKD,Macedonia [FYROM],2005,4.224
+country/MKD,Macedonia [FYROM],2006,4.363
+country/MKD,Macedonia [FYROM],2008,3.111
+country/MKD,Macedonia [FYROM],2009,3.254
+country/MKD,Macedonia [FYROM],2010,3.305
+country/MKD,Macedonia [FYROM],2011,3.729
+country/MKD,Macedonia [FYROM],2012,4.23
+country/MKD,Macedonia [FYROM],2013,4.424
+country/MKD,Macedonia [FYROM],2014,4.759
+country/MKD,Macedonia [FYROM],2015,4.881
+country/MKD,Macedonia [FYROM],2016,4.829
+country/MKD,Macedonia [FYROM],2017,5.066
+country/MKD,Macedonia [FYROM],2018,5.228
+country/MKD,Macedonia [FYROM],2019,5
+country/MKD,Macedonia [FYROM],2020,5.244
+country/MLI,Mali,2004,0.275
+country/MLI,Mali,2007,0.018
+country/MLI,Mali,2009,0.079
+country/MLI,Mali,2010,0.087
+country/MLI,Mali,2016,0.104
+country/MLI,Mali,2018,0.091
+country/MLI,Mali,2022,0.762
+country/MLT,Malta,2000,18.788
+country/MLT,Malta,2002,19.99
+country/MLT,Malta,2003,19.661
+country/MLT,Malta,2004,20.597
+country/MLT,Malta,2005,21.55
+country/MLT,Malta,2006,11.989
+country/MLT,Malta,2007,10.726
+country/MLT,Malta,2008,13.57
+country/MLT,Malta,2009,5.511
+country/MLT,Malta,2010,7.187
+country/MLT,Malta,2011,7.908
+country/MLT,Malta,2012,10.561
+country/MLT,Malta,2013,10.72
+country/MLT,Malta,2014,11.044
+country/MLT,Malta,2015,12.221
+country/MLT,Malta,2016,12.936
+country/MLT,Malta,2017,12.617
+country/MLT,Malta,2018,12.693
+country/MLT,Malta,2019,12.947
+country/MLT,Malta,2020,13.582
+country/MLT,Malta,2021,25.479
+country/MMR,Myanmar,2004,0.027
+country/MMR,Myanmar,2017,0.395
+country/MMR,Myanmar,2018,0.753
+country/MMR,Myanmar,2019,0.792
+country/MNE,Montenegro,2005,1.643
+country/MNE,Montenegro,2006,1.755
+country/MNE,Montenegro,2007,1.662
+country/MNE,Montenegro,2008,1.568
+country/MNE,Montenegro,2009,1.458
+country/MNE,Montenegro,2010,1.442
+country/MNE,Montenegro,2011,1.456
+country/MNE,Montenegro,2012,1.469
+country/MNE,Montenegro,2013,1.656
+country/MNE,Montenegro,2014,1.671
+country/MNE,Montenegro,2015,1.719
+country/MNE,Montenegro,2016,1.705
+country/MNE,Montenegro,2017,1.724
+country/MNE,Montenegro,2018,1.9
+country/MNE,Montenegro,2019,2.015
+country/MNE,Montenegro,2020,2.273
+country/MNE,Montenegro,2021,2.341
+country/MNE,Montenegro,2022,2.376
+country/MNG,Mongolia,2002,3.612
+country/MNG,Mongolia,2008,4.131
+country/MNG,Mongolia,2009,4.08
+country/MNG,Mongolia,2010,4.352
+country/MNG,Mongolia,2011,4.679
+country/MNG,Mongolia,2012,5.282
+country/MNG,Mongolia,2015,5.073
+country/MNG,Mongolia,2018,6.827
+country/MOZ,Mozambique,2004,0.007
+country/MOZ,Mozambique,2009,0.023
+country/MOZ,Mozambique,2010,0.021
+country/MOZ,Mozambique,2011,0.024
+country/MOZ,Mozambique,2012,0.029
+country/MOZ,Mozambique,2013,0.041
+country/MOZ,Mozambique,2015,0.072
+country/MOZ,Mozambique,2017,0.089
+country/MOZ,Mozambique,2018,0.104
+country/MOZ,Mozambique,2019,0.127
+country/MOZ,Mozambique,2020,0.136
+country/MOZ,Mozambique,2021,0.127
+country/MOZ,Mozambique,2022,0.151
+country/MRT,Mauritania,2004,0.21
+country/MRT,Mauritania,2009,0.232
+country/MRT,Mauritania,2018,0.183
+country/MRT,Mauritania,2019,0.169
+country/MRT,Mauritania,2020,0.169
+country/MRT,Mauritania,2021,0.163
+country/MRT,Mauritania,2022,0.179
+country/MUS,Mauritius,2004,2.287
+country/MUS,Mauritius,2007,2.574
+country/MUS,Mauritius,2008,2.728
+country/MUS,Mauritius,2009,3.016
+country/MUS,Mauritius,2010,3.117
+country/MUS,Mauritius,2011,3.172
+country/MUS,Mauritius,2012,3.352
+country/MUS,Mauritius,2013,3.564
+country/MUS,Mauritius,2014,3.823
+country/MUS,Mauritius,2015,3.843
+country/MUS,Mauritius,2016,3.972
+country/MUS,Mauritius,2017,4.101
+country/MUS,Mauritius,2018,5.774
+country/MUS,Mauritius,2022,0.269
+country/MWI,Malawi,2008,0.211
+country/MWI,Malawi,2013,0.106
+country/MWI,Malawi,2018,0.211
+country/MWI,Malawi,2020,0.078
+country/MWI,Malawi,2022,0.054
+country/MYS,Malaysia,2000,1.017
+country/MYS,Malaysia,2002,1.193
+country/MYS,Malaysia,2007,1.687
+country/MYS,Malaysia,2010,2.702
+country/MYS,Malaysia,2011,2.958
+country/MYS,Malaysia,2012,3.254
+country/MYS,Malaysia,2015,3.383
+country/NAM,Namibia,2004,1
+country/NAM,Namibia,2007,1.188
+country/NAM,Namibia,2018,1.929
+country/NAM,Namibia,2019,2.101
+country/NAM,Namibia,2020,2.194
+country/NAM,Namibia,2021,2.383
+country/NAM,Namibia,2022,2.552
+country/NER,Niger,2004,0.015
+country/NER,Niger,2008,0.012
+country/NER,Niger,2009,0.014
+country/NER,Niger,2012,0.03
+country/NER,Niger,2013,0.027
+country/NER,Niger,2015,0.025
+country/NER,Niger,2016,0.011
+country/NER,Niger,2018,0.027
+country/NER,Niger,2022,0.016
+country/NGA,Nigeria,2004,0.464
+country/NGA,Nigeria,2005,0.859
+country/NGA,Nigeria,2006,0.866
+country/NGA,Nigeria,2007,0.89
+country/NGA,Nigeria,2008,0.866
+country/NGA,Nigeria,2009,0.917
+country/NGA,Nigeria,2010,0.721
+country/NGA,Nigeria,2011,0.929
+country/NGA,Nigeria,2015,1.089
+country/NGA,Nigeria,2018,1.243
+country/NGA,Nigeria,2019,1.213
+country/NGA,Nigeria,2021,0.812
+country/NGA,Nigeria,2022,0.836
+country/NIC,Nicaragua,2014,1.838
+country/NIU,Niue,2003,5.263
+country/NIU,Niue,2004,5.263
+country/NIU,Niue,2006,5.556
+country/NIU,Niue,2008,5.556
+country/NLD,Netherlands,2000,1.555
+country/NLD,Netherlands,2001,1.627
+country/NLD,Netherlands,2002,1.677
+country/NLD,Netherlands,2003,1.754
+country/NLD,Netherlands,2004,1.789
+country/NLD,Netherlands,2005,1.815
+country/NLD,Netherlands,2006,1.933
+country/NLD,Netherlands,2007,1.95
+country/NLD,Netherlands,2008,1.929
+country/NLD,Netherlands,2009,1.967
+country/NLD,Netherlands,2010,1.991
+country/NLD,Netherlands,2011,2.075
+country/NLD,Netherlands,2012,2.051
+country/NLD,Netherlands,2013,2.114
+country/NLD,Netherlands,2014,2.144
+country/NLD,Netherlands,2015,2.112
+country/NLD,Netherlands,2016,2.132
+country/NLD,Netherlands,2017,2.075
+country/NLD,Netherlands,2018,2.093
+country/NLD,Netherlands,2019,2.144
+country/NLD,Netherlands,2020,2.16
+country/NLD,Netherlands,2021,2.178
+country/NOR,Norway,2002,4.821
+country/NOR,Norway,2003,5.062
+country/NOR,Norway,2004,5.106
+country/NOR,Norway,2005,5.247
+country/NOR,Norway,2006,5.52
+country/NOR,Norway,2007,5.699
+country/NOR,Norway,2008,6.058
+country/NOR,Norway,2009,6.245
+country/NOR,Norway,2010,6.381
+country/NOR,Norway,2011,6.452
+country/NOR,Norway,2012,6.708
+country/NOR,Norway,2013,6.901
+country/NOR,Norway,2014,7.221
+country/NOR,Norway,2015,7.452
+country/NOR,Norway,2016,7.854
+country/NOR,Norway,2017,8.055
+country/NOR,Norway,2018,8.318
+country/NOR,Norway,2019,8.584
+country/NOR,Norway,2020,8.826
+country/NOR,Norway,2021,9.141
+country/NPL,Nepal,2004,0.102
+country/NPL,Nepal,2012,0.439
+country/NPL,Nepal,2017,0.962
+country/NPL,Nepal,2018,0.912
+country/NPL,Nepal,2019,1.335
+country/NPL,Nepal,2020,1.642
+country/NPL,Nepal,2021,1.713
+country/NRU,Nauru,2004,9.709
+country/NRU,Nauru,2011,1.942
+country/NRU,Nauru,2015,1.786
+country/NZL,New Zealand,2000,9.789
+country/NZL,New Zealand,2001,9.79
+country/NZL,New Zealand,2002,9.773
+country/NZL,New Zealand,2003,9.742
+country/NZL,New Zealand,2004,9.646
+country/NZL,New Zealand,2005,6.744
+country/NZL,New Zealand,2006,6.701
+country/NZL,New Zealand,2007,6.844
+country/NZL,New Zealand,2008,6.103
+country/NZL,New Zealand,2009,6.187
+country/NZL,New Zealand,2010,6.327
+country/NZL,New Zealand,2011,6.439
+country/NZL,New Zealand,2012,6.487
+country/NZL,New Zealand,2013,6.588
+country/NZL,New Zealand,2014,6.624
+country/NZL,New Zealand,2015,6.698
+country/NZL,New Zealand,2016,6.744
+country/NZL,New Zealand,2017,6.736
+country/NZL,New Zealand,2018,7.044
+country/NZL,New Zealand,2019,7.036
+country/NZL,New Zealand,2020,7.216
+country/NZL,New Zealand,2021,7.209
+country/NZL,New Zealand,2022,7.014
+country/OMN,Oman,2000,2.112
+country/OMN,Oman,2004,2.827
+country/OMN,Oman,2005,2.994
+country/OMN,Oman,2006,3.144
+country/OMN,Oman,2007,3.515
+country/OMN,Oman,2008,3.587
+country/OMN,Oman,2009,4.03
+country/OMN,Oman,2010,4.341
+country/OMN,Oman,2011,4.235
+country/OMN,Oman,2012,4.687
+country/OMN,Oman,2013,4.695
+country/OMN,Oman,2014,4.921
+country/OMN,Oman,2015,5.084
+country/OMN,Oman,2016,5.502
+country/OMN,Oman,2017,5.383
+country/OMN,Oman,2018,5.851
+country/OMN,Oman,2019,5.742
+country/OMN,Oman,2020,6.407
+country/OMN,Oman,2021,6.176
+country/OMN,Oman,2022,7.242
+country/PAK,Pakistan,2004,0.475
+country/PAK,Pakistan,2012,1.232
+country/PAK,Pakistan,2017,1.56
+country/PAK,Pakistan,2018,1.536
+country/PAK,Pakistan,2019,1.512
+country/PAN,Panama,2015,1.774
+country/PAN,Panama,2016,1.97
+country/PAN,Panama,2017,2.087
+country/PAN,Panama,2018,2.091
+country/PAN,Panama,2019,2.252
+country/PAN,Panama,2020,2.373
+country/PAN,Panama,2021,2.303
+country/PER,Peru,2007,2.853
+country/PER,Peru,2009,0.628
+country/PER,Peru,2012,0.514
+country/PER,Peru,2018,1.023
+country/PER,Peru,2021,1.519
+country/PER,Peru,2022,1.506
+country/PHL,Philippines,2002,5.703
+country/PHL,Philippines,2004,5.87
+country/PHL,Philippines,2010,2.63
+country/PHL,Philippines,2011,2.69
+country/PHL,Philippines,2012,2.778
+country/PHL,Philippines,2013,2.883
+country/PHL,Philippines,2014,3.05
+country/PHL,Philippines,2015,3.272
+country/PHL,Philippines,2016,3.477
+country/PHL,Philippines,2017,3.914
+country/PHL,Philippines,2018,4.262
+country/PHL,Philippines,2019,4.646
+country/PHL,Philippines,2020,4.574
+country/PHL,Philippines,2021,4.698
+country/PLW,Palau,2007,0.515
+country/PLW,Palau,2010,1.081
+country/PLW,Palau,2020,2.778
+country/PNG,Papua New Guinea,2012,0.441
+country/PNG,Papua New Guinea,2017,0.623
+country/PNG,Papua New Guinea,2018,0.123
+country/PNG,Papua New Guinea,2021,0.079
+country/POL,Poland,2000,5.755
+country/POL,Poland,2001,6.149
+country/POL,Poland,2002,6.319
+country/POL,Poland,2003,6.576
+country/POL,Poland,2004,5.789
+country/POL,Poland,2005,5.727
+country/POL,Poland,2006,5.854
+country/POL,Poland,2007,6
+country/POL,Poland,2008,6.116
+country/POL,Poland,2009,6.287
+country/POL,Poland,2010,6.53
+country/POL,Poland,2011,6.807
+country/POL,Poland,2012,6.949
+country/POL,Poland,2013,7.109
+country/POL,Poland,2014,7.192
+country/POL,Poland,2015,7.294
+country/POL,Poland,2016,7.596
+country/POL,Poland,2017,7.612
+country/POL,Poland,2018,7.495
+country/POL,Poland,2019,7.325
+country/POL,Poland,2020,7.387
+country/POL,Poland,2021,7.423
+country/PRK,North Korea,2003,3.071
+country/PRK,North Korea,2008,3.524
+country/PRK,North Korea,2012,3.703
+country/PRK,North Korea,2014,3.743
+country/PRK,North Korea,2016,3.976
+country/PRK,North Korea,2017,3.956
+country/PRT,Portugal,2000,4.126
+country/PRT,Portugal,2001,4.29
+country/PRT,Portugal,2002,4.482
+country/PRT,Portugal,2003,4.887
+country/PRT,Portugal,2004,5.197
+country/PRT,Portugal,2005,5.45
+country/PRT,Portugal,2006,5.652
+country/PRT,Portugal,2007,5.953
+country/PRT,Portugal,2008,6.55
+country/PRT,Portugal,2009,7.05
+country/PRT,Portugal,2010,7.248
+country/PRT,Portugal,2011,7.506
+country/PRT,Portugal,2012,7.36
+country/PRT,Portugal,2013,7.71
+country/PRT,Portugal,2014,8.05
+country/PRT,Portugal,2015,8.404
+country/PRT,Portugal,2016,8.505
+country/PRT,Portugal,2017,9.061
+country/PRT,Portugal,2018,9.09
+country/PRT,Portugal,2019,9.316
+country/PRT,Portugal,2020,9.531
+country/PRT,Portugal,2021,9.835
+country/PRY,Paraguay,2002,1.598
+country/PRY,Paraguay,2018,0.343
+country/PRY,Paraguay,2021,5.503
+country/PRY,Paraguay,2022,6.706
+country/QAT,Qatar,2005,12.961
+country/QAT,Qatar,2006,10.403
+country/QAT,Qatar,2014,9.646
+country/QAT,Qatar,2016,10.623
+country/QAT,Qatar,2018,8.942
+country/ROU,Romania,2000,3.199
+country/ROU,Romania,2001,3.249
+country/ROU,Romania,2002,3.274
+country/ROU,Romania,2003,3.546
+country/ROU,Romania,2004,4.017
+country/ROU,Romania,2005,4.39
+country/ROU,Romania,2006,4.738
+country/ROU,Romania,2007,5.297
+country/ROU,Romania,2008,5.625
+country/ROU,Romania,2009,5.812
+country/ROU,Romania,2010,6.655
+country/ROU,Romania,2011,7.166
+country/ROU,Romania,2012,7.627
+country/ROU,Romania,2013,8.089
+country/ROU,Romania,2014,8.514
+country/ROU,Romania,2015,8.572
+country/ROU,Romania,2016,8.639
+country/ROU,Romania,2017,9.015
+country/ROU,Romania,2018,8.946
+country/ROU,Romania,2019,9.224
+country/ROU,Romania,2020,9.968
+country/ROU,Romania,2021,11.061
+country/RUS,Russia,2000,0.581
+country/RUS,Russia,2001,0.565
+country/RUS,Russia,2002,0.598
+country/RUS,Russia,2003,0.65
+country/RUS,Russia,2004,0.644
+country/RUS,Russia,2005,0.659
+country/RUS,Russia,2006,0.639
+country/RUS,Russia,2007,0.623
+country/RUS,Russia,2008,0.637
+country/RUS,Russia,2009,0.645
+country/RUS,Russia,2010,0.583
+country/RUS,Russia,2011,0.571
+country/RUS,Russia,2012,0.529
+country/RUS,Russia,2013,0.532
+country/RUS,Russia,2014,0.493
+country/RUS,Russia,2015,0.392
+country/RUS,Russia,2016,0.387
+country/RUS,Russia,2017,0.37
+country/RUS,Russia,2018,0.371
+country/RUS,Russia,2019,0.383
+country/RUS,Russia,2020,0.395
+country/RWA,Rwanda,2008,0.029
+country/RWA,Rwanda,2009,0.036
+country/RWA,Rwanda,2015,0.098
+country/RWA,Rwanda,2017,0.719
+country/RWA,Rwanda,2018,0.707
+country/SAU,Saudi Arabia,2008,5.781
+country/SAU,Saudi Arabia,2009,5.246
+country/SAU,Saudi Arabia,2010,5.075
+country/SAU,Saudi Arabia,2011,5.08
+country/SAU,Saudi Arabia,2012,5.058
+country/SAU,Saudi Arabia,2014,6.736
+country/SAU,Saudi Arabia,2016,7.63
+country/SAU,Saudi Arabia,2017,7.346
+country/SAU,Saudi Arabia,2018,8.317
+country/SAU,Saudi Arabia,2019,8.896
+country/SAU,Saudi Arabia,2020,7.648
+country/SAU,Saudi Arabia,2021,8.578
+country/SAU,Saudi Arabia,2022,9.349
+country/SDN,Sudan,2004,0.463
+country/SDN,Sudan,2006,0.505
+country/SDN,Sudan,2007,0.121
+country/SDN,Sudan,2008,0.12
+country/SDN,Sudan,2017,0.252
+country/SEN,Senegal,2004,0.059
+country/SEN,Senegal,2008,0.09
+country/SEN,Senegal,2015,0.1
+country/SEN,Senegal,2016,0.115
+country/SEN,Senegal,2017,0.112
+country/SEN,Senegal,2019,0.117
+country/SEN,Senegal,2020,0.129
+country/SEN,Senegal,2021,0.174
+country/SEN,Senegal,2022,0.203
+country/SGP,Singapore,2001,2.769
+country/SGP,Singapore,2003,3.029
+country/SGP,Singapore,2004,3.016
+country/SGP,Singapore,2005,3.061
+country/SGP,Singapore,2006,3.167
+country/SGP,Singapore,2007,3.18
+country/SGP,Singapore,2008,3.195
+country/SGP,Singapore,2009,3.309
+country/SGP,Singapore,2010,3.513
+country/SGP,Singapore,2011,3.812
+country/SGP,Singapore,2012,3.683
+country/SGP,Singapore,2013,3.99
+country/SGP,Singapore,2016,5.033
+country/SLB,Solomon Islands,2005,1.098
+country/SLB,Solomon Islands,2011,0.795
+country/SLB,Solomon Islands,2012,1.074
+country/SLB,Solomon Islands,2013,1.288
+country/SLB,Solomon Islands,2016,1.178
+country/SLE,Sierra Leone,2004,0.152
+country/SLE,Sierra Leone,2008,0.028
+country/SLE,Sierra Leone,2010,0.051
+country/SLE,Sierra Leone,2011,0.298
+country/SLE,Sierra Leone,2016,0.109
+country/SLE,Sierra Leone,2018,0.198
+country/SLE,Sierra Leone,2019,0.204
+country/SLE,Sierra Leone,2020,0.234
+country/SLE,Sierra Leone,2022,0.103
+country/SLV,El Salvador,2005,3.776
+country/SLV,El Salvador,2008,3.817
+country/SLV,El Salvador,2017,6.672
+country/SLV,El Salvador,2021,5.367
+country/SLV,El Salvador,2022,1.236
+country/SMR,San Marino,2011,7.077
+country/SMR,San Marino,2012,6.949
+country/SMR,San Marino,2013,6.907
+country/SMR,San Marino,2014,6.587
+country/SRB,Serbia,2003,2.38
+country/SRB,Serbia,2004,2.557
+country/SRB,Serbia,2005,2.571
+country/SRB,Serbia,2006,2.627
+country/SRB,Serbia,2007,2.669
+country/SRB,Serbia,2008,2.811
+country/SRB,Serbia,2009,2.879
+country/SRB,Serbia,2010,2.936
+country/SRB,Serbia,2011,3.091
+country/SRB,Serbia,2012,3.132
+country/SRB,Serbia,2013,3.152
+country/SRB,Serbia,2014,3.107
+country/SRB,Serbia,2015,3.121
+country/SRB,Serbia,2016,2.849
+country/SRB,Serbia,2017,2.632
+country/SRB,Serbia,2018,2.489
+country/SRB,Serbia,2020,1.479
+country/SSD,South Sudan,2018,0.346
+country/SSD,South Sudan,2019,0.094
+country/SSD,South Sudan,2020,0.131
+country/STP,São Tomé and Príncipe,2004,0.127
+country/STP,São Tomé and Príncipe,2019,1.724
+country/SUR,Suriname,2009,0.574
+country/SUR,Suriname,2019,0.35
+country/SUR,Suriname,2021,0.816
+country/SVK,Slovakia,2000,3.66
+country/SVK,Slovakia,2001,4.248
+country/SVK,Slovakia,2002,4.552
+country/SVK,Slovakia,2003,4.717
+country/SVK,Slovakia,2004,4.927
+country/SVK,Slovakia,2005,4.996
+country/SVK,Slovakia,2006,5.639
+country/SVK,Slovakia,2007,6.026
+country/SVK,Slovakia,2008,5.16
+country/SVK,Slovakia,2009,5.413
+country/SVK,Slovakia,2010,6.054
+country/SVK,Slovakia,2011,6.26
+country/SVK,Slovakia,2012,6.511
+country/SVK,Slovakia,2013,6.155
+country/SVK,Slovakia,2014,6.724
+country/SVK,Slovakia,2015,7.053
+country/SVK,Slovakia,2016,7.702
+country/SVK,Slovakia,2017,7.8
+country/SVK,Slovakia,2018,7.994
+country/SVK,Slovakia,2019,8.179
+country/SVK,Slovakia,2020,8.375
+country/SVK,Slovakia,2021,8.477
+country/SVN,Slovenia,2000,3.765
+country/SVN,Slovenia,2001,3.854
+country/SVN,Slovenia,2002,3.922
+country/SVN,Slovenia,2003,4.062
+country/SVN,Slovenia,2004,4.197
+country/SVN,Slovenia,2005,4.439
+country/SVN,Slovenia,2006,4.673
+country/SVN,Slovenia,2007,4.819
+country/SVN,Slovenia,2008,4.779
+country/SVN,Slovenia,2009,5.211
+country/SVN,Slovenia,2010,5.357
+country/SVN,Slovenia,2011,5.476
+country/SVN,Slovenia,2012,5.601
+country/SVN,Slovenia,2013,5.737
+country/SVN,Slovenia,2014,5.995
+country/SVN,Slovenia,2015,6.223
+country/SVN,Slovenia,2016,6.488
+country/SVN,Slovenia,2017,6.777
+country/SVN,Slovenia,2018,6.961
+country/SVN,Slovenia,2019,7.175
+country/SVN,Slovenia,2020,7.353
+country/SVN,Slovenia,2021,7.365
+country/SWE,Sweden,2000,7.298
+country/SWE,Sweden,2001,7.385
+country/SWE,Sweden,2002,7.423
+country/SWE,Sweden,2003,7.467
+country/SWE,Sweden,2004,7.623
+country/SWE,Sweden,2005,7.639
+country/SWE,Sweden,2006,7.663
+country/SWE,Sweden,2007,7.809
+country/SWE,Sweden,2008,7.749
+country/SWE,Sweden,2009,7.541
+country/SWE,Sweden,2010,7.62
+country/SWE,Sweden,2011,7.702
+country/SWE,Sweden,2012,7.677
+country/SWE,Sweden,2013,7.556
+country/SWE,Sweden,2014,7.594
+country/SWE,Sweden,2015,7.662
+country/SWE,Sweden,2016,7.705
+country/SWE,Sweden,2017,7.709
+country/SWE,Sweden,2018,7.918
+country/SWE,Sweden,2019,7.966
+country/SWE,Sweden,2020,7.678
+country/SWE,Sweden,2021,16.18
+country/SWZ,Eswatini,2000,0.446
+country/SWZ,Eswatini,2004,0.432
+country/SWZ,Eswatini,2009,0.183
+country/SWZ,Eswatini,2011,0.271
+country/SWZ,Eswatini,2018,2.422
+country/SWZ,Eswatini,2020,0.407
+country/SYC,Seychelles,2004,0.59
+country/SYC,Seychelles,2005,0.815
+country/SYC,Seychelles,2006,0.459
+country/SYC,Seychelles,2007,0.453
+country/SYC,Seychelles,2008,0.446
+country/SYC,Seychelles,2009,0.44
+country/SYC,Seychelles,2010,0.433
+country/SYC,Seychelles,2011,0.533
+country/SYC,Seychelles,2012,0.42
+country/SYC,Seychelles,2016,4.478
+country/SYC,Seychelles,2018,12.027
+country/SYC,Seychelles,2022,3.268
+country/SYR,Syria,2000,5.438
+country/SYR,Syria,2002,5.858
+country/SYR,Syria,2003,6.138
+country/SYR,Syria,2004,7.036
+country/SYR,Syria,2005,7.113
+country/SYR,Syria,2007,6.275
+country/SYR,Syria,2008,7.72
+country/SYR,Syria,2009,7.863
+country/SYR,Syria,2010,7.411
+country/SYR,Syria,2014,13.808
+country/SYR,Syria,2016,9.815
+country/TCD,Chad,2004,0.032
+country/TCD,Chad,2012,0.053
+country/TCD,Chad,2013,0.054
+country/TCD,Chad,2014,0.057
+country/TCD,Chad,2015,0.056
+country/TCD,Chad,2017,0.047
+country/TCD,Chad,2018,0.172
+country/TCD,Chad,2019,0.032
+country/TCD,Chad,2020,0.032
+country/TCD,Chad,2021,0.083
+country/TCD,Chad,2022,0.092
+country/TGO,Togo,2004,0.088
+country/TGO,Togo,2007,0.018
+country/TGO,Togo,2008,0.018
+country/TGO,Togo,2015,0.023
+country/TGO,Togo,2016,0.017
+country/TGO,Togo,2017,0.278
+country/TGO,Togo,2018,0.265
+country/TGO,Togo,2019,0.269
+country/TGO,Togo,2020,0.275
+country/TGO,Togo,2021,0.024
+country/TGO,Togo,2022,0.288
+country/THA,Thailand,2001,1.077
+country/THA,Thailand,2002,1.144
+country/THA,Thailand,2004,1.135
+country/THA,Thailand,2006,1.197
+country/THA,Thailand,2007,1.188
+country/THA,Thailand,2008,1.272
+country/THA,Thailand,2009,1.237
+country/THA,Thailand,2010,1.274
+country/THA,Thailand,2015,1.74
+country/THA,Thailand,2016,5.066
+country/THA,Thailand,2017,4.076
+country/THA,Thailand,2018,5.398
+country/THA,Thailand,2019,6.161
+country/TJK,Tajikistan,2000,1.084
+country/TJK,Tajikistan,2001,1.061
+country/TJK,Tajikistan,2002,1.039
+country/TJK,Tajikistan,2003,1.019
+country/TJK,Tajikistan,2011,1.85
+country/TJK,Tajikistan,2012,1.939
+country/TJK,Tajikistan,2013,2.102
+country/TJK,Tajikistan,2014,2.199
+country/TJK,Tajikistan,2015,2.29
+country/TJK,Tajikistan,2016,2.49
+country/TJK,Tajikistan,2017,2.514
+country/TJK,Tajikistan,2018,2.531
+country/TJK,Tajikistan,2019,2.586
+country/TJK,Tajikistan,2020,2.62
+country/TKM,Turkmenistan,2000,3.215
+country/TKM,Turkmenistan,2001,3.068
+country/TKM,Turkmenistan,2002,2.639
+country/TKM,Turkmenistan,2003,2.603
+country/TKM,Turkmenistan,2004,2.048
+country/TKM,Turkmenistan,2005,2.018
+country/TKM,Turkmenistan,2006,1.869
+country/TKM,Turkmenistan,2007,1.93
+country/TKM,Turkmenistan,2008,1.904
+country/TKM,Turkmenistan,2009,1.839
+country/TKM,Turkmenistan,2010,1.762
+country/TKM,Turkmenistan,2011,1.655
+country/TKM,Turkmenistan,2012,1.629
+country/TKM,Turkmenistan,2013,1.629
+country/TKM,Turkmenistan,2014,1.635
+country/TKM,Turkmenistan,2015,1.62
+country/TKM,Turkmenistan,2016,1.682
+country/TKM,Turkmenistan,2017,1.734
+country/TKM,Turkmenistan,2018,1.756
+country/TKM,Turkmenistan,2019,1.763
+country/TKM,Turkmenistan,2020,1.736
+country/TKM,Turkmenistan,2021,1.682
+country/TLS,East Timor,2004,0.011
+country/TLS,East Timor,2007,0.039
+country/TLS,East Timor,2008,0.038
+country/TLS,East Timor,2009,0.075
+country/TLS,East Timor,2010,0.138
+country/TLS,East Timor,2011,0.135
+country/TLS,East Timor,2014,0.068
+country/TLS,East Timor,2015,0.083
+country/TLS,East Timor,2017,2.043
+country/TLS,East Timor,2018,1.902
+country/TLS,East Timor,2019,2.148
+country/TLS,East Timor,2020,2.123
+country/TON,Tonga,2001,1.647
+country/TON,Tonga,2009,0.373
+country/TON,Tonga,2010,0.372
+country/TON,Tonga,2012,0.837
+country/TON,Tonga,2013,0.373
+country/TON,Tonga,2020,0.76
+country/TON,Tonga,2021,0.755
+country/TTO,Trinidad and Tobago,2000,4.129
+country/TTO,Trinidad and Tobago,2001,3.78
+country/TTO,Trinidad and Tobago,2002,3.722
+country/TTO,Trinidad and Tobago,2003,3.879
+country/TTO,Trinidad and Tobago,2006,4.103
+country/TTO,Trinidad and Tobago,2007,4.628
+country/TTO,Trinidad and Tobago,2009,4.539
+country/TTO,Trinidad and Tobago,2010,4.545
+country/TTO,Trinidad and Tobago,2011,4.577
+country/TTO,Trinidad and Tobago,2016,4.696
+country/TTO,Trinidad and Tobago,2017,6.276
+country/TTO,Trinidad and Tobago,2018,6.134
+country/TUN,Tunisia,2000,1.972
+country/TUN,Tunisia,2001,1.999
+country/TUN,Tunisia,2002,2.031
+country/TUN,Tunisia,2004,2.7
+country/TUN,Tunisia,2005,2.035
+country/TUN,Tunisia,2006,2.151
+country/TUN,Tunisia,2010,2.97
+country/TUN,Tunisia,2015,2.243
+country/TUN,Tunisia,2016,2.219
+country/TUN,Tunisia,2017,2.214
+country/TUN,Tunisia,2019,2.307
+country/TUN,Tunisia,2020,2.316
+country/TUN,Tunisia,2021,2.381
+country/TUR,Turkey,2000,3.42
+country/TUR,Turkey,2001,3.399
+country/TUR,Turkey,2002,3.378
+country/TUR,Turkey,2003,3.346
+country/TUR,Turkey,2004,3.335
+country/TUR,Turkey,2005,3.312
+country/TUR,Turkey,2006,3.325
+country/TUR,Turkey,2007,3.402
+country/TUR,Turkey,2008,3.474
+country/TUR,Turkey,2009,3.489
+country/TUR,Turkey,2010,3.621
+country/TUR,Turkey,2011,3.517
+country/TUR,Turkey,2012,3.53
+country/TUR,Turkey,2013,3.527
+country/TUR,Turkey,2014,3.482
+country/TUR,Turkey,2015,3.457
+country/TUR,Turkey,2016,3.439
+country/TUR,Turkey,2017,3.473
+country/TUR,Turkey,2018,3.868
+country/TUR,Turkey,2019,4.054
+country/TUR,Turkey,2020,4.203
+country/TUR,Turkey,2021,4.389
+country/TUV,Tuvalu,2002,1.042
+country/TUV,Tuvalu,2003,2.062
+country/TUV,Tuvalu,2008,0.971
+country/TUV,Tuvalu,2014,2.752
+country/TUV,Tuvalu,2020,1.802
+country/TZA,Tanzania,2002,0.031
+country/TZA,Tanzania,2012,0.071
+country/TZA,Tanzania,2014,0.139
+country/TZA,Tanzania,2018,0.318
+country/TZA,Tanzania,2022,0.267
+country/UGA,Uganda,2004,0.079
+country/UGA,Uganda,2005,0.058
+country/UGA,Uganda,2012,0.16
+country/UGA,Uganda,2015,0.012
+country/UGA,Uganda,2018,0.078
+country/UGA,Uganda,2020,0.387
+country/UGA,Uganda,2022,0.362
+country/UKR,Ukraine,2000,0.297
+country/UKR,Ukraine,2001,0.277
+country/UKR,Ukraine,2002,0.255
+country/UKR,Ukraine,2003,0.26
+country/UKR,Ukraine,2004,0.242
+country/UKR,Ukraine,2005,0.253
+country/UKR,Ukraine,2006,0.249
+country/UKR,Ukraine,2007,0.248
+country/UKR,Ukraine,2008,0.256
+country/UKR,Ukraine,2009,0.38
+country/UKR,Ukraine,2010,0.398
+country/UKR,Ukraine,2011,0.385
+country/UKR,Ukraine,2012,0.395
+country/UKR,Ukraine,2013,0.413
+country/UKR,Ukraine,2014,0.337
+country/URY,Uruguay,2021,0.648
+country/URY,Uruguay,2022,0.643
+country/USA,United States,2000,7.53
+country/USA,United States,2001,7.834
+country/USA,United States,2002,7.608
+country/USA,United States,2003,7.387
+country/USA,United States,2004,7.585
+country/USA,United States,2005,7.739
+country/USA,United States,2006,8.004
+country/USA,United States,2007,8.361
+country/USA,United States,2008,8.715
+country/USA,United States,2009,8.682
+country/USA,United States,2010,8.613
+country/USA,United States,2011,8.676
+country/USA,United States,2012,8.892
+country/USA,United States,2013,8.999
+country/USA,United States,2014,9.029
+country/USA,United States,2015,9.107
+country/USA,United States,2016,9.337
+country/USA,United States,2017,9.38
+country/USA,United States,2018,9.32
+country/USA,United States,2019,10.101
+country/USA,United States,2020,10.635
+country/USA,United States,2021,10.449
+country/USA,United States,2022,9.621
+country/UZB,Uzbekistan,2000,0.27
+country/UZB,Uzbekistan,2001,0.267
+country/UZB,Uzbekistan,2002,0.3
+country/UZB,Uzbekistan,2003,0.296
+country/UZB,Uzbekistan,2004,0.296
+country/UZB,Uzbekistan,2005,0.312
+country/UZB,Uzbekistan,2006,0.271
+country/UZB,Uzbekistan,2007,0.329
+country/UZB,Uzbekistan,2008,0.34
+country/UZB,Uzbekistan,2009,0.352
+country/UZB,Uzbekistan,2010,0.375
+country/UZB,Uzbekistan,2011,0.372
+country/UZB,Uzbekistan,2012,0.379
+country/UZB,Uzbekistan,2013,0.376
+country/UZB,Uzbekistan,2014,0.408
+country/UZB,Uzbekistan,2020,0.513
+country/VCT,Saint Vincent and the Grenadines,2001,2.025
+country/VCT,Saint Vincent and the Grenadines,2004,3.197
+country/VNM,Vietnam,2001,0.749
+country/VNM,Vietnam,2002,2.986
+country/VNM,Vietnam,2005,1.815
+country/VNM,Vietnam,2006,1.937
+country/VNM,Vietnam,2007,2.131
+country/VNM,Vietnam,2008,2.307
+country/VNM,Vietnam,2009,2.496
+country/VNM,Vietnam,2010,2.688
+country/VNM,Vietnam,2012,4.556
+country/VNM,Vietnam,2014,3.412
+country/VNM,Vietnam,2015,3.421
+country/VNM,Vietnam,2016,3.406
+country/VUT,Vanuatu,2008,0.085
+country/VUT,Vanuatu,2012,1.127
+country/WSM,Samoa,2003,1.067
+country/WSM,Samoa,2008,0.834
+country/WSM,Samoa,2013,0.7
+country/WSM,Samoa,2020,0.233
+country/YEM,Yemen,2004,0.446
+country/YEM,Yemen,2010,0.408
+country/YEM,Yemen,2014,0.979
+country/ZAF,South Africa,2004,2.285
+country/ZAF,South Africa,2011,2.443
+country/ZAF,South Africa,2012,2.567
+country/ZAF,South Africa,2014,2.74
+country/ZAF,South Africa,2015,2.825
+country/ZAF,South Africa,2016,2.706
+country/ZAF,South Africa,2022,0.603
+country/ZMB,Zambia,2009,0.23
+country/ZMB,Zambia,2010,0.23
+country/ZMB,Zambia,2011,0.252
+country/ZMB,Zambia,2012,0.277
+country/ZMB,Zambia,2016,0.691
+country/ZMB,Zambia,2018,0.408
+country/ZMB,Zambia,2019,0.466
+country/ZMB,Zambia,2020,0.572
+country/ZMB,Zambia,2021,0.707
+country/ZMB,Zambia,2022,0.319
+country/ZWE,Zimbabwe,2004,0.497
+country/ZWE,Zimbabwe,2009,0.535
+country/ZWE,Zimbabwe,2010,0.043
+country/ZWE,Zimbabwe,2012,0.285
+country/ZWE,Zimbabwe,2013,0.291
+country/ZWE,Zimbabwe,2014,0.139
+country/ZWE,Zimbabwe,2015,0.1
+country/ZWE,Zimbabwe,2016,0.152
+country/ZWE,Zimbabwe,2017,0.184
+country/ZWE,Zimbabwe,2018,0.928
+country/ZWE,Zimbabwe,2020,1.021
+country/ZWE,Zimbabwe,2022,1.165

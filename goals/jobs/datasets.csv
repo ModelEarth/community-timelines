@@ -1,0 +1,51 @@
+dcid,title,file,rows,places,first_date,last_date,data_type,unit,source,provenance_url,status
+sdg/SI_POV_NAHC,Proportion of population living below the national poverty line,country/sdg_SI_POV_NAHC.csv,1009,155,2000,2023,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SD_MDP_ANDI,Average proportion of deprivations for people multidimensionally poor,country/sdg_SD_MDP_ANDI.csv,104,35,2010,2023,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SD_MDP_ANDIHH,Average share of weighted deprivations of total households,country/sdg_SD_MDP_ANDIHH.csv,24,9,2010,2021,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SD_MDP_CSMP.AGE--Y0T17,Proportion of children living in child-specific multidimensional poverty [under 18 years old],country/sdg_SD_MDP_CSMP.AGE--Y0T17.csv,16,13,2013,2019,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SD_MDP_MUHHC,Proportion of households living in multidimensional poverty,country/sdg_SD_MDP_MUHHC.csv,52,17,2010,2021,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SI_POV_EMP1.AGE--Y15T24,Employed population below international poverty line [15 to 24 years old],country/sdg_SI_POV_EMP1.AGE--Y15T24.csv,572,82,2000,2019,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+SD_MDP_MUHC,Proportion of population living in multidimensional poverty,,0,0,,,,,,,no data
+sdg/SI_COV_MATNL.SEX--F,Proportion of mothers with newborns receiving maternity cash benefit [Female],country/sdg_SI_COV_MATNL.SEX--F.csv,425,185,2015,2023,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SI_COV_CHLD,Proportion of children/households receiving child/family cash benefit,country/sdg_SI_COV_CHLD.csv,519,191,2009,2023,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SI_COV_WKINJRY,Proportion of employed population covered in the event of work injury,country/sdg_SI_COV_WKINJRY.csv,390,194,2003,2023,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SI_COV_POOR,Proportion of poor population receiving social assistance cash benefit,country/sdg_SI_COV_POOR.csv,290,165,2015,2023,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SI_COV_PENSN,Proportion of population above statutory pensionable age receiving a pension,country/sdg_SI_COV_PENSN.csv,890,213,1996,2023,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SI_COV_BENFTS,Proportion of population covered by at least one social protection benefit,country/sdg_SI_COV_BENFTS.csv,617,215,2015,2023,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SI_COV_LMKT,Proportion of population covered by labour market programs,country/sdg_SI_COV_LMKT.csv,231,66,2002,2021,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SI_COV_SOCAST,Proportion of population covered by social assistance programs,country/sdg_SI_COV_SOCAST.csv,484,116,2000,2021,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SI_COV_SOCINS,Proportion of population covered by social insurance programs,country/sdg_SI_COV_SOCINS.csv,450,115,1999,2021,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SI_COV_DISAB,Proportion of population with severe disabilities receiving disability cash benefit,country/sdg_SI_COV_DISAB.csv,690,197,2013,2023,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SI_COV_UEMP,Proportion of unemployed persons receiving unemployment cash benefit,country/sdg_SI_COV_UEMP.csv,1083,204,2000,2023,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SI_COV_VULN,Proportion of vulnerable population receiving social assistance cash benefit,country/sdg_SI_COV_VULN.csv,484,202,2015,2023,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SP_ACS_BSRVH2O,Proportion of population using basic drinking water services,country/sdg_SP_ACS_BSRVH2O.csv,5107,231,2000,2022,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SP_ACS_BSRVSAN,Proportion of population using basic sanitation services,country/sdg_SP_ACS_BSRVSAN.csv,5138,231,2000,2022,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SP_LGL_LNDSEC,Proportion of people who perceive their rights to land as secure out of total adult population,country/sdg_SP_LGL_LNDSEC.csv,42,27,2011,2023,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SP_LGL_LNDDOC,Proportion of people with legally recognized documentation of their rights to land out of total adult population,country/sdg_SP_LGL_LNDDOC.csv,94,62,2011,2024,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SP_LGL_LNDSTR,Proportion of people with secure tenure rights to land out of total adult population,country/sdg_SP_LGL_LNDSTR.csv,361,85,2011,2022,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_MMHN,Number of deaths and missing persons attributed to disasters,country/sdg_VC_DSR_MMHN.csv,1820,164,2005,2022,,SDG_NUMBER,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_MTMP,Number of deaths and missing persons attributed to disasters per 100K population,country/sdg_VC_DSR_MTMP.csv,1820,164,2005,2022,,SDG_PER_100000_POP,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_MORT,Number of deaths due to disaster,country/sdg_VC_DSR_MORT.csv,1810,163,2005,2022,,SDG_NUMBER,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_DAFF,Number of directly affected persons attributed to disasters per 100K population,country/sdg_VC_DSR_DAFF.csv,1737,158,2005,2022,,SDG_PER_100000_POP,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_IJILN,Number of injured or ill people attributed to disasters,country/sdg_VC_DSR_IJILN.csv,1538,151,2005,2022,,SDG_NUMBER,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_MISS,Number of missing persons due to disaster,country/sdg_VC_DSR_MISS.csv,1282,146,2005,2022,,SDG_NUMBER,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_AFFCT,Number of people affected by disaster,country/sdg_VC_DSR_AFFCT.csv,1737,158,2005,2022,,SDG_NUMBER,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_PDAN,Number of people whose damaged dwellings were attributed to disasters,country/sdg_VC_DSR_PDAN.csv,1464,148,2005,2022,,SDG_NUMBER,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_PDYN,Number of people whose destroyed dwellings were attributed to disasters,country/sdg_VC_DSR_PDYN.csv,1316,145,2005,2022,,SDG_NUMBER,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_PDLN,"Number of people whose livelihoods were disrupted or destroyed, attributed to disasters",country/sdg_VC_DSR_PDLN.csv,834,110,2005,2022,,SDG_NUMBER,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_AGLH,Direct agriculture loss attributed to disasters,country/sdg_VC_DSR_AGLH.csv,605,106,2005,2022,,SDG_CU_USD,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_GDPLS,Direct economic loss attributed to disasters,country/sdg_VC_DSR_GDPLS.csv,1581,153,2005,2022,,SDG_CU_USD,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_LSGP,Direct economic loss attributed to disasters relative to GDP,country/sdg_VC_DSR_LSGP.csv,1576,153,2005,2022,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_HOLH,Direct economic loss in the housing sector attributed to disasters,country/sdg_VC_DSR_HOLH.csv,1468,149,2005,2022,,SDG_CU_USD,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_CILN,Direct economic loss resulting from damaged or destroyed critical infrastructure attributed to disasters,country/sdg_VC_DSR_CILN.csv,1055,139,2005,2022,,SDG_CU_USD,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_CHLN,Direct economic loss to cultural heritage damaged or destroyed attributed to disasters,country/sdg_VC_DSR_CHLN.csv,770,114,2005,2022,,SDG_CU_USD_M,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/VC_DSR_DDPA,Direct economic loss to other damaged or destroyed productive assets attributed to disasters,country/sdg_VC_DSR_DDPA.csv,797,118,2005,2022,,SDG_CU_USD,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SG_DSR_LGRGSR,Score of adoption and implementation of national Disaster Risk Reduction strategies in line with the Sendai Framework,country/sdg_SG_DSR_LGRGSR.csv,720,136,2005,2023,,SDG_INDEX,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SG_GOV_LOGV,Number of local governments,country/sdg_SG_GOV_LOGV.csv,743,123,2005,2023,,SDG_NUMBER,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SG_DSR_SILN,Number of local governments that adopt and implement local Disaster Risk Reduction strategies in line with national strategies,country/sdg_SG_DSR_SILN.csv,726,119,2005,2023,,SDG_NUMBER,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SG_DSR_SILS,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,country/sdg_SG_DSR_SILS.csv,731,119,2005,2023,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/DC_ODA_POVDLG,Official development assistance grants for poverty reduction,country/sdg_DC_ODA_POVDLG.csv,682,47,2000,2022,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SD_XPD_ESED,"Proportion of total government spending on essential services, education",country/sdg_SD_XPD_ESED.csv,1673,124,2000,2023,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SG_XPD_HLTH,Proportion of total government spending on health,country/sdg_SG_XPD_HLTH.csv,2201,142,2000,2022,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SG_XPD_PROT,Proportion of total government spending on social protection,country/sdg_SG_XPD_PROT.csv,2144,139,2000,2022,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/SD_XPD_MNPO,"Proportion of government spending in health, direct social transfers and education which benefit the monetary poor",country/sdg_SD_XPD_MNPO.csv,31,11,2001,2022,,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok

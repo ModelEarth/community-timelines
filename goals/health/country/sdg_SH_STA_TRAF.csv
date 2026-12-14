@@ -1,0 +1,196 @@
+place,name,date,value
+country/AFG,Afghanistan,2021,24.1
+country/AGO,Angola,2021,15
+country/ALB,Albania,2021,10.8
+country/AND,Andorra,2021,2.5
+country/ARE,United Arab Emirates,2021,5.9
+country/ARG,Argentina,2021,8.8
+country/ARM,Armenia,2021,13.6
+country/ATG,Antigua and Barbuda,2021,7.5
+country/AUS,Australia,2021,4.5
+country/AUT,Austria,2021,4.6
+country/AZE,Azerbaijan,2021,17.2
+country/BDI,Burundi,2021,12.3
+country/BEL,Belgium,2021,4.6
+country/BEN,Benin,2021,24.8
+country/BFA,Burkina Faso,2021,27.8
+country/BGD,Bangladesh,2021,18.6
+country/BGR,Bulgaria,2021,8.4
+country/BHR,Bahrain,2021,8.1
+country/BHS,Bahamas,2021,16.2
+country/BIH,Bosnia and Herzegovina,2021,13.7
+country/BLR,Belarus,2021,7.4
+country/BLZ,Belize,2021,17.5
+country/BOL,Bolivia,2021,17.6
+country/BRA,Brazil,2021,15.7
+country/BRB,Barbados,2021,10
+country/BRN,Brunei,2021,3.6
+country/BTN,Bhutan,2021,12.2
+country/BWA,Botswana,2021,16.5
+country/CAF,Central African Republic,2021,25.9
+country/CAN,Canada,2021,4.7
+country/CHE,Switzerland,2021,2.4
+country/CHL,Chile,2021,10.3
+country/CHN,China,2021,17.4
+country/CIV,Côte d'Ivoire,2021,20.6
+country/CMR,Cameroon,2021,10.6
+country/COD,Congo [DRC],2021,16.3
+country/COG,Congo [Republic],2021,8.4
+country/COK,Cook Islands,2021,17.6
+country/COL,Colombia,2021,16.2
+country/COM,Comoros,2021,29
+country/CPV,Cape Verde,2021,16.5
+country/CRI,Costa Rica,2021,15.5
+country/CUB,Cuba,2021,5.4
+country/CYP,Cyprus,2021,3.9
+country/CZE,Czech Republic,2021,5.2
+country/DEU,Germany,2021,3.3
+country/DJI,Djibouti,2021,23.3
+country/DMA,Dominica,2021,11
+country/DNK,Denmark,2021,2.3
+country/DOM,Dominican Republic,2021,27.4
+country/DZA,Algeria,2021,18.3
+country/ECU,Ecuador,2021,23.4
+country/EGY,Egypt,2021,9.4
+country/ERI,Eritrea,2021,17.7
+country/ESP,Spain,2021,3.5
+country/EST,Estonia,2021,4.4
+country/ETH,Ethiopia,2021,17.7
+country/FIN,Finland,2021,4.2
+country/FJI,Fiji,2021,5.3
+country/FRA,France,2021,4.7
+country/FSM,Federated States of Micronesia,2021,14.1
+country/GAB,Gabon,2021,12.5
+country/GBR,United Kingdom,2021,2.4
+country/GEO,Georgia,2021,12.7
+country/GHA,Ghana,2021,25.9
+country/GIN,Guinea,2021,37.4
+country/GMB,Gambia,2021,22
+country/GNB,Guinea-Bissau,2021,30.5
+country/GNQ,Equatorial Guinea,2021,11.7
+country/GRC,Greece,2021,7.3
+country/GRD,Grenada,2021,6.4
+country/GTM,Guatemala,2021,12.6
+country/GUY,Guyana,2021,15.2
+country/HND,Honduras,2021,18.5
+country/HRV,Croatia,2021,8.1
+country/HTI,Haiti,2021,31.3
+country/HUN,Hungary,2021,7.4
+country/IDN,Indonesia,2021,11.3
+country/IND,India,2021,15.4
+country/IRL,Ireland,2021,2.8
+country/IRN,Iran,2021,20.6
+country/IRQ,Iraq,2021,21.5
+country/ISL,Iceland,2021,2.4
+country/ISR,Israel,2021,4.2
+country/ITA,Italy,2021,5
+country/JAM,Jamaica,2021,17.8
+country/JOR,Jordan,2021,13.6
+country/JPN,Japan,2021,2.7
+country/KAZ,Kazakhstan,2021,12.2
+country/KEN,Kenya,2021,28.2
+country/KGZ,Kyrgyzstan,2021,13.3
+country/KHM,Cambodia,2021,18.8
+country/KIR,Kiribati,2021,6.2
+country/KNA,Saint Kitts and Nevis,2021,23.1
+country/KOR,South Korea,2021,6.9
+country/KWT,Kuwait,2021,9.2
+country/LAO,Laos,2021,16.4
+country/LBN,Lebanon,2021,9.7
+country/LBR,Liberia,2021,15.3
+country/LBY,Libya,2021,34
+country/LCA,Saint Lucia,2021,8.9
+country/LKA,Sri Lanka,2021,11.5
+country/LSO,Lesotho,2021,21.6
+country/LTU,Lithuania,2021,6.3
+country/LUX,Luxembourg,2021,3.9
+country/LVA,Latvia,2021,9.8
+country/MAR,Morocco,2021,18.6
+country/MCO,Monaco,2021,0
+country/MDA,Moldova,2021,9.1
+country/MDG,Madagascar,2021,22.5
+country/MDV,Maldives,2021,1.3
+country/MEX,Mexico,2021,12
+country/MHL,Marshall Islands,2021,11.9
+country/MKD,Macedonia [FYROM],2021,5.7
+country/MLI,Mali,2021,20.2
+country/MLT,Malta,2021,1.9
+country/MMR,Myanmar,2021,19.3
+country/MNE,Montenegro,2021,9.1
+country/MNG,Mongolia,2021,12.4
+country/MOZ,Mozambique,2021,20.1
+country/MRT,Mauritania,2021,9.5
+country/MUS,Mauritius,2021,9.7
+country/MWI,Malawi,2021,20.2
+country/MYS,Malaysia,2021,13.9
+country/NAM,Namibia,2021,22
+country/NER,Niger,2021,24.9
+country/NGA,Nigeria,2021,17.2
+country/NIC,Nicaragua,2021,13.6
+country/NIU,Niue,2021,0
+country/NLD,Netherlands,2021,3.4
+country/NOR,Norway,2021,1.5
+country/NPL,Nepal,2021,28.2
+country/NRU,Nauru,2021,8
+country/NZL,New Zealand,2021,6.6
+country/OMN,Oman,2021,11
+country/PAK,Pakistan,2021,11.9
+country/PAN,Panama,2021,7.3
+country/PER,Peru,2021,12.7
+country/PHL,Philippines,2021,9.7
+country/PLW,Palau,2021,22.2
+country/PNG,Papua New Guinea,2021,14.9
+country/POL,Poland,2021,6.5
+country/PRI,Puerto Rico,2021,12.5
+country/PRT,Portugal,2021,7.2
+country/PRY,Paraguay,2021,21
+country/PSE,Palestinian Territories,2021,4.7
+country/QAT,Qatar,2021,7.3
+country/ROU,Romania,2021,9.6
+country/RUS,Russia,2021,10.6
+country/RWA,Rwanda,2021,11.6
+country/SAU,Saudi Arabia,2021,18.5
+country/SDN,Sudan,2021,19.6
+country/SEN,Senegal,2021,20.8
+country/SGP,Singapore,2021,1.9
+country/SLB,Solomon Islands,2021,11.2
+country/SLE,Sierra Leone,2021,13.8
+country/SLV,El Salvador,2021,21.5
+country/SMR,San Marino,2021,5.9
+country/SOM,Somalia,2021,20.2
+country/SRB,Serbia,2021,7.4
+country/SSD,South Sudan,2021,23.3
+country/STP,São Tomé and Príncipe,2021,11.7
+country/SUR,Suriname,2021,16.2
+country/SVK,Slovakia,2021,6.4
+country/SVN,Slovenia,2021,5.8
+country/SWE,Sweden,2021,2.1
+country/SWZ,Eswatini,2021,24.7
+country/SYC,Seychelles,2021,6.6
+country/SYR,Syria,2021,29.9
+country/TCD,Chad,2021,26.4
+country/TGO,Togo,2021,22.7
+country/THA,Thailand,2021,25.4
+country/TJK,Tajikistan,2021,13.9
+country/TKM,Turkmenistan,2021,8
+country/TLS,East Timor,2021,12
+country/TON,Tonga,2021,8.5
+country/TTO,Trinidad and Tobago,2021,5
+country/TUN,Tunisia,2021,16.3
+country/TUR,Turkey,2021,6.5
+country/TUV,Tuvalu,2021,17.9
+country/TZA,Tanzania,2021,15.8
+country/UGA,Uganda,2021,16
+country/UKR,Ukraine,2021,10.5
+country/URY,Uruguay,2021,13
+country/USA,United States,2021,14.2
+country/UZB,Uzbekistan,2021,9.3
+country/VCT,Saint Vincent and the Grenadines,2021,4.8
+country/VEN,Venezuela,2021,13.2
+country/VNM,Vietnam,2021,17.7
+country/VUT,Vanuatu,2021,12.5
+country/WSM,Samoa,2021,9.6
+country/YEM,Yemen,2021,29.8
+country/ZAF,South Africa,2021,24.5
+country/ZMB,Zambia,2021,17.1
+country/ZWE,Zimbabwe,2021,29.9

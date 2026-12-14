@@ -1,0 +1,1419 @@
+place,name,date,value
+country/AFG,Afghanistan,2005,67.48516
+country/AFG,Afghanistan,2006,67.48516
+country/AFG,Afghanistan,2007,67.48516
+country/AFG,Afghanistan,2008,67.48516
+country/AFG,Afghanistan,2009,67.48516
+country/AFG,Afghanistan,2010,66.7956
+country/AFG,Afghanistan,2011,66.10605
+country/AFG,Afghanistan,2012,65.4165
+country/AFG,Afghanistan,2013,64.72695
+country/AFG,Afghanistan,2014,64.0374
+country/AFG,Afghanistan,2015,63.34784
+country/AFG,Afghanistan,2016,62.65829
+country/AFG,Afghanistan,2017,61.96874
+country/AFG,Afghanistan,2018,61.27919
+country/AFG,Afghanistan,2019,60.58963
+country/AFG,Afghanistan,2020,59.90008
+country/AFG,Afghanistan,2021,59.21053
+country/AFG,Afghanistan,2022,58.52098
+country/AGO,Angola,2012,33.97459
+country/AGO,Angola,2013,33.97459
+country/AGO,Angola,2014,33.97459
+country/AGO,Angola,2015,33.97459
+country/AGO,Angola,2016,33.97459
+country/AGO,Angola,2017,33.97459
+country/AGO,Angola,2018,33.97459
+country/AGO,Angola,2019,33.97459
+country/AGO,Angola,2020,33.97459
+country/ARM,Armenia,2000,92.89997
+country/ARM,Armenia,2001,93.11703
+country/ARM,Armenia,2002,93.3341
+country/ARM,Armenia,2003,93.55117
+country/ARM,Armenia,2004,93.76824
+country/ARM,Armenia,2005,93.9853
+country/ARM,Armenia,2006,94.20237
+country/ARM,Armenia,2007,94.41944
+country/ARM,Armenia,2008,94.63651
+country/ARM,Armenia,2009,94.85357
+country/ARM,Armenia,2010,95.07064
+country/ARM,Armenia,2011,95.28771
+country/ARM,Armenia,2012,95.50478
+country/ARM,Armenia,2013,95.72184
+country/ARM,Armenia,2014,95.93891
+country/ARM,Armenia,2015,96.15598
+country/ARM,Armenia,2016,96.37305
+country/ARM,Armenia,2017,96.59011
+country/ARM,Armenia,2018,96.80718
+country/ARM,Armenia,2019,96.80718
+country/ARM,Armenia,2020,96.80718
+country/ARM,Armenia,2021,96.80718
+country/ARM,Armenia,2022,96.80718
+country/AZE,Azerbaijan,2009,90.86326
+country/AZE,Azerbaijan,2010,90.86326
+country/AZE,Azerbaijan,2011,90.86326
+country/AZE,Azerbaijan,2012,90.86326
+country/AZE,Azerbaijan,2013,90.86326
+country/AZE,Azerbaijan,2014,90.86326
+country/AZE,Azerbaijan,2015,90.86326
+country/AZE,Azerbaijan,2016,90.86326
+country/AZE,Azerbaijan,2017,90.86326
+country/BDI,Burundi,2004,24.44171
+country/BDI,Burundi,2005,24.44171
+country/BDI,Burundi,2006,24.44171
+country/BDI,Burundi,2007,24.44171
+country/BDI,Burundi,2008,24.44171
+country/BDI,Burundi,2009,23.98248
+country/BDI,Burundi,2010,23.52325
+country/BDI,Burundi,2011,23.06402
+country/BDI,Burundi,2012,22.6048
+country/BDI,Burundi,2013,22.14557
+country/BDI,Burundi,2014,21.68634
+country/BDI,Burundi,2015,21.22711
+country/BDI,Burundi,2016,20.76788
+country/BDI,Burundi,2017,20.30865
+country/BDI,Burundi,2018,19.84943
+country/BDI,Burundi,2019,19.3902
+country/BDI,Burundi,2020,19.3902
+country/BDI,Burundi,2021,19.3902
+country/BDI,Burundi,2022,19.3902
+country/BEN,Benin,2000,4.22806
+country/BEN,Benin,2001,4.84259
+country/BEN,Benin,2002,5.45712
+country/BEN,Benin,2003,6.07165
+country/BEN,Benin,2004,6.68619
+country/BEN,Benin,2005,7.30072
+country/BEN,Benin,2006,7.91525
+country/BEN,Benin,2007,8.52978
+country/BEN,Benin,2008,9.14431
+country/BEN,Benin,2009,9.75885
+country/BEN,Benin,2010,10.37338
+country/BEN,Benin,2011,10.98791
+country/BEN,Benin,2012,11.60244
+country/BEN,Benin,2013,12.21698
+country/BEN,Benin,2014,12.83151
+country/BEN,Benin,2015,13.44604
+country/BEN,Benin,2016,14.06057
+country/BEN,Benin,2017,14.6751
+country/BEN,Benin,2018,15.28964
+country/BEN,Benin,2019,15.90417
+country/BEN,Benin,2020,16.5187
+country/BEN,Benin,2021,16.5187
+country/BEN,Benin,2022,16.5187
+country/BFA,Burkina Faso,2000,25.23756
+country/BFA,Burkina Faso,2001,25.23756
+country/BFA,Burkina Faso,2002,24.80732
+country/BFA,Burkina Faso,2003,24.37708
+country/BFA,Burkina Faso,2004,23.94684
+country/BFA,Burkina Faso,2005,23.5166
+country/BFA,Burkina Faso,2006,23.08636
+country/BFA,Burkina Faso,2007,22.65612
+country/BFA,Burkina Faso,2008,22.22588
+country/BFA,Burkina Faso,2009,21.79564
+country/BFA,Burkina Faso,2010,21.3654
+country/BFA,Burkina Faso,2011,20.93516
+country/BFA,Burkina Faso,2012,20.50492
+country/BFA,Burkina Faso,2013,20.07468
+country/BFA,Burkina Faso,2014,19.64444
+country/BFA,Burkina Faso,2015,19.2142
+country/BFA,Burkina Faso,2016,18.78396
+country/BFA,Burkina Faso,2017,18.35372
+country/BFA,Burkina Faso,2018,17.92348
+country/BFA,Burkina Faso,2019,17.49323
+country/BFA,Burkina Faso,2020,17.06299
+country/BFA,Burkina Faso,2021,17.06299
+country/BFA,Burkina Faso,2022,17.06299
+country/BGD,Bangladesh,2005,43.06911
+country/BGD,Bangladesh,2006,43.06911
+country/BGD,Bangladesh,2007,43.06911
+country/BGD,Bangladesh,2008,43.06911
+country/BGD,Bangladesh,2009,43.06911
+country/BGD,Bangladesh,2010,45.13505
+country/BGD,Bangladesh,2011,47.20099
+country/BGD,Bangladesh,2012,49.26692
+country/BGD,Bangladesh,2013,51.33286
+country/BGD,Bangladesh,2014,53.3988
+country/BGD,Bangladesh,2015,55.46474
+country/BGD,Bangladesh,2016,57.53068
+country/BGD,Bangladesh,2017,59.59662
+country/BGD,Bangladesh,2018,61.66256
+country/BGD,Bangladesh,2019,63.7285
+country/BGD,Bangladesh,2020,65.79444
+country/BGD,Bangladesh,2021,67.86037
+country/BGD,Bangladesh,2022,67.86037
+country/BIH,Bosnia and Herzegovina,2008,98.59891
+country/BIH,Bosnia and Herzegovina,2009,98.59891
+country/BIH,Bosnia and Herzegovina,2010,98.59891
+country/BIH,Bosnia and Herzegovina,2011,98.59891
+country/BIH,Bosnia and Herzegovina,2012,98.59891
+country/BIH,Bosnia and Herzegovina,2013,98.59891
+country/BIH,Bosnia and Herzegovina,2014,98.59891
+country/BIH,Bosnia and Herzegovina,2015,98.59891
+country/BIH,Bosnia and Herzegovina,2016,98.59891
+country/BLZ,Belize,2005,78.72276
+country/BLZ,Belize,2006,78.72276
+country/BLZ,Belize,2007,78.72276
+country/BLZ,Belize,2008,78.72276
+country/BLZ,Belize,2009,78.72276
+country/BLZ,Belize,2010,80.21342
+country/BLZ,Belize,2011,81.70408
+country/BLZ,Belize,2012,83.19475
+country/BLZ,Belize,2013,84.68541
+country/BLZ,Belize,2014,86.17607
+country/BLZ,Belize,2015,87.66674
+country/BLZ,Belize,2016,89.1574
+country/BLZ,Belize,2017,90.64806
+country/BLZ,Belize,2018,92.13873
+country/BLZ,Belize,2019,92.13873
+country/BLZ,Belize,2020,92.13873
+country/BLZ,Belize,2021,92.13873
+country/BLZ,Belize,2022,92.13873
+country/BOL,Bolivia,2010,29.08492
+country/BOL,Bolivia,2011,29.08492
+country/BOL,Bolivia,2012,29.08492
+country/BOL,Bolivia,2013,29.08492
+country/BOL,Bolivia,2014,29.08492
+country/BOL,Bolivia,2015,29.08492
+country/BOL,Bolivia,2016,29.08492
+country/BOL,Bolivia,2017,29.08492
+country/BOL,Bolivia,2018,29.08492
+country/BOL,Bolivia,2019,29.08492
+country/BOL,Bolivia,2020,29.08492
+country/BOL,Bolivia,2021,29.08492
+country/BOL,Bolivia,2022,29.08492
+country/BTN,Bhutan,2004,86.26218
+country/BTN,Bhutan,2005,86.26218
+country/BTN,Bhutan,2006,86.26218
+country/BTN,Bhutan,2007,86.26218
+country/BTN,Bhutan,2008,86.26218
+country/BTN,Bhutan,2009,86.51171
+country/BTN,Bhutan,2010,86.76125
+country/BTN,Bhutan,2011,87.01079
+country/BTN,Bhutan,2012,87.26033
+country/BTN,Bhutan,2013,87.50987
+country/BTN,Bhutan,2014,87.75941
+country/BTN,Bhutan,2015,88.00894
+country/BTN,Bhutan,2016,88.25848
+country/BTN,Bhutan,2017,88.50802
+country/BTN,Bhutan,2018,88.75756
+country/BTN,Bhutan,2019,89.0071
+country/BTN,Bhutan,2020,89.25663
+country/BTN,Bhutan,2021,89.50617
+country/BTN,Bhutan,2022,89.50617
+country/CAF,Central African Republic,2004,19.94387
+country/CAF,Central African Republic,2005,19.94387
+country/CAF,Central African Republic,2006,19.94387
+country/CAF,Central African Republic,2007,19.94387
+country/CAF,Central African Republic,2008,19.94387
+country/CAF,Central African Republic,2009,21.13522
+country/CAF,Central African Republic,2010,22.32657
+country/CAF,Central African Republic,2011,23.51793
+country/CAF,Central African Republic,2012,24.70928
+country/CAF,Central African Republic,2013,25.90063
+country/CAF,Central African Republic,2014,27.09199
+country/CAF,Central African Republic,2015,28.28334
+country/CAF,Central African Republic,2016,29.47469
+country/CAF,Central African Republic,2017,30.66605
+country/CAF,Central African Republic,2018,31.8574
+country/CAF,Central African Republic,2019,33.04875
+country/CAF,Central African Republic,2020,34.2401
+country/CAF,Central African Republic,2021,35.43146
+country/CAF,Central African Republic,2022,35.43146
+country/CHN,China,2017,98.3
+country/CHN,China,2018,98.3
+country/CHN,China,2019,98.3
+country/CHN,China,2020,98.3
+country/CHN,China,2021,98.3
+country/CHN,China,2022,98.3
+country/CIV,Côte d'Ivoire,2006,24.13333
+country/CIV,Côte d'Ivoire,2007,24.13333
+country/CIV,Côte d'Ivoire,2008,24.13333
+country/CIV,Côte d'Ivoire,2009,24.13333
+country/CIV,Côte d'Ivoire,2010,24.13333
+country/CIV,Côte d'Ivoire,2011,24.86108
+country/CIV,Côte d'Ivoire,2012,25.58883
+country/CIV,Côte d'Ivoire,2013,26.31657
+country/CIV,Côte d'Ivoire,2014,27.04432
+country/CIV,Côte d'Ivoire,2015,27.77207
+country/CIV,Côte d'Ivoire,2016,28.49981
+country/CIV,Côte d'Ivoire,2017,29.22756
+country/CIV,Côte d'Ivoire,2018,29.95531
+country/CIV,Côte d'Ivoire,2019,30.68305
+country/CIV,Côte d'Ivoire,2020,31.4108
+country/CIV,Côte d'Ivoire,2021,31.4108
+country/CIV,Côte d'Ivoire,2022,31.4108
+country/CMR,Cameroon,2015,47.02749
+country/CMR,Cameroon,2016,47.02749
+country/CMR,Cameroon,2017,47.02749
+country/CMR,Cameroon,2018,47.02749
+country/CMR,Cameroon,2019,47.02749
+country/CMR,Cameroon,2020,47.02749
+country/CMR,Cameroon,2021,47.02749
+country/CMR,Cameroon,2022,47.02749
+country/COD,Congo [DRC],2014,27.31931
+country/COD,Congo [DRC],2015,27.31931
+country/COD,Congo [DRC],2016,27.31931
+country/COD,Congo [DRC],2017,27.31931
+country/COD,Congo [DRC],2018,27.31931
+country/COD,Congo [DRC],2019,27.31931
+country/COD,Congo [DRC],2020,27.31931
+country/COD,Congo [DRC],2021,27.31931
+country/COD,Congo [DRC],2022,27.31931
+country/COG,Congo [Republic],2011,56.1144
+country/COG,Congo [Republic],2012,56.1144
+country/COG,Congo [Republic],2013,56.1144
+country/COG,Congo [Republic],2014,56.1144
+country/COG,Congo [Republic],2015,56.1144
+country/COG,Congo [Republic],2016,56.1144
+country/COG,Congo [Republic],2017,56.1144
+country/COG,Congo [Republic],2018,56.1144
+country/COG,Congo [Republic],2019,56.1144
+country/COL,Colombia,2011,78.29353
+country/COL,Colombia,2012,78.29353
+country/COL,Colombia,2013,78.29353
+country/COL,Colombia,2014,78.29353
+country/COL,Colombia,2015,78.29353
+country/COL,Colombia,2016,78.29353
+country/COL,Colombia,2017,78.29353
+country/COL,Colombia,2018,78.29353
+country/COL,Colombia,2019,78.29353
+country/COL,Colombia,2020,78.29353
+country/COL,Colombia,2021,78.29353
+country/COL,Colombia,2022,78.29353
+country/COM,Comoros,2008,17.86937
+country/COM,Comoros,2009,17.86937
+country/COM,Comoros,2010,17.86937
+country/COM,Comoros,2011,17.86937
+country/COM,Comoros,2012,17.86937
+country/COM,Comoros,2013,17.86937
+country/COM,Comoros,2014,17.86937
+country/COM,Comoros,2015,17.86937
+country/COM,Comoros,2016,17.86937
+country/CRI,Costa Rica,2005,83.66085
+country/CRI,Costa Rica,2006,83.66085
+country/CRI,Costa Rica,2007,83.66085
+country/CRI,Costa Rica,2008,83.66085
+country/CRI,Costa Rica,2009,83.66085
+country/CRI,Costa Rica,2010,83.92233
+country/CRI,Costa Rica,2011,84.18381
+country/CRI,Costa Rica,2012,84.44528
+country/CRI,Costa Rica,2013,84.70676
+country/CRI,Costa Rica,2014,84.96824
+country/CRI,Costa Rica,2015,85.22972
+country/CRI,Costa Rica,2016,85.49119
+country/CRI,Costa Rica,2017,85.75267
+country/CRI,Costa Rica,2018,86.01415
+country/CRI,Costa Rica,2019,86.27563
+country/CRI,Costa Rica,2020,86.5371
+country/CRI,Costa Rica,2021,86.5371
+country/CRI,Costa Rica,2022,86.5371
+country/CUB,Cuba,2008,85.91942
+country/CUB,Cuba,2009,85.91942
+country/CUB,Cuba,2010,85.91942
+country/CUB,Cuba,2011,85.91942
+country/CUB,Cuba,2012,85.91942
+country/CUB,Cuba,2013,86.91974
+country/CUB,Cuba,2014,87.92005
+country/CUB,Cuba,2015,88.92036
+country/CUB,Cuba,2016,89.92068
+country/CUB,Cuba,2017,90.92099
+country/CUB,Cuba,2018,91.9213
+country/CUB,Cuba,2019,92.92162
+country/CUB,Cuba,2020,93.92193
+country/CUB,Cuba,2021,94.92224
+country/CUB,Cuba,2022,94.92224
+country/DOM,Dominican Republic,2008,57.42067
+country/DOM,Dominican Republic,2009,57.42067
+country/DOM,Dominican Republic,2010,57.42067
+country/DOM,Dominican Republic,2011,57.42067
+country/DOM,Dominican Republic,2012,57.42067
+country/DOM,Dominican Republic,2013,56.73056
+country/DOM,Dominican Republic,2014,56.04045
+country/DOM,Dominican Republic,2015,55.35035
+country/DOM,Dominican Republic,2016,54.66024
+country/DOM,Dominican Republic,2017,53.97013
+country/DOM,Dominican Republic,2018,53.28002
+country/DOM,Dominican Republic,2019,52.58992
+country/DOM,Dominican Republic,2020,51.89981
+country/DOM,Dominican Republic,2021,51.2097
+country/DOM,Dominican Republic,2022,51.2097
+country/DZA,Algeria,2007,88.25962
+country/DZA,Algeria,2008,88.25962
+country/DZA,Algeria,2009,88.25962
+country/DZA,Algeria,2010,88.25962
+country/DZA,Algeria,2011,88.25962
+country/DZA,Algeria,2012,88.23362
+country/DZA,Algeria,2013,88.20761
+country/DZA,Algeria,2014,88.1816
+country/DZA,Algeria,2015,88.15559
+country/DZA,Algeria,2016,88.12959
+country/DZA,Algeria,2017,88.10358
+country/DZA,Algeria,2018,88.07757
+country/DZA,Algeria,2019,88.05156
+country/DZA,Algeria,2020,88.02556
+country/DZA,Algeria,2021,87.99955
+country/DZA,Algeria,2022,87.99955
+country/ECU,Ecuador,2010,92.01697
+country/ECU,Ecuador,2011,92.01697
+country/ECU,Ecuador,2012,92.01697
+country/ECU,Ecuador,2013,92.01697
+country/ECU,Ecuador,2014,92.01697
+country/ECU,Ecuador,2015,92.01697
+country/ECU,Ecuador,2016,92.01697
+country/ECU,Ecuador,2017,92.01697
+country/ECU,Ecuador,2018,92.01697
+country/ECU,Ecuador,2019,92.01697
+country/ECU,Ecuador,2020,92.01697
+country/ECU,Ecuador,2021,92.01697
+country/ECU,Ecuador,2022,92.01697
+country/EGY,Egypt,2000,86.21834
+country/EGY,Egypt,2001,86.62585
+country/EGY,Egypt,2002,87.03335
+country/EGY,Egypt,2003,87.44086
+country/EGY,Egypt,2004,87.84837
+country/EGY,Egypt,2005,88.25587
+country/EGY,Egypt,2006,88.66338
+country/EGY,Egypt,2007,89.07089
+country/EGY,Egypt,2008,89.47839
+country/EGY,Egypt,2009,89.8859
+country/EGY,Egypt,2010,90.29341
+country/EGY,Egypt,2011,90.70091
+country/EGY,Egypt,2012,91.10842
+country/EGY,Egypt,2013,91.51593
+country/EGY,Egypt,2014,91.92343
+country/EGY,Egypt,2015,92.33094
+country/EGY,Egypt,2016,92.73845
+country/EGY,Egypt,2017,92.73845
+country/EGY,Egypt,2018,92.73845
+country/EGY,Egypt,2019,92.73845
+country/EGY,Egypt,2020,92.73845
+country/ETH,Ethiopia,2010,20.25519
+country/ETH,Ethiopia,2011,20.25519
+country/ETH,Ethiopia,2012,20.25519
+country/ETH,Ethiopia,2013,20.25519
+country/ETH,Ethiopia,2014,20.25519
+country/ETH,Ethiopia,2015,20.25519
+country/ETH,Ethiopia,2016,20.25519
+country/ETH,Ethiopia,2017,20.25519
+country/ETH,Ethiopia,2018,20.25519
+country/ETH,Ethiopia,2019,20.25519
+country/ETH,Ethiopia,2020,20.25519
+country/ETH,Ethiopia,2021,20.25519
+country/ETH,Ethiopia,2022,20.25519
+country/FJI,Fiji,2017,91.11737
+country/FJI,Fiji,2018,91.11737
+country/FJI,Fiji,2019,91.11737
+country/FJI,Fiji,2020,91.11737
+country/FJI,Fiji,2021,91.11737
+country/FJI,Fiji,2022,91.11737
+country/GEO,Georgia,2014,94.59791
+country/GEO,Georgia,2015,94.59791
+country/GEO,Georgia,2016,94.59791
+country/GEO,Georgia,2017,94.59791
+country/GEO,Georgia,2018,94.59791
+country/GEO,Georgia,2019,94.59791
+country/GEO,Georgia,2020,94.59791
+country/GEO,Georgia,2021,94.59791
+country/GEO,Georgia,2022,94.59791
+country/GHA,Ghana,2011,46.50018
+country/GHA,Ghana,2012,46.50018
+country/GHA,Ghana,2013,46.50018
+country/GHA,Ghana,2014,46.50018
+country/GHA,Ghana,2015,46.50018
+country/GHA,Ghana,2016,46.50018
+country/GHA,Ghana,2017,46.50018
+country/GHA,Ghana,2018,46.50018
+country/GHA,Ghana,2019,46.50018
+country/GHA,Ghana,2020,46.50018
+country/GHA,Ghana,2021,46.50018
+country/GHA,Ghana,2022,46.50018
+country/GIN,Guinea,2014,33.14467
+country/GIN,Guinea,2015,33.14467
+country/GIN,Guinea,2016,33.14467
+country/GIN,Guinea,2017,33.14467
+country/GIN,Guinea,2018,33.14467
+country/GIN,Guinea,2019,33.14467
+country/GIN,Guinea,2020,33.14467
+country/GIN,Guinea,2021,33.14467
+country/GIN,Guinea,2022,33.14467
+country/GMB,Gambia,2012,13.5127
+country/GMB,Gambia,2013,13.5127
+country/GMB,Gambia,2014,13.5127
+country/GMB,Gambia,2015,13.5127
+country/GMB,Gambia,2016,13.5127
+country/GMB,Gambia,2017,13.5127
+country/GMB,Gambia,2018,13.5127
+country/GMB,Gambia,2019,13.5127
+country/GMB,Gambia,2020,13.5127
+country/GMB,Gambia,2021,13.5127
+country/GMB,Gambia,2022,13.5127
+country/GNB,Guinea-Bissau,2004,1.76803
+country/GNB,Guinea-Bissau,2005,1.76803
+country/GNB,Guinea-Bissau,2006,1.76803
+country/GNB,Guinea-Bissau,2007,1.76803
+country/GNB,Guinea-Bissau,2008,1.76803
+country/GNB,Guinea-Bissau,2009,3.51791
+country/GNB,Guinea-Bissau,2010,5.26779
+country/GNB,Guinea-Bissau,2011,7.01766
+country/GNB,Guinea-Bissau,2012,8.76754
+country/GNB,Guinea-Bissau,2013,10.51742
+country/GNB,Guinea-Bissau,2014,12.2673
+country/GNB,Guinea-Bissau,2015,14.01718
+country/GNB,Guinea-Bissau,2016,15.76706
+country/GNB,Guinea-Bissau,2017,17.51694
+country/GNB,Guinea-Bissau,2018,19.26682
+country/GNB,Guinea-Bissau,2019,21.0167
+country/GNB,Guinea-Bissau,2020,22.76658
+country/GNB,Guinea-Bissau,2021,24.51646
+country/GNB,Guinea-Bissau,2022,24.51646
+country/GNQ,Equatorial Guinea,2007,26.0226
+country/GNQ,Equatorial Guinea,2008,26.0226
+country/GNQ,Equatorial Guinea,2009,26.0226
+country/GNQ,Equatorial Guinea,2010,26.0226
+country/GNQ,Equatorial Guinea,2011,26.0226
+country/GNQ,Equatorial Guinea,2012,26.0226
+country/GNQ,Equatorial Guinea,2013,26.0226
+country/GNQ,Equatorial Guinea,2014,26.0226
+country/GNQ,Equatorial Guinea,2015,26.0226
+country/GTM,Guatemala,2011,83.22295
+country/GTM,Guatemala,2012,83.22295
+country/GTM,Guatemala,2013,83.22295
+country/GTM,Guatemala,2014,83.22295
+country/GTM,Guatemala,2015,83.22295
+country/GTM,Guatemala,2016,83.22295
+country/GTM,Guatemala,2017,83.22295
+country/GTM,Guatemala,2018,83.22295
+country/GTM,Guatemala,2019,83.22295
+country/GUY,Guyana,2008,74.71873
+country/GUY,Guyana,2009,74.71873
+country/GUY,Guyana,2010,74.71873
+country/GUY,Guyana,2011,74.71873
+country/GUY,Guyana,2012,74.71873
+country/GUY,Guyana,2013,75.06963
+country/GUY,Guyana,2014,75.42053
+country/GUY,Guyana,2015,75.77143
+country/GUY,Guyana,2016,76.12233
+country/GUY,Guyana,2017,76.47323
+country/GUY,Guyana,2018,76.82413
+country/GUY,Guyana,2019,77.17503
+country/GUY,Guyana,2020,77.52593
+country/GUY,Guyana,2021,77.87683
+country/GUY,Guyana,2022,78.22773
+country/HND,Honduras,2006,87.60951
+country/HND,Honduras,2007,87.60951
+country/HND,Honduras,2008,87.60951
+country/HND,Honduras,2009,87.60951
+country/HND,Honduras,2010,87.60951
+country/HND,Honduras,2011,87.40829
+country/HND,Honduras,2012,87.20708
+country/HND,Honduras,2013,87.00587
+country/HND,Honduras,2014,86.80466
+country/HND,Honduras,2015,86.60344
+country/HND,Honduras,2016,86.40223
+country/HND,Honduras,2017,86.20102
+country/HND,Honduras,2018,85.99981
+country/HND,Honduras,2019,85.79859
+country/HND,Honduras,2020,85.59738
+country/HND,Honduras,2021,85.39617
+country/HND,Honduras,2022,85.39617
+country/HTI,Haiti,2006,32.3479
+country/HTI,Haiti,2007,32.3479
+country/HTI,Haiti,2008,32.3479
+country/HTI,Haiti,2009,32.3479
+country/HTI,Haiti,2010,32.3479
+country/HTI,Haiti,2011,31.8167
+country/HTI,Haiti,2012,31.2855
+country/HTI,Haiti,2013,30.7543
+country/HTI,Haiti,2014,30.22311
+country/HTI,Haiti,2015,29.69191
+country/HTI,Haiti,2016,29.16071
+country/HTI,Haiti,2017,28.62951
+country/HTI,Haiti,2018,28.09832
+country/HTI,Haiti,2019,27.56712
+country/HTI,Haiti,2020,27.56712
+country/HTI,Haiti,2021,27.56712
+country/HTI,Haiti,2022,27.56712
+country/IDN,Indonesia,2006,85.98663
+country/IDN,Indonesia,2007,85.98663
+country/IDN,Indonesia,2008,85.98663
+country/IDN,Indonesia,2009,85.98663
+country/IDN,Indonesia,2010,85.98663
+country/IDN,Indonesia,2011,85.5911
+country/IDN,Indonesia,2012,85.19558
+country/IDN,Indonesia,2013,84.80005
+country/IDN,Indonesia,2014,84.40453
+country/IDN,Indonesia,2015,84.009
+country/IDN,Indonesia,2016,83.61348
+country/IDN,Indonesia,2017,83.21795
+country/IDN,Indonesia,2018,82.82243
+country/IDN,Indonesia,2019,82.4269
+country/IDN,Indonesia,2020,82.03138
+country/IDN,Indonesia,2021,81.63585
+country/IDN,Indonesia,2022,81.24033
+country/IND,India,2010,78.57044
+country/IND,India,2011,78.57044
+country/IND,India,2012,78.57044
+country/IND,India,2013,78.57044
+country/IND,India,2014,78.57044
+country/IND,India,2015,79.69031
+country/IND,India,2016,80.81018
+country/IND,India,2017,81.93005
+country/IND,India,2018,83.04992
+country/IND,India,2019,84.16979
+country/IND,India,2020,85.28966
+country/IND,India,2021,86.40953
+country/IND,India,2022,87.5294
+country/IRQ,Iraq,2005,94.92301
+country/IRQ,Iraq,2006,94.92301
+country/IRQ,Iraq,2007,94.92301
+country/IRQ,Iraq,2008,94.92301
+country/IRQ,Iraq,2009,94.92301
+country/IRQ,Iraq,2010,95.16644
+country/IRQ,Iraq,2011,95.40987
+country/IRQ,Iraq,2012,95.6533
+country/IRQ,Iraq,2013,95.89672
+country/IRQ,Iraq,2014,96.14015
+country/IRQ,Iraq,2015,96.38358
+country/IRQ,Iraq,2016,96.627
+country/IRQ,Iraq,2017,96.87043
+country/IRQ,Iraq,2018,97.11386
+country/IRQ,Iraq,2019,97.35728
+country/IRQ,Iraq,2020,97.60071
+country/IRQ,Iraq,2021,97.60071
+country/IRQ,Iraq,2022,97.60071
+country/JAM,Jamaica,2007,69.37298
+country/JAM,Jamaica,2008,69.37298
+country/JAM,Jamaica,2009,69.37298
+country/JAM,Jamaica,2010,69.37298
+country/JAM,Jamaica,2011,69.37298
+country/JAM,Jamaica,2012,69.37298
+country/JAM,Jamaica,2013,69.37298
+country/JAM,Jamaica,2014,69.37298
+country/JAM,Jamaica,2015,69.37298
+country/KAZ,Kazakhstan,2011,99.2196
+country/KAZ,Kazakhstan,2012,99.2196
+country/KAZ,Kazakhstan,2013,99.2196
+country/KAZ,Kazakhstan,2014,99.2196
+country/KAZ,Kazakhstan,2015,99.2196
+country/KAZ,Kazakhstan,2016,99.2196
+country/KAZ,Kazakhstan,2017,99.2196
+country/KAZ,Kazakhstan,2018,99.2196
+country/KAZ,Kazakhstan,2019,99.2196
+country/KEN,Kenya,2011,44.82677
+country/KEN,Kenya,2012,44.82677
+country/KEN,Kenya,2013,44.82677
+country/KEN,Kenya,2014,44.82677
+country/KEN,Kenya,2015,44.82677
+country/KEN,Kenya,2016,44.82677
+country/KEN,Kenya,2017,44.82677
+country/KEN,Kenya,2018,44.82677
+country/KEN,Kenya,2019,44.82677
+country/KEN,Kenya,2020,44.82677
+country/KEN,Kenya,2021,44.82677
+country/KEN,Kenya,2022,44.82677
+country/KGZ,Kyrgyzstan,2006,90.30096
+country/KGZ,Kyrgyzstan,2007,90.30096
+country/KGZ,Kyrgyzstan,2008,90.30096
+country/KGZ,Kyrgyzstan,2009,90.30096
+country/KGZ,Kyrgyzstan,2010,90.30096
+country/KGZ,Kyrgyzstan,2011,91.22995
+country/KGZ,Kyrgyzstan,2012,92.15895
+country/KGZ,Kyrgyzstan,2013,93.08794
+country/KGZ,Kyrgyzstan,2014,94.01693
+country/KGZ,Kyrgyzstan,2015,94.94592
+country/KGZ,Kyrgyzstan,2016,95.87491
+country/KGZ,Kyrgyzstan,2017,96.80391
+country/KGZ,Kyrgyzstan,2018,97.7329
+country/KGZ,Kyrgyzstan,2019,98.66189
+country/KGZ,Kyrgyzstan,2020,99.59088
+country/KGZ,Kyrgyzstan,2021,99.59088
+country/KGZ,Kyrgyzstan,2022,99.59088
+country/KHM,Cambodia,2008,87.68236
+country/KHM,Cambodia,2009,87.68236
+country/KHM,Cambodia,2010,87.68236
+country/KHM,Cambodia,2011,87.68236
+country/KHM,Cambodia,2012,87.68236
+country/KHM,Cambodia,2013,87.72919
+country/KHM,Cambodia,2014,87.77602
+country/KHM,Cambodia,2015,87.82285
+country/KHM,Cambodia,2016,87.86968
+country/KHM,Cambodia,2017,87.91651
+country/KHM,Cambodia,2018,87.96334
+country/KHM,Cambodia,2019,88.01017
+country/KHM,Cambodia,2020,88.057
+country/KHM,Cambodia,2021,88.10383
+country/KHM,Cambodia,2022,88.15066
+country/KIR,Kiribati,2015,58.84513
+country/KIR,Kiribati,2016,58.84513
+country/KIR,Kiribati,2017,58.84513
+country/KIR,Kiribati,2018,58.84513
+country/KIR,Kiribati,2019,58.84513
+country/KIR,Kiribati,2020,58.84513
+country/KIR,Kiribati,2021,58.84513
+country/KIR,Kiribati,2022,58.84513
+country/LAO,Laos,2013,73.31063
+country/LAO,Laos,2014,73.31063
+country/LAO,Laos,2015,73.31063
+country/LAO,Laos,2016,73.31063
+country/LAO,Laos,2017,73.31063
+country/LAO,Laos,2018,73.31063
+country/LAO,Laos,2019,73.31063
+country/LAO,Laos,2020,73.31063
+country/LAO,Laos,2021,73.31063
+country/LBR,Liberia,2007,0
+country/LBR,Liberia,2008,0
+country/LBR,Liberia,2009,0
+country/LBR,Liberia,2010,0
+country/LBR,Liberia,2011,0
+country/LBR,Liberia,2012,0
+country/LBR,Liberia,2013,1.7617
+country/LBR,Liberia,2014,2.19231
+country/LBR,Liberia,2015,2.62292
+country/LBR,Liberia,2016,3.05352
+country/LBR,Liberia,2017,3.48413
+country/LBR,Liberia,2018,3.91474
+country/LBR,Liberia,2019,4.34535
+country/LBR,Liberia,2020,4.77595
+country/LBR,Liberia,2021,5.20656
+country/LBR,Liberia,2022,5.63717
+country/LCA,Saint Lucia,2008,87.93545
+country/LCA,Saint Lucia,2009,87.93545
+country/LCA,Saint Lucia,2010,87.93545
+country/LCA,Saint Lucia,2011,87.93545
+country/LCA,Saint Lucia,2012,87.93545
+country/LCA,Saint Lucia,2013,87.93545
+country/LCA,Saint Lucia,2014,87.93545
+country/LCA,Saint Lucia,2015,87.93545
+country/LCA,Saint Lucia,2016,87.93545
+country/LKA,Sri Lanka,2017,93.42165
+country/LKA,Sri Lanka,2018,93.42165
+country/LKA,Sri Lanka,2019,93.42165
+country/LKA,Sri Lanka,2020,93.42165
+country/LKA,Sri Lanka,2021,93.42165
+country/LKA,Sri Lanka,2022,93.42165
+country/LSO,Lesotho,2008,10.30162
+country/LSO,Lesotho,2009,10.30162
+country/LSO,Lesotho,2010,10.30162
+country/LSO,Lesotho,2011,10.30162
+country/LSO,Lesotho,2012,10.30162
+country/LSO,Lesotho,2013,10.30162
+country/LSO,Lesotho,2014,10.30162
+country/LSO,Lesotho,2015,10.30162
+country/LSO,Lesotho,2016,10.30162
+country/LSO,Lesotho,2017,10.30162
+country/LSO,Lesotho,2018,10.30162
+country/LSO,Lesotho,2019,10.30162
+country/LSO,Lesotho,2020,10.30162
+country/LSO,Lesotho,2021,10.30162
+country/LSO,Lesotho,2022,10.30162
+country/MDA,Moldova,2008,93.3631
+country/MDA,Moldova,2009,93.3631
+country/MDA,Moldova,2010,93.3631
+country/MDA,Moldova,2011,93.3631
+country/MDA,Moldova,2012,93.3631
+country/MDA,Moldova,2013,93.3631
+country/MDA,Moldova,2014,93.3631
+country/MDA,Moldova,2015,93.3631
+country/MDA,Moldova,2016,93.3631
+country/MDG,Madagascar,2000,43.03163
+country/MDG,Madagascar,2001,43.03163
+country/MDG,Madagascar,2002,43.03163
+country/MDG,Madagascar,2003,42.67203
+country/MDG,Madagascar,2004,42.31242
+country/MDG,Madagascar,2005,41.95281
+country/MDG,Madagascar,2006,41.5932
+country/MDG,Madagascar,2007,41.23359
+country/MDG,Madagascar,2008,40.87398
+country/MDG,Madagascar,2009,40.51438
+country/MDG,Madagascar,2010,40.15477
+country/MDG,Madagascar,2011,39.79516
+country/MDG,Madagascar,2012,39.43555
+country/MDG,Madagascar,2013,39.07594
+country/MDG,Madagascar,2014,38.71633
+country/MDG,Madagascar,2015,38.35673
+country/MDG,Madagascar,2016,37.99712
+country/MDG,Madagascar,2017,37.63751
+country/MDG,Madagascar,2018,37.2779
+country/MDG,Madagascar,2019,36.91829
+country/MDG,Madagascar,2020,36.55868
+country/MDG,Madagascar,2021,36.19908
+country/MDG,Madagascar,2022,35.83947
+country/MDV,Maldives,2013,97.07847
+country/MDV,Maldives,2014,97.07847
+country/MDV,Maldives,2015,97.07847
+country/MDV,Maldives,2016,97.07847
+country/MDV,Maldives,2017,97.07847
+country/MDV,Maldives,2018,97.07847
+country/MDV,Maldives,2019,97.07847
+country/MDV,Maldives,2020,97.07847
+country/MDV,Maldives,2021,97.07847
+country/MEX,Mexico,2009,90.65383
+country/MEX,Mexico,2010,90.65383
+country/MEX,Mexico,2011,90.65383
+country/MEX,Mexico,2012,90.65383
+country/MEX,Mexico,2013,90.65383
+country/MEX,Mexico,2014,91.01905
+country/MEX,Mexico,2015,91.38427
+country/MEX,Mexico,2016,91.74949
+country/MEX,Mexico,2017,92.11471
+country/MEX,Mexico,2018,92.47994
+country/MEX,Mexico,2019,92.84516
+country/MEX,Mexico,2020,93.21038
+country/MEX,Mexico,2021,93.5756
+country/MEX,Mexico,2022,93.94082
+country/MHL,Marshall Islands,2013,86.44468
+country/MHL,Marshall Islands,2014,86.44468
+country/MHL,Marshall Islands,2015,86.44468
+country/MHL,Marshall Islands,2016,86.44468
+country/MHL,Marshall Islands,2017,86.44468
+country/MHL,Marshall Islands,2018,86.44468
+country/MHL,Marshall Islands,2019,86.44468
+country/MHL,Marshall Islands,2020,86.44468
+country/MHL,Marshall Islands,2021,86.44468
+country/MKD,Macedonia [FYROM],2000,99.61872
+country/MKD,Macedonia [FYROM],2001,99.61872
+country/MKD,Macedonia [FYROM],2002,99.61872
+country/MKD,Macedonia [FYROM],2003,99.61872
+country/MKD,Macedonia [FYROM],2004,99.61872
+country/MKD,Macedonia [FYROM],2005,99.61872
+country/MKD,Macedonia [FYROM],2006,99.61872
+country/MKD,Macedonia [FYROM],2007,99.61872
+country/MKD,Macedonia [FYROM],2008,99.61872
+country/MKD,Macedonia [FYROM],2009,99.61872
+country/MKD,Macedonia [FYROM],2010,99.61872
+country/MKD,Macedonia [FYROM],2011,99.61872
+country/MKD,Macedonia [FYROM],2012,99.61872
+country/MKD,Macedonia [FYROM],2013,99.61872
+country/MKD,Macedonia [FYROM],2014,99.61872
+country/MKD,Macedonia [FYROM],2015,99.61872
+country/MKD,Macedonia [FYROM],2016,99.61872
+country/MKD,Macedonia [FYROM],2017,99.61872
+country/MKD,Macedonia [FYROM],2018,99.61872
+country/MKD,Macedonia [FYROM],2019,99.61872
+country/MKD,Macedonia [FYROM],2020,99.61872
+country/MKD,Macedonia [FYROM],2021,99.61872
+country/MKD,Macedonia [FYROM],2022,99.61872
+country/MLI,Mali,2014,27.12441
+country/MLI,Mali,2015,27.12441
+country/MLI,Mali,2016,27.12441
+country/MLI,Mali,2017,27.12441
+country/MLI,Mali,2018,27.12441
+country/MLI,Mali,2019,27.12441
+country/MLI,Mali,2020,27.12441
+country/MLI,Mali,2021,27.12441
+country/MLI,Mali,2022,27.12441
+country/MMR,Myanmar,2010,83.02182
+country/MMR,Myanmar,2011,83.02182
+country/MMR,Myanmar,2012,83.02182
+country/MMR,Myanmar,2013,83.02182
+country/MMR,Myanmar,2014,83.02182
+country/MMR,Myanmar,2015,83.02182
+country/MMR,Myanmar,2016,83.02182
+country/MMR,Myanmar,2017,83.02182
+country/MMR,Myanmar,2018,83.02182
+country/MMR,Myanmar,2019,83.02182
+country/MMR,Myanmar,2020,83.02182
+country/MMR,Myanmar,2021,83.02182
+country/MMR,Myanmar,2022,83.02182
+country/MNE,Montenegro,2014,99.22514
+country/MNE,Montenegro,2015,99.22514
+country/MNE,Montenegro,2016,99.22514
+country/MNE,Montenegro,2017,99.22514
+country/MNE,Montenegro,2018,99.22514
+country/MNE,Montenegro,2019,99.22514
+country/MNE,Montenegro,2020,99.22514
+country/MNE,Montenegro,2021,99.22514
+country/MNE,Montenegro,2022,99.22514
+country/MNG,Mongolia,2004,76.59527
+country/MNG,Mongolia,2005,76.59527
+country/MNG,Mongolia,2006,76.59527
+country/MNG,Mongolia,2007,76.59527
+country/MNG,Mongolia,2008,76.59527
+country/MNG,Mongolia,2009,77.60664
+country/MNG,Mongolia,2010,78.61802
+country/MNG,Mongolia,2011,79.6294
+country/MNG,Mongolia,2012,80.64077
+country/MNG,Mongolia,2013,81.65215
+country/MNG,Mongolia,2014,82.66353
+country/MNG,Mongolia,2015,83.6749
+country/MNG,Mongolia,2016,84.68628
+country/MNG,Mongolia,2017,85.69766
+country/MNG,Mongolia,2018,86.70903
+country/MNG,Mongolia,2019,87.72041
+country/MNG,Mongolia,2020,88.73179
+country/MNG,Mongolia,2021,88.73179
+country/MNG,Mongolia,2022,88.73179
+country/MOZ,Mozambique,2007,21.07058
+country/MOZ,Mozambique,2008,21.07058
+country/MOZ,Mozambique,2009,21.07058
+country/MOZ,Mozambique,2010,21.07058
+country/MOZ,Mozambique,2011,21.07058
+country/MOZ,Mozambique,2012,21.07058
+country/MOZ,Mozambique,2013,21.07058
+country/MOZ,Mozambique,2014,21.07058
+country/MOZ,Mozambique,2015,21.07058
+country/MRT,Mauritania,2009,68.62064
+country/MRT,Mauritania,2010,68.62064
+country/MRT,Mauritania,2011,68.62064
+country/MRT,Mauritania,2012,68.62064
+country/MRT,Mauritania,2013,68.62064
+country/MRT,Mauritania,2014,67.51538
+country/MRT,Mauritania,2015,66.41012
+country/MRT,Mauritania,2016,65.30487
+country/MRT,Mauritania,2017,64.19961
+country/MRT,Mauritania,2018,63.09436
+country/MRT,Mauritania,2019,61.9891
+country/MRT,Mauritania,2020,60.88384
+country/MRT,Mauritania,2021,59.77859
+country/MRT,Mauritania,2022,58.67333
+country/MWI,Malawi,2000,32.75021
+country/MWI,Malawi,2001,32.52998
+country/MWI,Malawi,2002,32.30976
+country/MWI,Malawi,2003,32.08953
+country/MWI,Malawi,2004,31.8693
+country/MWI,Malawi,2005,31.64907
+country/MWI,Malawi,2006,31.42884
+country/MWI,Malawi,2007,31.20861
+country/MWI,Malawi,2008,30.98839
+country/MWI,Malawi,2009,30.76816
+country/MWI,Malawi,2010,30.54793
+country/MWI,Malawi,2011,30.3277
+country/MWI,Malawi,2012,30.10747
+country/MWI,Malawi,2013,29.88724
+country/MWI,Malawi,2014,29.66702
+country/MWI,Malawi,2015,29.44679
+country/MWI,Malawi,2016,29.22656
+country/MWI,Malawi,2017,29.00633
+country/MWI,Malawi,2018,28.7861
+country/MWI,Malawi,2019,28.56587
+country/MWI,Malawi,2020,28.34565
+country/MWI,Malawi,2021,28.12542
+country/MWI,Malawi,2022,27.90519
+country/NAM,Namibia,2009,62.41457
+country/NAM,Namibia,2010,62.41457
+country/NAM,Namibia,2011,62.41457
+country/NAM,Namibia,2012,62.41457
+country/NAM,Namibia,2013,62.41457
+country/NAM,Namibia,2014,62.41457
+country/NAM,Namibia,2015,62.41457
+country/NAM,Namibia,2016,62.41457
+country/NAM,Namibia,2017,62.41457
+country/NER,Niger,2000,28.71066
+country/NER,Niger,2001,28.71066
+country/NER,Niger,2002,28.71066
+country/NER,Niger,2003,28.71066
+country/NER,Niger,2004,28.71066
+country/NER,Niger,2005,29.32524
+country/NER,Niger,2006,29.93982
+country/NER,Niger,2007,30.5544
+country/NER,Niger,2008,31.16898
+country/NER,Niger,2009,31.78356
+country/NER,Niger,2010,32.39815
+country/NER,Niger,2011,33.01273
+country/NER,Niger,2012,33.62731
+country/NER,Niger,2013,34.24189
+country/NER,Niger,2014,34.85647
+country/NER,Niger,2015,35.47105
+country/NER,Niger,2016,36.08564
+country/NER,Niger,2017,36.70022
+country/NER,Niger,2018,37.3148
+country/NER,Niger,2019,37.92938
+country/NER,Niger,2020,38.54396
+country/NER,Niger,2021,39.15854
+country/NER,Niger,2022,39.15854
+country/NGA,Nigeria,2011,38.19588
+country/NGA,Nigeria,2012,38.19588
+country/NGA,Nigeria,2013,38.19588
+country/NGA,Nigeria,2014,38.19588
+country/NGA,Nigeria,2015,38.19588
+country/NGA,Nigeria,2016,38.19588
+country/NGA,Nigeria,2017,38.19588
+country/NGA,Nigeria,2018,38.19588
+country/NGA,Nigeria,2019,38.19588
+country/NGA,Nigeria,2020,38.19588
+country/NGA,Nigeria,2021,38.19588
+country/NGA,Nigeria,2022,38.19588
+country/NPL,Nepal,2005,74.88121
+country/NPL,Nepal,2006,74.88121
+country/NPL,Nepal,2007,74.88121
+country/NPL,Nepal,2008,74.88121
+country/NPL,Nepal,2009,74.88121
+country/NPL,Nepal,2010,74.91287
+country/NPL,Nepal,2011,74.94453
+country/NPL,Nepal,2012,74.9762
+country/NPL,Nepal,2013,75.00786
+country/NPL,Nepal,2014,75.03952
+country/NPL,Nepal,2015,75.07118
+country/NPL,Nepal,2016,75.10284
+country/NPL,Nepal,2017,75.1345
+country/NPL,Nepal,2018,75.16616
+country/NPL,Nepal,2019,75.19782
+country/NPL,Nepal,2020,75.22948
+country/NPL,Nepal,2021,75.26115
+country/NPL,Nepal,2022,75.26115
+country/PAK,Pakistan,2007,80.90087
+country/PAK,Pakistan,2008,80.90087
+country/PAK,Pakistan,2009,80.90087
+country/PAK,Pakistan,2010,80.90087
+country/PAK,Pakistan,2011,80.90087
+country/PAK,Pakistan,2012,81.91822
+country/PAK,Pakistan,2013,82.93557
+country/PAK,Pakistan,2014,83.95292
+country/PAK,Pakistan,2015,84.97028
+country/PAK,Pakistan,2016,85.98763
+country/PAK,Pakistan,2017,87.00498
+country/PAK,Pakistan,2018,88.02234
+country/PAK,Pakistan,2019,89.03969
+country/PAK,Pakistan,2020,90.05704
+country/PAK,Pakistan,2021,91.0744
+country/PAK,Pakistan,2022,92.09175
+country/PHL,Philippines,2011,85.26573
+country/PHL,Philippines,2012,85.26573
+country/PHL,Philippines,2013,85.26573
+country/PHL,Philippines,2014,85.26573
+country/PHL,Philippines,2015,85.26573
+country/PHL,Philippines,2016,85.26573
+country/PHL,Philippines,2017,85.26573
+country/PHL,Philippines,2018,85.26573
+country/PHL,Philippines,2019,85.26573
+country/PHL,Philippines,2020,85.26573
+country/PHL,Philippines,2021,85.26573
+country/PHL,Philippines,2022,85.26573
+country/PNG,Papua New Guinea,2014,62.48486
+country/PNG,Papua New Guinea,2015,62.48486
+country/PNG,Papua New Guinea,2016,62.48486
+country/PNG,Papua New Guinea,2017,62.48486
+country/PNG,Papua New Guinea,2018,62.48486
+country/PNG,Papua New Guinea,2019,62.48486
+country/PNG,Papua New Guinea,2020,62.48486
+country/PNG,Papua New Guinea,2021,62.48486
+country/PNG,Papua New Guinea,2022,62.48486
+country/PRY,Paraguay,2012,85.11529
+country/PRY,Paraguay,2013,85.11529
+country/PRY,Paraguay,2014,85.11529
+country/PRY,Paraguay,2015,85.11529
+country/PRY,Paraguay,2016,85.11529
+country/PRY,Paraguay,2017,85.11529
+country/PRY,Paraguay,2018,85.11529
+country/PRY,Paraguay,2019,85.11529
+country/PRY,Paraguay,2020,85.11529
+country/PSE,Palestinian Territories,2014,94.74419
+country/PSE,Palestinian Territories,2015,94.74419
+country/PSE,Palestinian Territories,2016,94.74419
+country/PSE,Palestinian Territories,2017,94.74419
+country/PSE,Palestinian Territories,2018,94.74419
+country/PSE,Palestinian Territories,2019,94.74419
+country/PSE,Palestinian Territories,2020,94.74419
+country/PSE,Palestinian Territories,2021,94.74419
+country/PSE,Palestinian Territories,2022,94.74419
+country/RWA,Rwanda,2000,0
+country/RWA,Rwanda,2001,1.22818
+country/RWA,Rwanda,2002,4.51414
+country/RWA,Rwanda,2003,6.8528
+country/RWA,Rwanda,2004,8.10535
+country/RWA,Rwanda,2005,9.35789
+country/RWA,Rwanda,2006,10.61044
+country/RWA,Rwanda,2007,11.86298
+country/RWA,Rwanda,2008,13.11553
+country/RWA,Rwanda,2009,14.36807
+country/RWA,Rwanda,2010,15.62062
+country/RWA,Rwanda,2011,16.87316
+country/RWA,Rwanda,2012,18.12571
+country/RWA,Rwanda,2013,19.37825
+country/RWA,Rwanda,2014,20.6308
+country/RWA,Rwanda,2015,21.88334
+country/RWA,Rwanda,2016,23.13589
+country/RWA,Rwanda,2017,24.38843
+country/RWA,Rwanda,2018,25.64098
+country/RWA,Rwanda,2019,26.89352
+country/RWA,Rwanda,2020,28.14607
+country/RWA,Rwanda,2021,29.39861
+country/RWA,Rwanda,2022,29.39861
+country/SEN,Senegal,2011,34.63562
+country/SEN,Senegal,2012,34.63562
+country/SEN,Senegal,2013,34.63562
+country/SEN,Senegal,2014,34.63562
+country/SEN,Senegal,2015,34.63562
+country/SEN,Senegal,2016,34.63562
+country/SEN,Senegal,2017,34.63562
+country/SEN,Senegal,2018,34.63562
+country/SEN,Senegal,2019,34.63562
+country/SEN,Senegal,2020,34.63562
+country/SEN,Senegal,2021,34.63562
+country/SEN,Senegal,2022,34.63562
+country/SLB,Solomon Islands,2011,70.66929
+country/SLB,Solomon Islands,2012,70.66929
+country/SLB,Solomon Islands,2013,70.66929
+country/SLB,Solomon Islands,2014,70.66929
+country/SLB,Solomon Islands,2015,70.66929
+country/SLB,Solomon Islands,2016,70.66929
+country/SLB,Solomon Islands,2017,70.66929
+country/SLB,Solomon Islands,2018,70.66929
+country/SLB,Solomon Islands,2019,70.66929
+country/SLE,Sierra Leone,2004,20.24579
+country/SLE,Sierra Leone,2005,20.24579
+country/SLE,Sierra Leone,2006,20.24579
+country/SLE,Sierra Leone,2007,20.24579
+country/SLE,Sierra Leone,2008,20.24579
+country/SLE,Sierra Leone,2009,20.30644
+country/SLE,Sierra Leone,2010,20.3671
+country/SLE,Sierra Leone,2011,20.42776
+country/SLE,Sierra Leone,2012,20.48841
+country/SLE,Sierra Leone,2013,20.54907
+country/SLE,Sierra Leone,2014,20.60973
+country/SLE,Sierra Leone,2015,20.67038
+country/SLE,Sierra Leone,2016,20.73104
+country/SLE,Sierra Leone,2017,20.7917
+country/SLE,Sierra Leone,2018,20.85235
+country/SLE,Sierra Leone,2019,20.91301
+country/SLE,Sierra Leone,2020,20.97367
+country/SLE,Sierra Leone,2021,21.03432
+country/SLE,Sierra Leone,2022,21.09498
+country/SLV,El Salvador,2010,92.41894
+country/SLV,El Salvador,2011,92.41894
+country/SLV,El Salvador,2012,92.41894
+country/SLV,El Salvador,2013,92.41894
+country/SLV,El Salvador,2014,92.41894
+country/SLV,El Salvador,2015,92.41894
+country/SLV,El Salvador,2016,92.41894
+country/SLV,El Salvador,2017,92.41894
+country/SLV,El Salvador,2018,92.41894
+country/SOM,Somalia,2013,31.87408
+country/SOM,Somalia,2014,31.87408
+country/SOM,Somalia,2015,31.87408
+country/SOM,Somalia,2016,31.87408
+country/SOM,Somalia,2017,31.87408
+country/SOM,Somalia,2018,31.87408
+country/SOM,Somalia,2019,31.87408
+country/SOM,Somalia,2020,31.87408
+country/SOM,Somalia,2021,31.87408
+country/SOM,Somalia,2022,31.87408
+country/SRB,Serbia,2006,98.20827
+country/SRB,Serbia,2007,98.20827
+country/SRB,Serbia,2008,98.20827
+country/SRB,Serbia,2009,98.20827
+country/SRB,Serbia,2010,98.20827
+country/SRB,Serbia,2011,98.20827
+country/SRB,Serbia,2012,98.20827
+country/SRB,Serbia,2013,98.20827
+country/SRB,Serbia,2014,98.20827
+country/STP,São Tomé and Príncipe,2008,32.43978
+country/STP,São Tomé and Príncipe,2009,32.43978
+country/STP,São Tomé and Príncipe,2010,32.43978
+country/STP,São Tomé and Príncipe,2011,32.43978
+country/STP,São Tomé and Príncipe,2012,32.43978
+country/STP,São Tomé and Príncipe,2013,35.81792
+country/STP,São Tomé and Príncipe,2014,39.19606
+country/STP,São Tomé and Príncipe,2015,42.5742
+country/STP,São Tomé and Príncipe,2016,45.95234
+country/STP,São Tomé and Príncipe,2017,49.33048
+country/STP,São Tomé and Príncipe,2018,52.70861
+country/STP,São Tomé and Príncipe,2019,56.08675
+country/STP,São Tomé and Príncipe,2020,59.46489
+country/STP,São Tomé and Príncipe,2021,62.84303
+country/STP,São Tomé and Príncipe,2022,62.84303
+country/SUR,Suriname,2014,74.79813
+country/SUR,Suriname,2015,74.79813
+country/SUR,Suriname,2016,74.79813
+country/SUR,Suriname,2017,74.79813
+country/SUR,Suriname,2018,74.79813
+country/SUR,Suriname,2019,74.79813
+country/SUR,Suriname,2020,74.79813
+country/SUR,Suriname,2021,74.79813
+country/SUR,Suriname,2022,74.79813
+country/SWZ,Eswatini,2004,47.91008
+country/SWZ,Eswatini,2005,47.91008
+country/SWZ,Eswatini,2006,47.91008
+country/SWZ,Eswatini,2007,47.91008
+country/SWZ,Eswatini,2008,47.91008
+country/SWZ,Eswatini,2009,47.91008
+country/SWZ,Eswatini,2010,47.91008
+country/SWZ,Eswatini,2011,47.91008
+country/SWZ,Eswatini,2012,47.91008
+country/SWZ,Eswatini,2013,47.91008
+country/SWZ,Eswatini,2014,47.91008
+country/SWZ,Eswatini,2015,47.91008
+country/SWZ,Eswatini,2016,47.91008
+country/SWZ,Eswatini,2017,47.91008
+country/SWZ,Eswatini,2018,47.91008
+country/SWZ,Eswatini,2019,47.91008
+country/SWZ,Eswatini,2020,47.91008
+country/SYR,Syria,2012,87.32684
+country/SYR,Syria,2013,87.32684
+country/SYR,Syria,2014,87.32684
+country/SYR,Syria,2015,87.32684
+country/SYR,Syria,2016,87.32684
+country/SYR,Syria,2017,87.32684
+country/SYR,Syria,2018,87.32684
+country/SYR,Syria,2019,87.32684
+country/SYR,Syria,2020,87.32684
+country/SYR,Syria,2021,87.32684
+country/SYR,Syria,2022,87.32684
+country/TCA,Turks and Caicos Islands,2016,95.36911
+country/TCA,Turks and Caicos Islands,2017,95.36911
+country/TCA,Turks and Caicos Islands,2018,95.36911
+country/TCA,Turks and Caicos Islands,2019,95.36911
+country/TCA,Turks and Caicos Islands,2020,95.36911
+country/TCA,Turks and Caicos Islands,2021,95.36911
+country/TCA,Turks and Caicos Islands,2022,95.36911
+country/TCD,Chad,2004,40.12006
+country/TCD,Chad,2005,40.12006
+country/TCD,Chad,2006,40.12006
+country/TCD,Chad,2007,40.12006
+country/TCD,Chad,2008,40.12006
+country/TCD,Chad,2009,39.65569
+country/TCD,Chad,2010,39.19131
+country/TCD,Chad,2011,38.72693
+country/TCD,Chad,2012,38.26256
+country/TCD,Chad,2013,37.79818
+country/TCD,Chad,2014,37.3338
+country/TCD,Chad,2015,36.86943
+country/TCD,Chad,2016,36.40505
+country/TCD,Chad,2017,35.94067
+country/TCD,Chad,2018,35.47629
+country/TCD,Chad,2019,35.01192
+country/TCD,Chad,2020,34.54754
+country/TCD,Chad,2021,34.08316
+country/TCD,Chad,2022,34.08316
+country/TGO,Togo,2004,17.75606
+country/TGO,Togo,2005,17.75606
+country/TGO,Togo,2006,17.75606
+country/TGO,Togo,2007,17.75606
+country/TGO,Togo,2008,17.75606
+country/TGO,Togo,2009,18.58967
+country/TGO,Togo,2010,19.42328
+country/TGO,Togo,2011,20.25689
+country/TGO,Togo,2012,21.09049
+country/TGO,Togo,2013,21.9241
+country/TGO,Togo,2014,22.75771
+country/TGO,Togo,2015,23.59131
+country/TGO,Togo,2016,24.42492
+country/TGO,Togo,2017,25.25853
+country/TGO,Togo,2018,26.09213
+country/TGO,Togo,2019,26.92574
+country/TGO,Togo,2020,26.92574
+country/TGO,Togo,2021,26.92574
+country/TGO,Togo,2022,26.92574
+country/THA,Thailand,2010,86.67285
+country/THA,Thailand,2011,86.67285
+country/THA,Thailand,2012,86.67285
+country/THA,Thailand,2013,86.67285
+country/THA,Thailand,2014,86.67285
+country/THA,Thailand,2015,86.67285
+country/THA,Thailand,2016,86.67285
+country/THA,Thailand,2017,86.67285
+country/THA,Thailand,2018,86.67285
+country/THA,Thailand,2019,86.67285
+country/THA,Thailand,2020,86.67285
+country/THA,Thailand,2021,86.67285
+country/THA,Thailand,2022,86.67285
+country/TJK,Tajikistan,2006,88.64244
+country/TJK,Tajikistan,2007,88.64244
+country/TJK,Tajikistan,2008,88.64244
+country/TJK,Tajikistan,2009,88.64244
+country/TJK,Tajikistan,2010,88.64244
+country/TJK,Tajikistan,2011,88.43202
+country/TJK,Tajikistan,2012,88.2216
+country/TJK,Tajikistan,2013,88.01118
+country/TJK,Tajikistan,2014,87.80076
+country/TJK,Tajikistan,2015,87.59034
+country/TJK,Tajikistan,2016,87.37992
+country/TJK,Tajikistan,2017,87.1695
+country/TJK,Tajikistan,2018,86.95908
+country/TJK,Tajikistan,2019,86.74867
+country/TJK,Tajikistan,2020,86.74867
+country/TJK,Tajikistan,2021,86.74867
+country/TJK,Tajikistan,2022,86.74867
+country/TKM,Turkmenistan,2000,82.7118
+country/TKM,Turkmenistan,2001,83.77231
+country/TKM,Turkmenistan,2002,84.83282
+country/TKM,Turkmenistan,2003,85.89333
+country/TKM,Turkmenistan,2004,86.95384
+country/TKM,Turkmenistan,2005,88.01435
+country/TKM,Turkmenistan,2006,89.07486
+country/TKM,Turkmenistan,2007,90.13537
+country/TKM,Turkmenistan,2008,91.19588
+country/TKM,Turkmenistan,2009,92.25639
+country/TKM,Turkmenistan,2010,93.3169
+country/TKM,Turkmenistan,2011,94.37741
+country/TKM,Turkmenistan,2012,95.43792
+country/TKM,Turkmenistan,2013,96.49843
+country/TKM,Turkmenistan,2014,97.55893
+country/TKM,Turkmenistan,2015,98.61944
+country/TKM,Turkmenistan,2016,99.67995
+country/TKM,Turkmenistan,2017,100
+country/TKM,Turkmenistan,2018,100
+country/TKM,Turkmenistan,2019,100
+country/TKM,Turkmenistan,2020,100
+country/TKM,Turkmenistan,2021,100
+country/TKM,Turkmenistan,2022,100
+country/TLS,East Timor,2012,42.62091
+country/TLS,East Timor,2013,42.62091
+country/TLS,East Timor,2014,42.62091
+country/TLS,East Timor,2015,42.62091
+country/TLS,East Timor,2016,42.62091
+country/TLS,East Timor,2017,42.62091
+country/TLS,East Timor,2018,42.62091
+country/TLS,East Timor,2019,42.62091
+country/TLS,East Timor,2020,42.62091
+country/TON,Tonga,2015,80.43143
+country/TON,Tonga,2016,80.43143
+country/TON,Tonga,2017,80.43143
+country/TON,Tonga,2018,80.43143
+country/TON,Tonga,2019,80.43143
+country/TON,Tonga,2020,80.43143
+country/TON,Tonga,2021,80.43143
+country/TON,Tonga,2022,80.43143
+country/TUN,Tunisia,2006,96.9222
+country/TUN,Tunisia,2007,96.9222
+country/TUN,Tunisia,2008,96.9222
+country/TUN,Tunisia,2009,96.9222
+country/TUN,Tunisia,2010,96.9222
+country/TUN,Tunisia,2011,96.37562
+country/TUN,Tunisia,2012,95.82905
+country/TUN,Tunisia,2013,95.28247
+country/TUN,Tunisia,2014,94.7359
+country/TUN,Tunisia,2015,94.18932
+country/TUN,Tunisia,2016,93.64275
+country/TUN,Tunisia,2017,93.09617
+country/TUN,Tunisia,2018,92.5496
+country/TUN,Tunisia,2019,92.00302
+country/TUN,Tunisia,2020,91.45645
+country/TUN,Tunisia,2021,91.45645
+country/TUN,Tunisia,2022,91.45645
+country/TUV,Tuvalu,2016,92.71523
+country/TUV,Tuvalu,2017,92.71523
+country/TUV,Tuvalu,2018,92.71523
+country/TUV,Tuvalu,2019,92.71523
+country/TUV,Tuvalu,2020,92.71523
+country/TUV,Tuvalu,2021,92.71523
+country/TUV,Tuvalu,2022,92.71523
+country/TZA,Tanzania,2010,40.36121
+country/TZA,Tanzania,2011,40.36121
+country/TZA,Tanzania,2012,40.36121
+country/TZA,Tanzania,2013,40.36121
+country/TZA,Tanzania,2014,40.36121
+country/TZA,Tanzania,2015,40.36121
+country/TZA,Tanzania,2016,40.36121
+country/TZA,Tanzania,2017,40.36121
+country/TZA,Tanzania,2018,40.36121
+country/TZA,Tanzania,2019,40.36121
+country/TZA,Tanzania,2020,40.36121
+country/TZA,Tanzania,2021,40.36121
+country/TZA,Tanzania,2022,40.36121
+country/UGA,Uganda,2000,6.41543
+country/UGA,Uganda,2001,8.27456
+country/UGA,Uganda,2002,10.13369
+country/UGA,Uganda,2003,11.99282
+country/UGA,Uganda,2004,13.85195
+country/UGA,Uganda,2005,15.71108
+country/UGA,Uganda,2006,17.57021
+country/UGA,Uganda,2007,19.42934
+country/UGA,Uganda,2008,21.28847
+country/UGA,Uganda,2009,23.1476
+country/UGA,Uganda,2010,25.00673
+country/UGA,Uganda,2011,26.86587
+country/UGA,Uganda,2012,28.725
+country/UGA,Uganda,2013,30.58413
+country/UGA,Uganda,2014,32.44326
+country/UGA,Uganda,2015,34.30239
+country/UGA,Uganda,2016,36.16152
+country/UGA,Uganda,2017,38.02065
+country/UGA,Uganda,2018,39.87978
+country/UGA,Uganda,2019,41.73891
+country/UGA,Uganda,2020,43.59804
+country/UGA,Uganda,2021,45.45717
+country/UGA,Uganda,2022,47.3163
+country/UZB,Uzbekistan,2018,87.99571
+country/UZB,Uzbekistan,2019,87.99571
+country/UZB,Uzbekistan,2020,87.99571
+country/UZB,Uzbekistan,2021,87.99571
+country/UZB,Uzbekistan,2022,87.99571
+country/VNM,Vietnam,2005,91.79027
+country/VNM,Vietnam,2006,91.79027
+country/VNM,Vietnam,2007,91.79027
+country/VNM,Vietnam,2008,91.79027
+country/VNM,Vietnam,2009,91.79027
+country/VNM,Vietnam,2010,92.05006
+country/VNM,Vietnam,2011,92.30985
+country/VNM,Vietnam,2012,92.56964
+country/VNM,Vietnam,2013,92.82943
+country/VNM,Vietnam,2014,93.08922
+country/VNM,Vietnam,2015,93.34901
+country/VNM,Vietnam,2016,93.60881
+country/VNM,Vietnam,2017,93.8686
+country/VNM,Vietnam,2018,94.12839
+country/VNM,Vietnam,2019,94.38818
+country/VNM,Vietnam,2020,94.64797
+country/VNM,Vietnam,2021,94.90776
+country/VNM,Vietnam,2022,95.16755
+country/VUT,Vanuatu,2007,55.91771
+country/VUT,Vanuatu,2008,55.91771
+country/VUT,Vanuatu,2009,55.91771
+country/VUT,Vanuatu,2010,55.91771
+country/VUT,Vanuatu,2011,55.91771
+country/VUT,Vanuatu,2012,58.06766
+country/VUT,Vanuatu,2013,60.2176
+country/VUT,Vanuatu,2014,62.36754
+country/VUT,Vanuatu,2015,64.51749
+country/VUT,Vanuatu,2016,66.66743
+country/VUT,Vanuatu,2017,68.81737
+country/VUT,Vanuatu,2018,70.96731
+country/VUT,Vanuatu,2019,73.11726
+country/VUT,Vanuatu,2020,75.2672
+country/VUT,Vanuatu,2021,77.41714
+country/VUT,Vanuatu,2022,79.56709
+country/WSM,Samoa,2016,83.76744
+country/WSM,Samoa,2017,83.76744
+country/WSM,Samoa,2018,83.76744
+country/WSM,Samoa,2019,83.76744
+country/WSM,Samoa,2020,83.76744
+country/WSM,Samoa,2021,83.76744
+country/WSM,Samoa,2022,83.76744
+country/YEM,Yemen,2009,70.15407
+country/YEM,Yemen,2010,70.15407
+country/YEM,Yemen,2011,70.15407
+country/YEM,Yemen,2012,70.15407
+country/YEM,Yemen,2013,70.15407
+country/YEM,Yemen,2014,70.15407
+country/YEM,Yemen,2015,70.15407
+country/YEM,Yemen,2016,70.15407
+country/YEM,Yemen,2017,70.15407
+country/ZAF,South Africa,2012,52.5555
+country/ZAF,South Africa,2013,52.5555
+country/ZAF,South Africa,2014,52.5555
+country/ZAF,South Africa,2015,52.5555
+country/ZAF,South Africa,2016,52.5555
+country/ZAF,South Africa,2017,52.5555
+country/ZAF,South Africa,2018,52.5555
+country/ZAF,South Africa,2019,52.5555
+country/ZAF,South Africa,2020,52.5555
+country/ZMB,Zambia,2008,28.72877
+country/ZMB,Zambia,2009,28.72877
+country/ZMB,Zambia,2010,28.72877
+country/ZMB,Zambia,2011,28.72877
+country/ZMB,Zambia,2012,28.72877
+country/ZMB,Zambia,2013,28.72877
+country/ZMB,Zambia,2014,28.72877
+country/ZMB,Zambia,2015,28.72877
+country/ZMB,Zambia,2016,28.72877
+country/ZMB,Zambia,2017,28.72877
+country/ZMB,Zambia,2018,28.72877
+country/ZMB,Zambia,2019,28.72877
+country/ZMB,Zambia,2020,28.72877
+country/ZMB,Zambia,2021,28.72877
+country/ZMB,Zambia,2022,28.72877
+country/ZWE,Zimbabwe,2009,55.70549
+country/ZWE,Zimbabwe,2010,55.70549
+country/ZWE,Zimbabwe,2011,55.70549
+country/ZWE,Zimbabwe,2012,55.70549
+country/ZWE,Zimbabwe,2013,55.70549
+country/ZWE,Zimbabwe,2014,55.70549
+country/ZWE,Zimbabwe,2015,55.70549
+country/ZWE,Zimbabwe,2016,55.70549
+country/ZWE,Zimbabwe,2017,55.70549
+country/ZWE,Zimbabwe,2018,55.70549
+country/ZWE,Zimbabwe,2019,55.70549
+country/ZWE,Zimbabwe,2020,55.70549
+country/ZWE,Zimbabwe,2021,55.70549
+country/ZWE,Zimbabwe,2022,55.70549

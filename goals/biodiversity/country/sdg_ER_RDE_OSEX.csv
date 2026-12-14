@@ -1,0 +1,151 @@
+place,name,date,value
+country/AUS,Australia,2018,4.668
+country/AUS,Australia,2019,4.677
+country/AUS,Australia,2020,3.948
+country/AUS,Australia,2021,4.088
+country/BEL,Belgium,2013,0.37339
+country/BEL,Belgium,2014,0.35534
+country/BEL,Belgium,2015,0.29857
+country/BEL,Belgium,2016,0.28028
+country/BEL,Belgium,2017,0.26589
+country/BEL,Belgium,2018,0.039
+country/BEL,Belgium,2019,0.122
+country/BEL,Belgium,2020,0.136
+country/BEL,Belgium,2021,0.121
+country/BGR,Bulgaria,2013,0.0869
+country/BGR,Bulgaria,2014,0.06631
+country/BGR,Bulgaria,2015,0.04895
+country/BGR,Bulgaria,2016,0.05712
+country/BGR,Bulgaria,2017,0.06366
+country/BRA,Brazil,2013,0.068
+country/BRA,Brazil,2014,0.04726
+country/BRA,Brazil,2015,0.02374
+country/BRA,Brazil,2016,0.03733
+country/BRA,Brazil,2017,0.03639
+country/CAN,Canada,2013,0.88456
+country/CAN,Canada,2014,0.78075
+country/CAN,Canada,2015,0.6991
+country/CAN,Canada,2016,0.66731
+country/CAN,Canada,2017,0.80792
+country/CHL,Chile,2018,0.013
+country/CHL,Chile,2019,0.015
+country/COD,Congo [DRC],2015,1.11993
+country/COL,Colombia,2013,0.11202
+country/COL,Colombia,2014,0.1637
+country/COL,Colombia,2015,0.11677
+country/COL,Colombia,2016,0.0888
+country/COL,Colombia,2017,0.08323
+country/COL,Colombia,2018,0.049
+country/COL,Colombia,2019,0.05
+country/COL,Colombia,2020,0.041
+country/COL,Colombia,2021,0.046
+country/DEU,Germany,2013,0.3217
+country/DEU,Germany,2014,0.30502
+country/DEU,Germany,2015,0.24607
+country/DEU,Germany,2016,0.25098
+country/DEU,Germany,2017,0.24542
+country/DEU,Germany,2018,0.273
+country/DEU,Germany,2019,0.247
+country/DEU,Germany,2020,0.282
+country/DEU,Germany,2021,0.338
+country/ECU,Ecuador,2013,2.68197
+country/ECU,Ecuador,2014,2.52955
+country/ECU,Ecuador,2020,2.026
+country/ECU,Ecuador,2021,2.964
+country/EGY,Egypt,2022,0.165
+country/ESP,Spain,2016,0.49478
+country/ESP,Spain,2017,0.45241
+country/FIN,Finland,2013,0.31524
+country/FIN,Finland,2014,0.33874
+country/FIN,Finland,2015,0.30814
+country/FIN,Finland,2016,0.31978
+country/FIN,Finland,2017,0.31646
+country/FRA,France,2017,0.52954
+country/FRA,France,2020,0.56
+country/FRA,France,2021,0.579
+country/GBR,United Kingdom,2013,0.66732
+country/GBR,United Kingdom,2014,0.55823
+country/GBR,United Kingdom,2015,0.49393
+country/GBR,United Kingdom,2016,0.5444
+country/GBR,United Kingdom,2017,0.61253
+country/HND,Honduras,2018,0.28
+country/HND,Honduras,2019,0.289
+country/HRV,Croatia,2013,2.92606
+country/IND,India,2013,0.26906
+country/IND,India,2018,0.017
+country/IND,India,2019,0.017
+country/IND,India,2020,0.011
+country/IND,India,2021,0.011
+country/IRL,Ireland,2017,4.80811
+country/IRN,Iran,2015,1.42179
+country/IRN,Iran,2017,0.63322
+country/ITA,Italy,2013,0.36694
+country/ITA,Italy,2014,0.35486
+country/ITA,Italy,2015,0.30667
+country/ITA,Italy,2016,0.30592
+country/ITA,Italy,2017,0.194
+country/JPN,Japan,2013,0.82353
+country/JPN,Japan,2014,0.35975
+country/JPN,Japan,2015,0.45281
+country/JPN,Japan,2016,0.38686
+country/JPN,Japan,2017,0.32965
+country/KOR,South Korea,2013,0.4096
+country/KOR,South Korea,2014,0.37052
+country/KOR,South Korea,2015,0.33064
+country/KOR,South Korea,2016,0.31798
+country/KOR,South Korea,2017,0.25362
+country/KWT,Kuwait,2017,0.97046
+country/MDG,Madagascar,2014,0.32066
+country/MDG,Madagascar,2016,0.30111
+country/MDG,Madagascar,2017,0.29088
+country/MDG,Madagascar,2018,5.808
+country/MDG,Madagascar,2019,0.426
+country/MOZ,Mozambique,2015,5.76922
+country/MUS,Mauritius,2017,0.90417
+country/NLD,Netherlands,2013,0.24938
+country/NLD,Netherlands,2014,0.2361
+country/NLD,Netherlands,2015,0.20488
+country/NLD,Netherlands,2016,0.21217
+country/NLD,Netherlands,2017,0.23503
+country/NOR,Norway,2013,6.98989
+country/NOR,Norway,2015,5.60533
+country/NOR,Norway,2017,5.35469
+country/OMN,Oman,2013,5.04572
+country/OMN,Oman,2014,4.01584
+country/OMN,Oman,2015,3.36762
+country/OMN,Oman,2016,3.19238
+country/OMN,Oman,2017,3.79217
+country/PER,Peru,2013,9.50057
+country/PER,Peru,2014,8.57239
+country/PER,Peru,2015,6.78805
+country/PER,Peru,2016,5.81456
+country/POL,Poland,2013,0.17224
+country/POL,Poland,2014,0.18258
+country/POL,Poland,2015,0.12176
+country/POL,Poland,2016,0.1196
+country/POL,Poland,2017,0.11541
+country/PRT,Portugal,2014,2.20526
+country/PRT,Portugal,2015,2.50724
+country/PRT,Portugal,2016,2.39374
+country/RUS,Russia,2013,0.13484
+country/RUS,Russia,2014,0.14774
+country/RUS,Russia,2016,0.10333
+country/RUS,Russia,2017,0.14042
+country/SLV,El Salvador,2019,0.17
+country/SLV,El Salvador,2020,0.194
+country/SLV,El Salvador,2021,0.194
+country/TUR,Turkey,2013,0.07806
+country/TUR,Turkey,2014,0.08081
+country/TUR,Turkey,2015,0.05074
+country/TUR,Turkey,2016,0.04463
+country/TUR,Turkey,2017,0.03682
+country/TUR,Turkey,2018,0.905
+country/TUR,Turkey,2019,1.226
+country/TUR,Turkey,2020,0.997
+country/USA,United States,2013,2.74433
+country/USA,United States,2014,2.58866
+country/USA,United States,2015,2.4622
+country/USA,United States,2016,2.41503
+country/VEN,Venezuela,2018,0.066
+country/VEN,Venezuela,2019,0.054
+country/ZAF,South Africa,2017,2.35462

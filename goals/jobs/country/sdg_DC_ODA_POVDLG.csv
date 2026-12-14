@@ -1,0 +1,683 @@
+place,name,date,value
+country/ARE,United Arab Emirates,2009,0.1233
+country/ARE,United Arab Emirates,2010,0.0135
+country/ARE,United Arab Emirates,2011,0.0114
+country/ARE,United Arab Emirates,2012,0.0153
+country/ARE,United Arab Emirates,2013,0.0215
+country/ARE,United Arab Emirates,2014,0.0321
+country/ARE,United Arab Emirates,2015,0.0271
+country/ARE,United Arab Emirates,2016,0.0895
+country/ARE,United Arab Emirates,2017,0.0273
+country/ARE,United Arab Emirates,2018,0.0249
+country/ARE,United Arab Emirates,2019,0.0656
+country/ARE,United Arab Emirates,2020,0.0193
+country/ARE,United Arab Emirates,2021,0.0926
+country/ARE,United Arab Emirates,2022,0.0568
+country/AUS,Australia,2000,0.0678
+country/AUS,Australia,2001,0.0427
+country/AUS,Australia,2002,0.0351
+country/AUS,Australia,2003,0.027
+country/AUS,Australia,2004,0.0238
+country/AUS,Australia,2005,0.0281
+country/AUS,Australia,2006,0.0177
+country/AUS,Australia,2007,0.0214
+country/AUS,Australia,2008,0.0318
+country/AUS,Australia,2009,0.0266
+country/AUS,Australia,2010,0.0329
+country/AUS,Australia,2011,0.0376
+country/AUS,Australia,2012,0.0383
+country/AUS,Australia,2013,0.0321
+country/AUS,Australia,2014,0.0307
+country/AUS,Australia,2015,0.0325
+country/AUS,Australia,2016,0.023
+country/AUS,Australia,2017,0.0235
+country/AUS,Australia,2018,0.0296
+country/AUS,Australia,2019,0.022
+country/AUS,Australia,2020,0.0318
+country/AUS,Australia,2021,0.0515
+country/AUS,Australia,2022,0.0287
+country/AUT,Austria,2000,0.0077
+country/AUT,Austria,2001,0.0069
+country/AUT,Austria,2002,0.0057
+country/AUT,Austria,2003,0.0075
+country/AUT,Austria,2004,0.0073
+country/AUT,Austria,2005,0.008
+country/AUT,Austria,2006,0.0078
+country/AUT,Austria,2007,0.009
+country/AUT,Austria,2008,0.0082
+country/AUT,Austria,2009,0.0082
+country/AUT,Austria,2010,0.0071
+country/AUT,Austria,2011,0.0066
+country/AUT,Austria,2012,0.0073
+country/AUT,Austria,2013,0.0062
+country/AUT,Austria,2014,0.0086
+country/AUT,Austria,2015,0.0057
+country/AUT,Austria,2016,0.0053
+country/AUT,Austria,2017,0.0045
+country/AUT,Austria,2018,0.0056
+country/AUT,Austria,2019,0.0046
+country/AUT,Austria,2020,0.0057
+country/AUT,Austria,2021,0.0152
+country/AUT,Austria,2022,0.0122
+country/AZE,Azerbaijan,2014,0.0013
+country/AZE,Azerbaijan,2016,0.0004
+country/AZE,Azerbaijan,2018,0.0002
+country/AZE,Azerbaijan,2019,0.0047
+country/AZE,Azerbaijan,2020,0.0549
+country/BEL,Belgium,2000,0.0286
+country/BEL,Belgium,2001,0.0325
+country/BEL,Belgium,2002,0.0363
+country/BEL,Belgium,2003,0.0323
+country/BEL,Belgium,2004,0.0299
+country/BEL,Belgium,2005,0.0269
+country/BEL,Belgium,2006,0.0356
+country/BEL,Belgium,2007,0.03
+country/BEL,Belgium,2008,0.0316
+country/BEL,Belgium,2009,0.0303
+country/BEL,Belgium,2010,0.0345
+country/BEL,Belgium,2011,0.0315
+country/BEL,Belgium,2012,0.0274
+country/BEL,Belgium,2013,0.0234
+country/BEL,Belgium,2014,0.0265
+country/BEL,Belgium,2015,0.0215
+country/BEL,Belgium,2016,0.0233
+country/BEL,Belgium,2017,0.0199
+country/BEL,Belgium,2018,0.0187
+country/BEL,Belgium,2019,0.0191
+country/BEL,Belgium,2020,0.019
+country/BEL,Belgium,2021,0.0235
+country/BEL,Belgium,2022,0.02
+country/BGR,Bulgaria,2022,0.0243
+country/CAN,Canada,2000,0.0236
+country/CAN,Canada,2001,0.023
+country/CAN,Canada,2002,0.0107
+country/CAN,Canada,2003,0.0157
+country/CAN,Canada,2004,0.0234
+country/CAN,Canada,2005,0.03
+country/CAN,Canada,2006,0.0228
+country/CAN,Canada,2007,0.0346
+country/CAN,Canada,2008,0.0406
+country/CAN,Canada,2009,0.0387
+country/CAN,Canada,2010,0.0364
+country/CAN,Canada,2011,0.041
+country/CAN,Canada,2012,0.0409
+country/CAN,Canada,2013,0.0422
+country/CAN,Canada,2014,0.0317
+country/CAN,Canada,2015,0.0301
+country/CAN,Canada,2016,0.0303
+country/CAN,Canada,2017,0.0277
+country/CAN,Canada,2018,0.0261
+country/CAN,Canada,2019,0.0217
+country/CAN,Canada,2020,0.0275
+country/CAN,Canada,2021,0.0695
+country/CAN,Canada,2022,0.0521
+country/CHE,Switzerland,2000,0.0425
+country/CHE,Switzerland,2001,0.0377
+country/CHE,Switzerland,2002,0.0331
+country/CHE,Switzerland,2003,0.0238
+country/CHE,Switzerland,2004,0.0213
+country/CHE,Switzerland,2005,0.014
+country/CHE,Switzerland,2006,0.0131
+country/CHE,Switzerland,2007,0.0144
+country/CHE,Switzerland,2008,0.0184
+country/CHE,Switzerland,2009,0.0183
+country/CHE,Switzerland,2010,0.0146
+country/CHE,Switzerland,2011,0.0293
+country/CHE,Switzerland,2012,0.0345
+country/CHE,Switzerland,2013,0.0341
+country/CHE,Switzerland,2014,0.0463
+country/CHE,Switzerland,2015,0.0435
+country/CHE,Switzerland,2016,0.0346
+country/CHE,Switzerland,2017,0.0311
+country/CHE,Switzerland,2018,0.0287
+country/CHE,Switzerland,2019,0.0323
+country/CHE,Switzerland,2020,0.044
+country/CHE,Switzerland,2021,0.0642
+country/CHE,Switzerland,2022,0.0344
+country/CYP,Cyprus,2020,0.0013
+country/CYP,Cyprus,2021,0.0092
+country/CYP,Cyprus,2022,0.0026
+country/CZE,Czech Republic,2011,0.0048
+country/CZE,Czech Republic,2012,0.005
+country/CZE,Czech Republic,2013,0.0039
+country/CZE,Czech Republic,2014,0.0032
+country/CZE,Czech Republic,2015,0.0029
+country/CZE,Czech Republic,2016,0.0025
+country/CZE,Czech Republic,2017,0.006
+country/CZE,Czech Republic,2018,0.0022
+country/CZE,Czech Republic,2019,0.003
+country/CZE,Czech Republic,2020,0.0051
+country/CZE,Czech Republic,2021,0.0091
+country/CZE,Czech Republic,2022,0.006
+country/DEU,Germany,2000,0.0179
+country/DEU,Germany,2001,0.0152
+country/DEU,Germany,2002,0.0128
+country/DEU,Germany,2003,0.016
+country/DEU,Germany,2004,0.0163
+country/DEU,Germany,2005,0.0175
+country/DEU,Germany,2006,0.0165
+country/DEU,Germany,2007,0.0168
+country/DEU,Germany,2008,0.0172
+country/DEU,Germany,2009,0.0199
+country/DEU,Germany,2010,0.0222
+country/DEU,Germany,2011,0.0206
+country/DEU,Germany,2012,0.0222
+country/DEU,Germany,2013,0.0191
+country/DEU,Germany,2014,0.0201
+country/DEU,Germany,2015,0.0221
+country/DEU,Germany,2016,0.0329
+country/DEU,Germany,2017,0.0308
+country/DEU,Germany,2018,0.032
+country/DEU,Germany,2019,0.0386
+country/DEU,Germany,2020,0.0778
+country/DEU,Germany,2021,0.0795
+country/DEU,Germany,2022,0.0847
+country/DNK,Denmark,2000,0.0655
+country/DNK,Denmark,2001,0.0217
+country/DNK,Denmark,2003,0.0347
+country/DNK,Denmark,2004,0.0438
+country/DNK,Denmark,2005,0.05
+country/DNK,Denmark,2006,0.0544
+country/DNK,Denmark,2007,0.0493
+country/DNK,Denmark,2008,0.0466
+country/DNK,Denmark,2009,0.0547
+country/DNK,Denmark,2010,0.0734
+country/DNK,Denmark,2011,0.0634
+country/DNK,Denmark,2012,0.0451
+country/DNK,Denmark,2013,0.0455
+country/DNK,Denmark,2014,0.0642
+country/DNK,Denmark,2015,0.0382
+country/DNK,Denmark,2016,0.0369
+country/DNK,Denmark,2017,0.0288
+country/DNK,Denmark,2018,0.0389
+country/DNK,Denmark,2019,0.0283
+country/DNK,Denmark,2020,0.0304
+country/DNK,Denmark,2021,0.0624
+country/DNK,Denmark,2022,0.0308
+country/ESP,Spain,2000,0.0114
+country/ESP,Spain,2001,0.0136
+country/ESP,Spain,2002,0.0161
+country/ESP,Spain,2003,0.0163
+country/ESP,Spain,2004,0.0147
+country/ESP,Spain,2005,0.0166
+country/ESP,Spain,2006,0.0191
+country/ESP,Spain,2007,0.0326
+country/ESP,Spain,2008,0.0699
+country/ESP,Spain,2009,0.0757
+country/ESP,Spain,2010,0.0444
+country/ESP,Spain,2011,0.0164
+country/ESP,Spain,2012,0.0081
+country/ESP,Spain,2013,0.0091
+country/ESP,Spain,2014,0.0059
+country/ESP,Spain,2015,0.0041
+country/ESP,Spain,2016,0.0044
+country/ESP,Spain,2017,0.0042
+country/ESP,Spain,2018,0.0066
+country/ESP,Spain,2019,0.0038
+country/ESP,Spain,2020,0.0083
+country/ESP,Spain,2021,0.0333
+country/ESP,Spain,2022,0.0196
+country/EST,Estonia,2013,0.0003
+country/EST,Estonia,2014,0.0007
+country/EST,Estonia,2015,0.0003
+country/EST,Estonia,2016,0.0004
+country/EST,Estonia,2017,0.0002
+country/EST,Estonia,2018,0.0003
+country/EST,Estonia,2019,0.0006
+country/EST,Estonia,2020,0.003
+country/EST,Estonia,2021,0.0089
+country/EST,Estonia,2022,0.0004
+country/FIN,Finland,2000,0.0168
+country/FIN,Finland,2001,0.0216
+country/FIN,Finland,2002,0.022
+country/FIN,Finland,2003,0.0191
+country/FIN,Finland,2006,0.0214
+country/FIN,Finland,2007,0.0202
+country/FIN,Finland,2008,0.0213
+country/FIN,Finland,2009,0.0229
+country/FIN,Finland,2010,0.025
+country/FIN,Finland,2011,0.0224
+country/FIN,Finland,2012,0.0311
+country/FIN,Finland,2013,0.0321
+country/FIN,Finland,2014,0.0374
+country/FIN,Finland,2015,0.0384
+country/FIN,Finland,2016,0.0291
+country/FIN,Finland,2017,0.0217
+country/FIN,Finland,2018,0.0179
+country/FIN,Finland,2019,0.0182
+country/FIN,Finland,2020,0.0216
+country/FIN,Finland,2021,0.0298
+country/FIN,Finland,2022,0.0241
+country/FRA,France,2000,0.0061
+country/FRA,France,2001,0.0056
+country/FRA,France,2002,0.0052
+country/FRA,France,2003,0.0068
+country/FRA,France,2004,0.0064
+country/FRA,France,2005,0.0047
+country/FRA,France,2006,0.0091
+country/FRA,France,2007,0.0125
+country/FRA,France,2008,0.0258
+country/FRA,France,2009,0.0261
+country/FRA,France,2010,0.0252
+country/FRA,France,2011,0.0128
+country/FRA,France,2012,0.0135
+country/FRA,France,2013,0.0126
+country/FRA,France,2014,0.0095
+country/FRA,France,2015,0.0089
+country/FRA,France,2016,0.0085
+country/FRA,France,2017,0.0098
+country/FRA,France,2018,0.0116
+country/FRA,France,2019,0.0116
+country/FRA,France,2020,0.0175
+country/FRA,France,2021,0.0285
+country/FRA,France,2022,0.0285
+country/GBR,United Kingdom,2000,0.042
+country/GBR,United Kingdom,2001,0.0238
+country/GBR,United Kingdom,2002,0.0242
+country/GBR,United Kingdom,2003,0.0206
+country/GBR,United Kingdom,2004,0.0217
+country/GBR,United Kingdom,2005,0.0264
+country/GBR,United Kingdom,2006,0.0368
+country/GBR,United Kingdom,2007,0.0364
+country/GBR,United Kingdom,2008,0.024
+country/GBR,United Kingdom,2009,0.0383
+country/GBR,United Kingdom,2010,0.0436
+country/GBR,United Kingdom,2011,0.0577
+country/GBR,United Kingdom,2012,0.0564
+country/GBR,United Kingdom,2013,0.0729
+country/GBR,United Kingdom,2014,0.0596
+country/GBR,United Kingdom,2015,0.0508
+country/GBR,United Kingdom,2016,0.0603
+country/GBR,United Kingdom,2017,0.051
+country/GBR,United Kingdom,2018,0.044
+country/GBR,United Kingdom,2019,0.0501
+country/GBR,United Kingdom,2020,0.0512
+country/GBR,United Kingdom,2021,0.0248
+country/GBR,United Kingdom,2022,0.0243
+country/GRC,Greece,2002,0.0018
+country/GRC,Greece,2003,0.0251
+country/GRC,Greece,2004,0.0097
+country/GRC,Greece,2005,0.0123
+country/GRC,Greece,2006,0.0094
+country/GRC,Greece,2007,0.0092
+country/GRC,Greece,2008,0.0027
+country/GRC,Greece,2009,0.0062
+country/GRC,Greece,2010,0.0032
+country/GRC,Greece,2011,0
+country/GRC,Greece,2012,0
+country/GRC,Greece,2013,0
+country/GRC,Greece,2014,0
+country/GRC,Greece,2017,0.0006
+country/GRC,Greece,2018,0.0006
+country/GRC,Greece,2019,0.0006
+country/GRC,Greece,2021,0.0135
+country/GRC,Greece,2022,0.0092
+country/HRV,Croatia,2017,0.0127
+country/HRV,Croatia,2018,0.0121
+country/HRV,Croatia,2019,0.0118
+country/HRV,Croatia,2020,0.0149
+country/HRV,Croatia,2021,0.0253
+country/HRV,Croatia,2022,0.0223
+country/HUN,Hungary,2014,0.001
+country/HUN,Hungary,2015,0.0042
+country/HUN,Hungary,2016,0.0022
+country/HUN,Hungary,2017,0.0024
+country/HUN,Hungary,2018,0.0227
+country/HUN,Hungary,2019,0.0104
+country/HUN,Hungary,2020,0.0177
+country/HUN,Hungary,2021,0.046
+country/HUN,Hungary,2022,0.0329
+country/IRL,Ireland,2000,0.0253
+country/IRL,Ireland,2001,0.0308
+country/IRL,Ireland,2002,0.0542
+country/IRL,Ireland,2003,0.0531
+country/IRL,Ireland,2004,0.0622
+country/IRL,Ireland,2005,0.0611
+country/IRL,Ireland,2006,0.0627
+country/IRL,Ireland,2007,0.0578
+country/IRL,Ireland,2008,0.0579
+country/IRL,Ireland,2009,0.0692
+country/IRL,Ireland,2010,0.048
+country/IRL,Ireland,2011,0.0653
+country/IRL,Ireland,2012,0.0473
+country/IRL,Ireland,2013,0.0434
+country/IRL,Ireland,2014,0.0432
+country/IRL,Ireland,2015,0.03
+country/IRL,Ireland,2016,0.0163
+country/IRL,Ireland,2017,0.0192
+country/IRL,Ireland,2018,0.0202
+country/IRL,Ireland,2019,0.0214
+country/IRL,Ireland,2020,0.0245
+country/IRL,Ireland,2021,0.0275
+country/IRL,Ireland,2022,0.0246
+country/ISL,Iceland,2011,0.0375
+country/ISL,Iceland,2012,0.0465
+country/ISL,Iceland,2013,0.0608
+country/ISL,Iceland,2014,0.0551
+country/ISL,Iceland,2015,0.0603
+country/ISL,Iceland,2016,0.0536
+country/ISL,Iceland,2017,0.0447
+country/ISL,Iceland,2018,0.0458
+country/ISL,Iceland,2019,0.0396
+country/ISL,Iceland,2020,0.0646
+country/ISL,Iceland,2021,0.057
+country/ISL,Iceland,2022,0.0526
+country/ISR,Israel,2022,0.0192
+country/ITA,Italy,2000,0.0065
+country/ITA,Italy,2001,0.0091
+country/ITA,Italy,2002,0.0037
+country/ITA,Italy,2003,0.0034
+country/ITA,Italy,2004,0.0052
+country/ITA,Italy,2005,0.0027
+country/ITA,Italy,2006,0.0029
+country/ITA,Italy,2007,0.0046
+country/ITA,Italy,2008,0.0056
+country/ITA,Italy,2009,0.0058
+country/ITA,Italy,2010,0.0036
+country/ITA,Italy,2011,0.004
+country/ITA,Italy,2012,0.0023
+country/ITA,Italy,2013,0.0022
+country/ITA,Italy,2014,0.0031
+country/ITA,Italy,2015,0.0037
+country/ITA,Italy,2016,0.0048
+country/ITA,Italy,2017,0.0066
+country/ITA,Italy,2018,0.0038
+country/ITA,Italy,2019,0.0039
+country/ITA,Italy,2020,0.0056
+country/ITA,Italy,2021,0.0149
+country/ITA,Italy,2022,0.0193
+country/JPN,Japan,2000,0.0061
+country/JPN,Japan,2001,0.0084
+country/JPN,Japan,2002,0.0068
+country/JPN,Japan,2003,0.0108
+country/JPN,Japan,2004,0.0091
+country/JPN,Japan,2005,0.0097
+country/JPN,Japan,2006,0.0128
+country/JPN,Japan,2007,0.0141
+country/JPN,Japan,2008,0.0152
+country/JPN,Japan,2009,0.0166
+country/JPN,Japan,2010,0.0173
+country/JPN,Japan,2011,0.0136
+country/JPN,Japan,2012,0.0159
+country/JPN,Japan,2013,0.0155
+country/JPN,Japan,2014,0.0129
+country/JPN,Japan,2015,0.0121
+country/JPN,Japan,2016,0.0109
+country/JPN,Japan,2017,0.0112
+country/JPN,Japan,2018,0.0104
+country/JPN,Japan,2019,0.0114
+country/JPN,Japan,2020,0.0254
+country/JPN,Japan,2021,0.0247
+country/JPN,Japan,2022,0.0306
+country/KAZ,Kazakhstan,2013,0.0002
+country/KAZ,Kazakhstan,2014,0.002
+country/KAZ,Kazakhstan,2015,0
+country/KAZ,Kazakhstan,2016,0
+country/KAZ,Kazakhstan,2017,0.0005
+country/KAZ,Kazakhstan,2018,0.0005
+country/KAZ,Kazakhstan,2019,0.0004
+country/KAZ,Kazakhstan,2020,0.0012
+country/KAZ,Kazakhstan,2021,0.0002
+country/KAZ,Kazakhstan,2022,0.0012
+country/KOR,South Korea,2006,0.0026
+country/KOR,South Korea,2007,0.004
+country/KOR,South Korea,2008,0.0055
+country/KOR,South Korea,2009,0.0088
+country/KOR,South Korea,2010,0.0096
+country/KOR,South Korea,2011,0.0077
+country/KOR,South Korea,2012,0.0082
+country/KOR,South Korea,2013,0.0076
+country/KOR,South Korea,2014,0.008
+country/KOR,South Korea,2015,0.0089
+country/KOR,South Korea,2016,0.009
+country/KOR,South Korea,2017,0.0099
+country/KOR,South Korea,2018,0.0098
+country/KOR,South Korea,2019,0.009
+country/KOR,South Korea,2020,0.0151
+country/KOR,South Korea,2021,0.0159
+country/KOR,South Korea,2022,0.0178
+country/KWT,Kuwait,2016,0.0008
+country/KWT,Kuwait,2017,0.0122
+country/KWT,Kuwait,2019,0.0207
+country/KWT,Kuwait,2020,0.0002
+country/KWT,Kuwait,2021,0.0007
+country/KWT,Kuwait,2022,0.0114
+country/LTU,Lithuania,2014,0.0001
+country/LTU,Lithuania,2015,0.0002
+country/LTU,Lithuania,2016,0
+country/LTU,Lithuania,2017,0.0002
+country/LTU,Lithuania,2018,0.0001
+country/LTU,Lithuania,2019,0.0002
+country/LTU,Lithuania,2020,0.0004
+country/LTU,Lithuania,2021,0.0061
+country/LTU,Lithuania,2022,0.0034
+country/LUX,Luxembourg,2001,0.1132
+country/LUX,Luxembourg,2003,0.01
+country/LUX,Luxembourg,2004,0.1457
+country/LUX,Luxembourg,2005,0.1148
+country/LUX,Luxembourg,2006,0.1251
+country/LUX,Luxembourg,2007,0.1406
+country/LUX,Luxembourg,2008,0.1402
+country/LUX,Luxembourg,2009,0.1553
+country/LUX,Luxembourg,2010,0.1746
+country/LUX,Luxembourg,2011,0.1299
+country/LUX,Luxembourg,2012,0.1194
+country/LUX,Luxembourg,2013,0.1234
+country/LUX,Luxembourg,2014,0.1634
+country/LUX,Luxembourg,2015,0.1147
+country/LUX,Luxembourg,2016,0.0698
+country/LUX,Luxembourg,2017,0.0934
+country/LUX,Luxembourg,2018,0.0907
+country/LUX,Luxembourg,2019,0.119
+country/LUX,Luxembourg,2020,0.0924
+country/LUX,Luxembourg,2021,0.0919
+country/LUX,Luxembourg,2022,0.0987
+country/LVA,Latvia,2017,0
+country/LVA,Latvia,2018,0
+country/LVA,Latvia,2019,0
+country/LVA,Latvia,2020,0.0005
+country/LVA,Latvia,2021,0.0058
+country/LVA,Latvia,2022,0.0225
+country/MLT,Malta,2015,0.0007
+country/MLT,Malta,2016,0.0013
+country/MLT,Malta,2017,0.0018
+country/MLT,Malta,2021,0.0173
+country/MLT,Malta,2022,0.0102
+country/NLD,Netherlands,2000,0.0586
+country/NLD,Netherlands,2001,0.1115
+country/NLD,Netherlands,2002,0.0742
+country/NLD,Netherlands,2003,0.0591
+country/NLD,Netherlands,2004,0.0551
+country/NLD,Netherlands,2005,0.0535
+country/NLD,Netherlands,2006,0.0949
+country/NLD,Netherlands,2007,0.1178
+country/NLD,Netherlands,2008,0.1109
+country/NLD,Netherlands,2009,0.0853
+country/NLD,Netherlands,2010,0.0799
+country/NLD,Netherlands,2011,0.0648
+country/NLD,Netherlands,2012,0.0495
+country/NLD,Netherlands,2013,0.0427
+country/NLD,Netherlands,2014,0.0372
+country/NLD,Netherlands,2015,0.0316
+country/NLD,Netherlands,2016,0.034
+country/NLD,Netherlands,2017,0.0327
+country/NLD,Netherlands,2018,0.0468
+country/NLD,Netherlands,2019,0.0312
+country/NLD,Netherlands,2020,0.0406
+country/NLD,Netherlands,2021,0.0406
+country/NLD,Netherlands,2022,0.0439
+country/NOR,Norway,2000,0.0282
+country/NOR,Norway,2001,0.0473
+country/NOR,Norway,2002,0.0545
+country/NOR,Norway,2003,0.0427
+country/NOR,Norway,2004,0.0643
+country/NOR,Norway,2005,0.072
+country/NOR,Norway,2006,0.0599
+country/NOR,Norway,2007,0.0709
+country/NOR,Norway,2008,0.0739
+country/NOR,Norway,2009,0.0894
+country/NOR,Norway,2010,0.0669
+country/NOR,Norway,2011,0.057
+country/NOR,Norway,2012,0.0543
+country/NOR,Norway,2013,0.0537
+country/NOR,Norway,2014,0.0597
+country/NOR,Norway,2015,0.0763
+country/NOR,Norway,2016,0.1086
+country/NOR,Norway,2017,0.103
+country/NOR,Norway,2018,0.0939
+country/NOR,Norway,2019,0.0978
+country/NOR,Norway,2020,0.1451
+country/NOR,Norway,2021,0.1403
+country/NOR,Norway,2022,0.0535
+country/NZL,New Zealand,2002,0.0162
+country/NZL,New Zealand,2003,0.0143
+country/NZL,New Zealand,2004,0.0205
+country/NZL,New Zealand,2005,0.025
+country/NZL,New Zealand,2006,0.029
+country/NZL,New Zealand,2007,0.0209
+country/NZL,New Zealand,2008,0.0296
+country/NZL,New Zealand,2009,0.0273
+country/NZL,New Zealand,2010,0.0319
+country/NZL,New Zealand,2011,0.0248
+country/NZL,New Zealand,2012,0.0269
+country/NZL,New Zealand,2013,0.0229
+country/NZL,New Zealand,2014,0.0214
+country/NZL,New Zealand,2015,0.0224
+country/NZL,New Zealand,2016,0.0147
+country/NZL,New Zealand,2017,0.0133
+country/NZL,New Zealand,2018,0.0171
+country/NZL,New Zealand,2019,0.0148
+country/NZL,New Zealand,2020,0.0268
+country/NZL,New Zealand,2021,0.0329
+country/NZL,New Zealand,2022,0.0276
+country/POL,Poland,2013,0.0005
+country/POL,Poland,2014,0.0005
+country/POL,Poland,2015,0.0005
+country/POL,Poland,2016,0.0007
+country/POL,Poland,2017,0.002
+country/POL,Poland,2018,0.0005
+country/POL,Poland,2019,0.0004
+country/POL,Poland,2020,0.0004
+country/POL,Poland,2021,0.009
+country/POL,Poland,2022,0.0024
+country/PRT,Portugal,2000,0.0036
+country/PRT,Portugal,2001,0.0051
+country/PRT,Portugal,2002,0.0045
+country/PRT,Portugal,2003,0.0031
+country/PRT,Portugal,2004,0.0042
+country/PRT,Portugal,2005,0.0044
+country/PRT,Portugal,2006,0.0047
+country/PRT,Portugal,2007,0.0048
+country/PRT,Portugal,2008,0.0028
+country/PRT,Portugal,2009,0.0046
+country/PRT,Portugal,2010,0.0068
+country/PRT,Portugal,2011,0.005
+country/PRT,Portugal,2012,0.0048
+country/PRT,Portugal,2013,0.0038
+country/PRT,Portugal,2014,0.0041
+country/PRT,Portugal,2015,0.0046
+country/PRT,Portugal,2016,0.0046
+country/PRT,Portugal,2017,0.0063
+country/PRT,Portugal,2018,0.0068
+country/PRT,Portugal,2019,0.0058
+country/PRT,Portugal,2020,0.0052
+country/PRT,Portugal,2021,0.0182
+country/PRT,Portugal,2022,0.0129
+country/QAT,Qatar,2019,0.0039
+country/QAT,Qatar,2020,0.036
+country/QAT,Qatar,2021,0.0299
+country/QAT,Qatar,2022,0.039
+country/ROU,Romania,2014,0.0003
+country/ROU,Romania,2015,0
+country/ROU,Romania,2016,0
+country/ROU,Romania,2017,0
+country/ROU,Romania,2018,0
+country/ROU,Romania,2019,0
+country/ROU,Romania,2020,0.0024
+country/ROU,Romania,2021,0.0033
+country/ROU,Romania,2022,0
+country/RUS,Russia,2019,0.0042
+country/RUS,Russia,2020,0.0071
+country/SAU,Saudi Arabia,2018,0.0105
+country/SAU,Saudi Arabia,2019,0.0128
+country/SAU,Saudi Arabia,2020,0.0538
+country/SAU,Saudi Arabia,2021,0.0268
+country/SAU,Saudi Arabia,2022,0.0224
+country/SVK,Slovakia,2013,0.0009
+country/SVK,Slovakia,2014,0.0004
+country/SVK,Slovakia,2015,0.0009
+country/SVK,Slovakia,2016,0.0015
+country/SVK,Slovakia,2017,0.0047
+country/SVK,Slovakia,2018,0.0028
+country/SVK,Slovakia,2019,0.0013
+country/SVK,Slovakia,2020,0.0026
+country/SVK,Slovakia,2021,0.013
+country/SVK,Slovakia,2022,0.0155
+country/SVN,Slovenia,2010,0.0041
+country/SVN,Slovenia,2011,0.0027
+country/SVN,Slovenia,2012,0.0043
+country/SVN,Slovenia,2013,0.0019
+country/SVN,Slovenia,2014,0.003
+country/SVN,Slovenia,2015,0.0033
+country/SVN,Slovenia,2016,0.0069
+country/SVN,Slovenia,2017,0.0077
+country/SVN,Slovenia,2018,0.0043
+country/SVN,Slovenia,2019,0.0073
+country/SVN,Slovenia,2020,0.0036
+country/SVN,Slovenia,2021,0.0236
+country/SVN,Slovenia,2022,0.0106
+country/SWE,Sweden,2000,0.0355
+country/SWE,Sweden,2001,0.0382
+country/SWE,Sweden,2002,0.0285
+country/SWE,Sweden,2003,0.0373
+country/SWE,Sweden,2004,0.045
+country/SWE,Sweden,2005,0.0387
+country/SWE,Sweden,2006,0.0521
+country/SWE,Sweden,2007,0.0458
+country/SWE,Sweden,2008,0.0571
+country/SWE,Sweden,2009,0.0571
+country/SWE,Sweden,2010,0.048
+country/SWE,Sweden,2011,0.0462
+country/SWE,Sweden,2012,0.0476
+country/SWE,Sweden,2013,0.0503
+country/SWE,Sweden,2014,0.0491
+country/SWE,Sweden,2015,0.0309
+country/SWE,Sweden,2016,0.0347
+country/SWE,Sweden,2017,0.0411
+country/SWE,Sweden,2018,0.0599
+country/SWE,Sweden,2019,0.0497
+country/SWE,Sweden,2020,0.063
+country/SWE,Sweden,2021,0.0606
+country/SWE,Sweden,2022,0.0558
+country/THA,Thailand,2022,0.001
+country/TUR,Turkey,2015,0.0001
+country/TUR,Turkey,2016,0.0005
+country/TUR,Turkey,2017,0.0015
+country/TUR,Turkey,2018,0.0046
+country/TUR,Turkey,2019,0.0036
+country/TUR,Turkey,2020,0.0058
+country/TUR,Turkey,2021,0.0038
+country/TUR,Turkey,2022,0.012
+country/USA,United States,2000,0.0158
+country/USA,United States,2001,0.0185
+country/USA,United States,2002,0.0133
+country/USA,United States,2003,0.0162
+country/USA,United States,2004,0.0189
+country/USA,United States,2005,0.0259
+country/USA,United States,2006,0.0214
+country/USA,United States,2007,0.0184
+country/USA,United States,2008,0.0151
+country/USA,United States,2009,0.0168
+country/USA,United States,2010,0.0189
+country/USA,United States,2011,0.0192
+country/USA,United States,2012,0.0182
+country/USA,United States,2013,0.0169
+country/USA,United States,2014,0.0181
+country/USA,United States,2015,0.0201
+country/USA,United States,2016,0.0215
+country/USA,United States,2017,0.0226
+country/USA,United States,2018,0.0202
+country/USA,United States,2019,0.0172
+country/USA,United States,2020,0.0173
+country/USA,United States,2021,0.0193
+country/USA,United States,2022,0.0243

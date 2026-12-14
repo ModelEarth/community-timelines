@@ -1,0 +1,21 @@
+dcid,title,file,rows,places,first_date,last_date,data_type,unit,source,provenance_url,status
+sdg/NY_GDP_MKTP_KD_ZG,Annual GDP growth,country/sdg_NY_GDP_MKTP_KD_ZG.csv,4688,212,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/FP_CPI_TOTL_ZG,"Annual inflation, consumer prices",country/sdg_FP_CPI_TOTL_ZG.csv,4095,191,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/FM_LBL_BMNY_ZG,Annual broad money growth,country/sdg_FM_LBL_BMNY_ZG.csv,3542,165,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/NE_EXP_GNFS_KD_ZG,Annual growth of exports of goods and services,country/sdg_NE_EXP_GNFS_KD_ZG.csv,3525,171,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/NE_IMP_GNFS_KD_ZG,Annual growth of imports of goods and services,country/sdg_NE_IMP_GNFS_KD_ZG.csv,3525,171,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/NE_CON_PRVT_KD_ZG,Annual growth of households and NPISHs final consumption expenditure,country/sdg_NE_CON_PRVT_KD_ZG.csv,3444,167,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/NE_CON_GOVT_KD_ZG,Annual growth of the general government final consumption expenditure,country/sdg_NE_CON_GOVT_KD_ZG.csv,3388,164,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/NE_GDI_TOTL_KD_ZG,Annual growth of the gross capital formation,country/sdg_NE_GDI_TOTL_KD_ZG.csv,3275,160,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/FB_BNK_CAPA_ZS,Bank capital to assests ratio,country/sdg_FB_BNK_CAPA_ZS.csv,1915,146,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/FM_LBL_BMNY_IR_ZS,Broad money to total reserves ratio,country/sdg_FM_LBL_BMNY_IR_ZS.csv,3308,156,2000,2022,Float,SDG_RATIO,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/GC_BAL_CASH_GD_ZS,Cash surplus/deficit as a proportion of GDP,country/sdg_GC_BAL_CASH_GD_ZS.csv,2554,150,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/BN_CAB_XOKA_GD_ZS,Current account balance as a proportion of GDP,country/sdg_BN_CAB_XOKA_GD_ZS.csv,4016,194,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/PA_NUS_ATLS,DEC alternative conversion factor,country/sdg_PA_NUS_ATLS.csv,4806,212,2000,2022,Float,SDG_RATIO,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/DT_DOD_DECT_GN_ZS,External debt stocks as a proportion of GNI,country/sdg_DT_DOD_DECT_GN_ZS.csv,2732,124,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/BX_KLT_DINV_WD_GD_ZS,"Foreign direct investment, net inflows, as a proportion of GDP",country/sdg_BX_KLT_DINV_WD_GD_ZS.csv,4392,198,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/DP_DOD_DLD2_CR_CG_Z1,"Gross public sector debt, Central Government, as a proportion of GDP",country/sdg_DP_DOD_DLD2_CR_CG_Z1.csv,905,47,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/TG_VAL_TOTL_GD_ZS,Merchandise trade as a proportion of GDP,country/sdg_TG_VAL_TOTL_GD_ZS.csv,4526,204,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/BN_KLT_PTXL_CD,"Portfolio investment, net",country/sdg_BN_KLT_PTXL_CD.csv,3646,186,2000,2022,Integer,SDG_CU_USD,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/GC_TAX_TOTL_GD_ZS,Tax revenue as a proportion of GDP,country/sdg_GC_TAX_TOTL_GD_ZS.csv,2626,152,2000,2022,Percentage,SDG_PERCENT,,https://unstats.un.org/sdgs/dataportal,ok
+sdg/FI_RES_TOTL_MO,Total reserves in months of imports,country/sdg_FI_RES_TOTL_MO.csv,3626,172,2000,2022,Float,SDG_RATIO,,https://unstats.un.org/sdgs/dataportal,ok

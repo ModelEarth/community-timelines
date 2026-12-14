@@ -1,0 +1,1158 @@
+place,name,date,value
+country/AFG,Afghanistan,2010,75
+country/AFG,Afghanistan,2011,20
+country/AFG,Afghanistan,2012,36
+country/AFG,Afghanistan,2013,46
+country/AFG,Afghanistan,2014,63
+country/AFG,Afghanistan,2015,37
+country/AFG,Afghanistan,2016,30
+country/AFG,Afghanistan,2017,37
+country/AGO,Angola,2011,73
+country/AGO,Angola,2013,73
+country/AGO,Angola,2014,73
+country/AGO,Angola,2017,100
+country/ALB,Albania,2017,57
+country/AND,Andorra,2010,65
+country/AND,Andorra,2011,30
+country/AND,Andorra,2012,30
+country/AND,Andorra,2013,30
+country/AND,Andorra,2014,30
+country/AND,Andorra,2015,30
+country/AND,Andorra,2016,30
+country/AND,Andorra,2017,30
+country/ARE,United Arab Emirates,2010,66
+country/ARE,United Arab Emirates,2011,63
+country/ARE,United Arab Emirates,2012,63
+country/ARE,United Arab Emirates,2013,100
+country/ARE,United Arab Emirates,2014,100
+country/ARE,United Arab Emirates,2015,100
+country/ARE,United Arab Emirates,2016,100
+country/ARE,United Arab Emirates,2017,100
+country/ARG,Argentina,2011,73
+country/ARG,Argentina,2012,73
+country/ARG,Argentina,2013,73
+country/ARG,Argentina,2014,73
+country/ARG,Argentina,2015,73
+country/ARG,Argentina,2016,67
+country/ARG,Argentina,2017,57
+country/ARM,Armenia,2010,66
+country/ARM,Armenia,2011,90
+country/ARM,Armenia,2012,90
+country/ARM,Armenia,2013,100
+country/ARM,Armenia,2014,100
+country/ARM,Armenia,2015,100
+country/ARM,Armenia,2017,100
+country/ATG,Antigua and Barbuda,2010,91
+country/ATG,Antigua and Barbuda,2011,53
+country/ATG,Antigua and Barbuda,2012,66
+country/ATG,Antigua and Barbuda,2013,66
+country/ATG,Antigua and Barbuda,2014,100
+country/ATG,Antigua and Barbuda,2015,100
+country/ATG,Antigua and Barbuda,2016,73
+country/ATG,Antigua and Barbuda,2017,40
+country/AUS,Australia,2010,100
+country/AUS,Australia,2011,100
+country/AUS,Australia,2012,100
+country/AUS,Australia,2013,100
+country/AUS,Australia,2014,100
+country/AUS,Australia,2015,100
+country/AUS,Australia,2016,100
+country/AUS,Australia,2017,100
+country/AUT,Austria,2010,83
+country/AUT,Austria,2011,90
+country/AUT,Austria,2012,90
+country/AUT,Austria,2013,90
+country/AUT,Austria,2014,90
+country/AUT,Austria,2015,90
+country/AUT,Austria,2016,90
+country/AUT,Austria,2017,53
+country/AZE,Azerbaijan,2010,50
+country/AZE,Azerbaijan,2011,73
+country/AZE,Azerbaijan,2013,83
+country/AZE,Azerbaijan,2014,83
+country/BDI,Burundi,2011,46
+country/BDI,Burundi,2012,73
+country/BDI,Burundi,2013,73
+country/BDI,Burundi,2014,73
+country/BDI,Burundi,2015,73
+country/BDI,Burundi,2016,83
+country/BDI,Burundi,2017,20
+country/BEL,Belgium,2010,75
+country/BEL,Belgium,2011,30
+country/BEL,Belgium,2012,80
+country/BEL,Belgium,2013,63
+country/BEL,Belgium,2014,63
+country/BEL,Belgium,2015,63
+country/BEL,Belgium,2016,63
+country/BEL,Belgium,2017,63
+country/BEN,Benin,2010,100
+country/BEN,Benin,2011,100
+country/BEN,Benin,2012,80
+country/BEN,Benin,2014,90
+country/BEN,Benin,2016,63
+country/BEN,Benin,2017,47
+country/BFA,Burkina Faso,2012,53
+country/BFA,Burkina Faso,2013,80
+country/BFA,Burkina Faso,2014,46
+country/BFA,Burkina Faso,2017,27
+country/BGD,Bangladesh,2010,90
+country/BGD,Bangladesh,2011,56
+country/BGD,Bangladesh,2012,66
+country/BGD,Bangladesh,2013,73
+country/BGD,Bangladesh,2014,83
+country/BGD,Bangladesh,2015,83
+country/BGD,Bangladesh,2016,100
+country/BGD,Bangladesh,2017,100
+country/BGR,Bulgaria,2011,46
+country/BGR,Bulgaria,2014,63
+country/BHR,Bahrain,2010,83
+country/BHR,Bahrain,2011,100
+country/BHR,Bahrain,2012,100
+country/BHR,Bahrain,2013,100
+country/BHR,Bahrain,2014,100
+country/BHR,Bahrain,2015,100
+country/BHR,Bahrain,2016,100
+country/BHR,Bahrain,2017,100
+country/BHS,Bahamas,2010,100
+country/BHS,Bahamas,2011,90
+country/BHS,Bahamas,2014,83
+country/BHS,Bahamas,2015,83
+country/BHS,Bahamas,2016,83
+country/BIH,Bosnia and Herzegovina,2010,40
+country/BIH,Bosnia and Herzegovina,2011,73
+country/BIH,Bosnia and Herzegovina,2014,73
+country/BIH,Bosnia and Herzegovina,2015,30
+country/BIH,Bosnia and Herzegovina,2016,30
+country/BIH,Bosnia and Herzegovina,2017,30
+country/BLR,Belarus,2011,90
+country/BLR,Belarus,2014,100
+country/BLZ,Belize,2010,40
+country/BLZ,Belize,2011,46
+country/BLZ,Belize,2012,36
+country/BLZ,Belize,2013,56
+country/BLZ,Belize,2015,63
+country/BOL,Bolivia,2011,46
+country/BOL,Bolivia,2012,56
+country/BOL,Bolivia,2013,87
+country/BOL,Bolivia,2014,90
+country/BOL,Bolivia,2015,90
+country/BOL,Bolivia,2016,90
+country/BOL,Bolivia,2017,63
+country/BRA,Brazil,2010,75
+country/BRA,Brazil,2011,90
+country/BRA,Brazil,2013,90
+country/BRA,Brazil,2014,100
+country/BRA,Brazil,2015,100
+country/BRA,Brazil,2016,100
+country/BRA,Brazil,2017,90
+country/BRB,Barbados,2010,81
+country/BRB,Barbados,2011,53
+country/BRB,Barbados,2012,40
+country/BRB,Barbados,2013,53
+country/BRB,Barbados,2014,53
+country/BRB,Barbados,2015,90
+country/BRB,Barbados,2016,63
+country/BRB,Barbados,2017,100
+country/BRN,Brunei,2010,66
+country/BRN,Brunei,2011,63
+country/BRN,Brunei,2012,63
+country/BRN,Brunei,2013,100
+country/BRN,Brunei,2014,100
+country/BRN,Brunei,2015,100
+country/BRN,Brunei,2017,100
+country/BTN,Bhutan,2010,71
+country/BTN,Bhutan,2011,66
+country/BTN,Bhutan,2013,36
+country/BTN,Bhutan,2014,90
+country/BTN,Bhutan,2015,90
+country/BTN,Bhutan,2016,100
+country/BTN,Bhutan,2017,100
+country/BWA,Botswana,2010,46
+country/BWA,Botswana,2013,10
+country/BWA,Botswana,2015,70
+country/BWA,Botswana,2017,10
+country/CAF,Central African Republic,2011,26
+country/CAF,Central African Republic,2013,0
+country/CAF,Central African Republic,2014,36
+country/CAF,Central African Republic,2016,27
+country/CAF,Central African Republic,2017,0
+country/CAN,Canada,2010,83
+country/CAN,Canada,2011,83
+country/CAN,Canada,2012,83
+country/CAN,Canada,2013,83
+country/CAN,Canada,2014,100
+country/CAN,Canada,2015,100
+country/CAN,Canada,2016,100
+country/CAN,Canada,2017,100
+country/CHE,Switzerland,2010,66
+country/CHE,Switzerland,2011,100
+country/CHE,Switzerland,2012,100
+country/CHE,Switzerland,2013,100
+country/CHE,Switzerland,2014,100
+country/CHE,Switzerland,2015,100
+country/CHE,Switzerland,2016,100
+country/CHE,Switzerland,2017,100
+country/CHL,Chile,2011,56
+country/CHL,Chile,2012,46
+country/CHL,Chile,2013,100
+country/CHL,Chile,2014,83
+country/CHL,Chile,2015,83
+country/CHL,Chile,2016,100
+country/CHL,Chile,2017,100
+country/CHN,China,2010,91
+country/CHN,China,2011,100
+country/CHN,China,2012,100
+country/CHN,China,2013,100
+country/CHN,China,2014,100
+country/CHN,China,2015,100
+country/CHN,China,2016,100
+country/CHN,China,2017,100
+country/CIV,Côte d'Ivoire,2011,73
+country/CIV,Côte d'Ivoire,2013,100
+country/CIV,Côte d'Ivoire,2016,80
+country/CIV,Côte d'Ivoire,2017,90
+country/CMR,Cameroon,2010,91
+country/CMR,Cameroon,2011,26
+country/CMR,Cameroon,2012,26
+country/CMR,Cameroon,2013,100
+country/CMR,Cameroon,2014,100
+country/CMR,Cameroon,2016,40
+country/CMR,Cameroon,2017,20
+country/COD,Congo [DRC],2010,58
+country/COD,Congo [DRC],2011,30
+country/COD,Congo [DRC],2012,30
+country/COD,Congo [DRC],2013,46
+country/COD,Congo [DRC],2014,46
+country/COD,Congo [DRC],2015,57
+country/COD,Congo [DRC],2016,57
+country/COD,Congo [DRC],2017,47
+country/COG,Congo [Republic],2010,30
+country/COG,Congo [Republic],2011,40
+country/COG,Congo [Republic],2012,56
+country/COG,Congo [Republic],2013,26
+country/COG,Congo [Republic],2016,73
+country/COG,Congo [Republic],2017,30
+country/COK,Cook Islands,2012,90
+country/COK,Cook Islands,2013,100
+country/COK,Cook Islands,2015,100
+country/COK,Cook Islands,2016,100
+country/COK,Cook Islands,2017,63
+country/COL,Colombia,2010,100
+country/COL,Colombia,2011,53
+country/COL,Colombia,2012,73
+country/COL,Colombia,2013,63
+country/COL,Colombia,2014,63
+country/COL,Colombia,2015,90
+country/COL,Colombia,2016,100
+country/COL,Colombia,2017,100
+country/COM,Comoros,2013,46
+country/COM,Comoros,2017,20
+country/CPV,Cape Verde,2010,75
+country/CPV,Cape Verde,2016,100
+country/CPV,Cape Verde,2017,73
+country/CRI,Costa Rica,2010,100
+country/CRI,Costa Rica,2011,100
+country/CRI,Costa Rica,2012,100
+country/CRI,Costa Rica,2013,100
+country/CRI,Costa Rica,2014,100
+country/CRI,Costa Rica,2015,100
+country/CRI,Costa Rica,2016,100
+country/CRI,Costa Rica,2017,100
+country/CUB,Cuba,2011,100
+country/CUB,Cuba,2012,100
+country/CUB,Cuba,2013,100
+country/CUB,Cuba,2014,100
+country/CUB,Cuba,2015,100
+country/CUB,Cuba,2016,100
+country/CUB,Cuba,2017,100
+country/CYP,Cyprus,2010,66
+country/CYP,Cyprus,2011,63
+country/CYP,Cyprus,2013,100
+country/CYP,Cyprus,2014,100
+country/CYP,Cyprus,2016,100
+country/CYP,Cyprus,2017,100
+country/CZE,Czech Republic,2010,73
+country/CZE,Czech Republic,2011,66
+country/CZE,Czech Republic,2012,83
+country/CZE,Czech Republic,2013,83
+country/CZE,Czech Republic,2014,83
+country/CZE,Czech Republic,2015,83
+country/CZE,Czech Republic,2017,100
+country/DEU,Germany,2010,100
+country/DEU,Germany,2011,100
+country/DEU,Germany,2012,100
+country/DEU,Germany,2014,100
+country/DEU,Germany,2017,100
+country/DJI,Djibouti,2012,36
+country/DJI,Djibouti,2013,36
+country/DJI,Djibouti,2014,90
+country/DJI,Djibouti,2017,53
+country/DMA,Dominica,2010,91
+country/DMA,Dominica,2011,80
+country/DMA,Dominica,2012,100
+country/DMA,Dominica,2013,100
+country/DMA,Dominica,2014,100
+country/DMA,Dominica,2015,100
+country/DMA,Dominica,2016,100
+country/DMA,Dominica,2017,100
+country/DNK,Denmark,2010,91
+country/DNK,Denmark,2011,40
+country/DNK,Denmark,2013,80
+country/DNK,Denmark,2014,90
+country/DNK,Denmark,2015,90
+country/DNK,Denmark,2016,100
+country/DNK,Denmark,2017,100
+country/DOM,Dominican Republic,2010,100
+country/DOM,Dominican Republic,2012,90
+country/DOM,Dominican Republic,2013,90
+country/DOM,Dominican Republic,2014,90
+country/DOM,Dominican Republic,2015,90
+country/DOM,Dominican Republic,2016,90
+country/DOM,Dominican Republic,2017,47
+country/DZA,Algeria,2010,56
+country/DZA,Algeria,2011,20
+country/DZA,Algeria,2012,53
+country/DZA,Algeria,2013,53
+country/DZA,Algeria,2014,100
+country/DZA,Algeria,2015,100
+country/DZA,Algeria,2016,90
+country/DZA,Algeria,2017,90
+country/ECU,Ecuador,2010,66
+country/ECU,Ecuador,2011,63
+country/ECU,Ecuador,2012,56
+country/ECU,Ecuador,2013,56
+country/ECU,Ecuador,2014,100
+country/ECU,Ecuador,2015,100
+country/ECU,Ecuador,2016,90
+country/ECU,Ecuador,2017,100
+country/EGY,Egypt,2010,100
+country/EGY,Egypt,2011,66
+country/EGY,Egypt,2012,83
+country/EGY,Egypt,2013,100
+country/EGY,Egypt,2014,100
+country/EGY,Egypt,2016,83
+country/EGY,Egypt,2017,100
+country/ERI,Eritrea,2010,55
+country/ERI,Eritrea,2011,53
+country/ERI,Eritrea,2013,100
+country/ERI,Eritrea,2014,100
+country/ERI,Eritrea,2015,100
+country/ERI,Eritrea,2016,63
+country/ERI,Eritrea,2017,63
+country/ESP,Spain,2010,50
+country/ESP,Spain,2011,40
+country/ESP,Spain,2012,83
+country/ESP,Spain,2013,83
+country/ESP,Spain,2014,100
+country/ESP,Spain,2015,100
+country/ESP,Spain,2016,100
+country/ESP,Spain,2017,100
+country/EST,Estonia,2010,66
+country/EST,Estonia,2011,46
+country/EST,Estonia,2012,46
+country/EST,Estonia,2013,73
+country/EST,Estonia,2014,73
+country/EST,Estonia,2015,63
+country/EST,Estonia,2016,63
+country/EST,Estonia,2017,47
+country/ETH,Ethiopia,2010,20
+country/ETH,Ethiopia,2011,83
+country/ETH,Ethiopia,2012,83
+country/ETH,Ethiopia,2014,66
+country/ETH,Ethiopia,2015,83
+country/ETH,Ethiopia,2016,83
+country/ETH,Ethiopia,2017,83
+country/FIN,Finland,2010,90
+country/FIN,Finland,2011,100
+country/FIN,Finland,2012,100
+country/FIN,Finland,2013,73
+country/FIN,Finland,2014,90
+country/FIN,Finland,2015,90
+country/FJI,Fiji,2010,56
+country/FJI,Fiji,2012,36
+country/FJI,Fiji,2013,100
+country/FJI,Fiji,2014,100
+country/FRA,France,2010,56
+country/FRA,France,2011,53
+country/FRA,France,2012,63
+country/FRA,France,2013,80
+country/FRA,France,2014,80
+country/FRA,France,2015,90
+country/FRA,France,2016,100
+country/FRA,France,2017,100
+country/FSM,Federated States of Micronesia,2010,66
+country/FSM,Federated States of Micronesia,2011,70
+country/FSM,Federated States of Micronesia,2012,83
+country/FSM,Federated States of Micronesia,2013,20
+country/FSM,Federated States of Micronesia,2014,40
+country/FSM,Federated States of Micronesia,2015,100
+country/FSM,Federated States of Micronesia,2016,100
+country/FSM,Federated States of Micronesia,2017,100
+country/GAB,Gabon,2011,33
+country/GAB,Gabon,2016,63
+country/GAB,Gabon,2017,63
+country/GBR,United Kingdom,2016,90
+country/GBR,United Kingdom,2017,90
+country/GEO,Georgia,2010,91
+country/GEO,Georgia,2011,83
+country/GEO,Georgia,2012,100
+country/GEO,Georgia,2013,83
+country/GEO,Georgia,2014,100
+country/GEO,Georgia,2015,100
+country/GEO,Georgia,2016,100
+country/GEO,Georgia,2017,73
+country/GHA,Ghana,2010,53
+country/GHA,Ghana,2011,53
+country/GHA,Ghana,2012,53
+country/GHA,Ghana,2013,73
+country/GHA,Ghana,2014,73
+country/GHA,Ghana,2016,73
+country/GHA,Ghana,2017,73
+country/GIN,Guinea,2011,10
+country/GIN,Guinea,2014,73
+country/GIN,Guinea,2015,73
+country/GIN,Guinea,2017,37
+country/GMB,Gambia,2010,55
+country/GMB,Gambia,2011,43
+country/GMB,Gambia,2013,66
+country/GMB,Gambia,2014,53
+country/GMB,Gambia,2017,0
+country/GNB,Guinea-Bissau,2014,46
+country/GNB,Guinea-Bissau,2015,57
+country/GNB,Guinea-Bissau,2016,47
+country/GNB,Guinea-Bissau,2017,90
+country/GNQ,Equatorial Guinea,2011,0
+country/GNQ,Equatorial Guinea,2013,20
+country/GNQ,Equatorial Guinea,2017,20
+country/GRC,Greece,2010,83
+country/GRD,Grenada,2011,73
+country/GRD,Grenada,2012,83
+country/GRD,Grenada,2013,83
+country/GRD,Grenada,2015,83
+country/GRD,Grenada,2016,83
+country/GTM,Guatemala,2011,66
+country/GTM,Guatemala,2012,66
+country/GTM,Guatemala,2013,100
+country/GTM,Guatemala,2014,73
+country/GTM,Guatemala,2015,83
+country/GTM,Guatemala,2016,53
+country/GTM,Guatemala,2017,37
+country/GUY,Guyana,2010,75
+country/GUY,Guyana,2011,100
+country/GUY,Guyana,2012,83
+country/GUY,Guyana,2013,83
+country/GUY,Guyana,2014,83
+country/GUY,Guyana,2015,100
+country/GUY,Guyana,2017,100
+country/HND,Honduras,2010,83
+country/HND,Honduras,2011,100
+country/HND,Honduras,2012,26
+country/HND,Honduras,2013,56
+country/HND,Honduras,2014,53
+country/HND,Honduras,2015,80
+country/HND,Honduras,2016,100
+country/HND,Honduras,2017,73
+country/HRV,Croatia,2010,75
+country/HRV,Croatia,2011,90
+country/HRV,Croatia,2013,90
+country/HRV,Croatia,2014,36
+country/HRV,Croatia,2015,37
+country/HRV,Croatia,2016,37
+country/HRV,Croatia,2017,37
+country/HTI,Haiti,2011,10
+country/HTI,Haiti,2013,46
+country/HTI,Haiti,2014,46
+country/HTI,Haiti,2015,47
+country/HTI,Haiti,2016,47
+country/HUN,Hungary,2010,40
+country/HUN,Hungary,2011,40
+country/HUN,Hungary,2012,50
+country/HUN,Hungary,2013,100
+country/HUN,Hungary,2014,100
+country/HUN,Hungary,2015,100
+country/HUN,Hungary,2016,100
+country/HUN,Hungary,2017,100
+country/IDN,Indonesia,2010,100
+country/IDN,Indonesia,2011,100
+country/IDN,Indonesia,2012,46
+country/IDN,Indonesia,2013,100
+country/IDN,Indonesia,2014,100
+country/IDN,Indonesia,2015,100
+country/IDN,Indonesia,2016,100
+country/IDN,Indonesia,2017,100
+country/IND,India,2010,100
+country/IND,India,2011,100
+country/IND,India,2012,100
+country/IND,India,2013,100
+country/IND,India,2014,100
+country/IND,India,2016,100
+country/IND,India,2017,100
+country/IRL,Ireland,2010,56
+country/IRL,Ireland,2011,53
+country/IRL,Ireland,2012,80
+country/IRN,Iran,2010,100
+country/IRN,Iran,2011,90
+country/IRN,Iran,2012,90
+country/IRN,Iran,2013,100
+country/IRN,Iran,2014,100
+country/IRN,Iran,2015,100
+country/IRN,Iran,2017,83
+country/IRQ,Iraq,2010,66
+country/IRQ,Iraq,2011,100
+country/IRQ,Iraq,2012,83
+country/IRQ,Iraq,2013,100
+country/IRQ,Iraq,2014,90
+country/IRQ,Iraq,2017,100
+country/ISL,Iceland,2011,80
+country/ISL,Iceland,2012,100
+country/ISL,Iceland,2014,83
+country/ISL,Iceland,2016,80
+country/ISL,Iceland,2017,80
+country/ISR,Israel,2010,66
+country/ISR,Israel,2015,70
+country/ISR,Israel,2016,70
+country/ITA,Italy,2010,66
+country/ITA,Italy,2011,56
+country/ITA,Italy,2016,67
+country/JAM,Jamaica,2010,48
+country/JAM,Jamaica,2011,80
+country/JAM,Jamaica,2012,73
+country/JAM,Jamaica,2013,66
+country/JAM,Jamaica,2014,73
+country/JAM,Jamaica,2015,90
+country/JAM,Jamaica,2016,100
+country/JOR,Jordan,2010,100
+country/JOR,Jordan,2011,100
+country/JOR,Jordan,2012,50
+country/JOR,Jordan,2013,100
+country/JOR,Jordan,2014,100
+country/JOR,Jordan,2016,90
+country/JOR,Jordan,2017,90
+country/JPN,Japan,2010,100
+country/JPN,Japan,2011,100
+country/JPN,Japan,2012,100
+country/JPN,Japan,2013,100
+country/JPN,Japan,2014,100
+country/JPN,Japan,2015,100
+country/JPN,Japan,2016,100
+country/JPN,Japan,2017,100
+country/KAZ,Kazakhstan,2011,53
+country/KAZ,Kazakhstan,2012,53
+country/KAZ,Kazakhstan,2013,53
+country/KAZ,Kazakhstan,2014,53
+country/KAZ,Kazakhstan,2015,53
+country/KEN,Kenya,2010,81
+country/KEN,Kenya,2011,90
+country/KEN,Kenya,2012,90
+country/KEN,Kenya,2013,100
+country/KEN,Kenya,2017,20
+country/KGZ,Kyrgyzstan,2011,33
+country/KHM,Cambodia,2010,58
+country/KHM,Cambodia,2011,83
+country/KHM,Cambodia,2012,56
+country/KHM,Cambodia,2013,46
+country/KHM,Cambodia,2014,56
+country/KHM,Cambodia,2015,73
+country/KHM,Cambodia,2016,90
+country/KHM,Cambodia,2017,100
+country/KIR,Kiribati,2010,100
+country/KIR,Kiribati,2011,100
+country/KIR,Kiribati,2012,100
+country/KIR,Kiribati,2013,53
+country/KIR,Kiribati,2014,73
+country/KNA,Saint Kitts and Nevis,2012,66
+country/KNA,Saint Kitts and Nevis,2013,83
+country/KNA,Saint Kitts and Nevis,2015,100
+country/KNA,Saint Kitts and Nevis,2017,20
+country/KOR,South Korea,2010,73
+country/KOR,South Korea,2012,100
+country/KOR,South Korea,2013,100
+country/KOR,South Korea,2014,100
+country/KOR,South Korea,2017,90
+country/KWT,Kuwait,2010,90
+country/KWT,Kuwait,2011,100
+country/KWT,Kuwait,2012,100
+country/KWT,Kuwait,2013,100
+country/KWT,Kuwait,2014,100
+country/KWT,Kuwait,2015,100
+country/KWT,Kuwait,2016,100
+country/KWT,Kuwait,2017,100
+country/LAO,Laos,2010,75
+country/LAO,Laos,2011,83
+country/LAO,Laos,2012,36
+country/LAO,Laos,2013,46
+country/LAO,Laos,2014,46
+country/LAO,Laos,2015,47
+country/LAO,Laos,2016,67
+country/LBN,Lebanon,2010,55
+country/LBN,Lebanon,2011,66
+country/LBN,Lebanon,2012,56
+country/LBN,Lebanon,2013,56
+country/LBN,Lebanon,2014,56
+country/LBN,Lebanon,2017,57
+country/LBR,Liberia,2010,73
+country/LBR,Liberia,2011,0
+country/LBR,Liberia,2017,100
+country/LBY,Libya,2010,56
+country/LBY,Libya,2011,63
+country/LBY,Libya,2012,73
+country/LBY,Libya,2013,56
+country/LBY,Libya,2014,83
+country/LBY,Libya,2015,83
+country/LBY,Libya,2016,83
+country/LBY,Libya,2017,83
+country/LCA,Saint Lucia,2010,40
+country/LCA,Saint Lucia,2011,73
+country/LCA,Saint Lucia,2012,73
+country/LCA,Saint Lucia,2014,20
+country/LCA,Saint Lucia,2015,57
+country/LCA,Saint Lucia,2016,100
+country/LIE,Liechtenstein,2014,90
+country/LIE,Liechtenstein,2015,73
+country/LIE,Liechtenstein,2016,90
+country/LIE,Liechtenstein,2017,73
+country/LKA,Sri Lanka,2010,50
+country/LKA,Sri Lanka,2011,10
+country/LKA,Sri Lanka,2012,63
+country/LKA,Sri Lanka,2013,63
+country/LKA,Sri Lanka,2014,90
+country/LKA,Sri Lanka,2015,100
+country/LKA,Sri Lanka,2016,100
+country/LKA,Sri Lanka,2017,100
+country/LSO,Lesotho,2010,73
+country/LSO,Lesotho,2011,50
+country/LSO,Lesotho,2013,90
+country/LSO,Lesotho,2016,100
+country/LSO,Lesotho,2017,83
+country/LTU,Lithuania,2010,65
+country/LTU,Lithuania,2011,83
+country/LTU,Lithuania,2012,83
+country/LTU,Lithuania,2013,83
+country/LTU,Lithuania,2014,83
+country/LTU,Lithuania,2015,83
+country/LTU,Lithuania,2016,83
+country/LTU,Lithuania,2017,83
+country/LUX,Luxembourg,2010,56
+country/LUX,Luxembourg,2011,90
+country/LUX,Luxembourg,2012,53
+country/LUX,Luxembourg,2013,90
+country/LUX,Luxembourg,2014,90
+country/LUX,Luxembourg,2015,90
+country/LUX,Luxembourg,2016,90
+country/LUX,Luxembourg,2017,90
+country/LVA,Latvia,2010,71
+country/LVA,Latvia,2011,100
+country/LVA,Latvia,2012,66
+country/LVA,Latvia,2014,66
+country/LVA,Latvia,2015,67
+country/LVA,Latvia,2016,83
+country/LVA,Latvia,2017,100
+country/MAR,Morocco,2010,100
+country/MAR,Morocco,2011,100
+country/MAR,Morocco,2012,100
+country/MAR,Morocco,2013,100
+country/MAR,Morocco,2014,100
+country/MAR,Morocco,2016,100
+country/MAR,Morocco,2017,100
+country/MCO,Monaco,2011,46
+country/MCO,Monaco,2012,63
+country/MCO,Monaco,2013,63
+country/MCO,Monaco,2014,90
+country/MCO,Monaco,2016,100
+country/MCO,Monaco,2017,100
+country/MDA,Moldova,2010,75
+country/MDA,Moldova,2011,83
+country/MDA,Moldova,2012,83
+country/MDA,Moldova,2014,90
+country/MDA,Moldova,2015,90
+country/MDA,Moldova,2016,100
+country/MDG,Madagascar,2011,50
+country/MDG,Madagascar,2013,36
+country/MDG,Madagascar,2014,36
+country/MDG,Madagascar,2017,27
+country/MDV,Maldives,2010,100
+country/MDV,Maldives,2011,100
+country/MDV,Maldives,2012,83
+country/MDV,Maldives,2013,90
+country/MDV,Maldives,2014,90
+country/MDV,Maldives,2015,100
+country/MDV,Maldives,2016,100
+country/MDV,Maldives,2017,100
+country/MEX,Mexico,2010,50
+country/MEX,Mexico,2011,63
+country/MEX,Mexico,2012,53
+country/MEX,Mexico,2013,70
+country/MEX,Mexico,2014,80
+country/MEX,Mexico,2015,70
+country/MEX,Mexico,2016,70
+country/MEX,Mexico,2017,70
+country/MHL,Marshall Islands,2010,100
+country/MHL,Marshall Islands,2011,100
+country/MHL,Marshall Islands,2012,60
+country/MHL,Marshall Islands,2013,53
+country/MHL,Marshall Islands,2016,47
+country/MHL,Marshall Islands,2017,47
+country/MKD,Macedonia [FYROM],2011,10
+country/MKD,Macedonia [FYROM],2013,63
+country/MKD,Macedonia [FYROM],2014,90
+country/MKD,Macedonia [FYROM],2015,90
+country/MKD,Macedonia [FYROM],2016,100
+country/MKD,Macedonia [FYROM],2017,100
+country/MLI,Mali,2011,100
+country/MLI,Mali,2017,30
+country/MLT,Malta,2011,63
+country/MLT,Malta,2012,100
+country/MLT,Malta,2013,83
+country/MLT,Malta,2014,100
+country/MLT,Malta,2016,100
+country/MLT,Malta,2017,100
+country/MMR,Myanmar,2010,66
+country/MMR,Myanmar,2011,100
+country/MMR,Myanmar,2012,90
+country/MMR,Myanmar,2013,73
+country/MMR,Myanmar,2014,73
+country/MMR,Myanmar,2015,90
+country/MMR,Myanmar,2016,90
+country/MMR,Myanmar,2017,47
+country/MNE,Montenegro,2012,100
+country/MNE,Montenegro,2013,83
+country/MNE,Montenegro,2014,83
+country/MNE,Montenegro,2015,83
+country/MNE,Montenegro,2016,83
+country/MNE,Montenegro,2017,83
+country/MNG,Mongolia,2010,56
+country/MNG,Mongolia,2011,100
+country/MNG,Mongolia,2012,100
+country/MNG,Mongolia,2013,100
+country/MNG,Mongolia,2014,83
+country/MNG,Mongolia,2015,100
+country/MNG,Mongolia,2017,100
+country/MOZ,Mozambique,2010,48
+country/MOZ,Mozambique,2011,83
+country/MOZ,Mozambique,2012,83
+country/MOZ,Mozambique,2013,73
+country/MOZ,Mozambique,2015,80
+country/MOZ,Mozambique,2017,83
+country/MRT,Mauritania,2010,38
+country/MRT,Mauritania,2011,20
+country/MRT,Mauritania,2012,20
+country/MRT,Mauritania,2014,20
+country/MRT,Mauritania,2015,20
+country/MRT,Mauritania,2017,40
+country/MUS,Mauritius,2013,83
+country/MUS,Mauritius,2014,83
+country/MUS,Mauritius,2015,83
+country/MUS,Mauritius,2016,100
+country/MUS,Mauritius,2017,100
+country/MWI,Malawi,2011,53
+country/MWI,Malawi,2014,43
+country/MWI,Malawi,2017,100
+country/MYS,Malaysia,2010,100
+country/MYS,Malaysia,2011,100
+country/MYS,Malaysia,2012,100
+country/MYS,Malaysia,2013,100
+country/MYS,Malaysia,2014,100
+country/MYS,Malaysia,2015,100
+country/MYS,Malaysia,2016,100
+country/NAM,Namibia,2014,73
+country/NAM,Namibia,2016,90
+country/NAM,Namibia,2017,90
+country/NER,Niger,2013,36
+country/NER,Niger,2015,83
+country/NER,Niger,2016,100
+country/NER,Niger,2017,83
+country/NGA,Nigeria,2011,50
+country/NGA,Nigeria,2012,20
+country/NGA,Nigeria,2013,83
+country/NGA,Nigeria,2014,100
+country/NGA,Nigeria,2015,83
+country/NGA,Nigeria,2016,67
+country/NGA,Nigeria,2017,83
+country/NIC,Nicaragua,2011,73
+country/NIC,Nicaragua,2012,100
+country/NIC,Nicaragua,2013,83
+country/NIC,Nicaragua,2014,83
+country/NIC,Nicaragua,2015,83
+country/NIC,Nicaragua,2016,83
+country/NIC,Nicaragua,2017,83
+country/NIU,Niue,2012,20
+country/NIU,Niue,2013,56
+country/NIU,Niue,2014,66
+country/NLD,Netherlands,2011,100
+country/NLD,Netherlands,2012,100
+country/NLD,Netherlands,2013,100
+country/NLD,Netherlands,2014,100
+country/NLD,Netherlands,2015,100
+country/NLD,Netherlands,2016,100
+country/NLD,Netherlands,2017,100
+country/NOR,Norway,2012,100
+country/NOR,Norway,2013,100
+country/NOR,Norway,2014,100
+country/NOR,Norway,2015,100
+country/NOR,Norway,2016,100
+country/NOR,Norway,2017,100
+country/NPL,Nepal,2010,75
+country/NPL,Nepal,2011,66
+country/NPL,Nepal,2012,66
+country/NPL,Nepal,2013,73
+country/NPL,Nepal,2014,100
+country/NPL,Nepal,2015,100
+country/NPL,Nepal,2016,100
+country/NPL,Nepal,2017,10
+country/NRU,Nauru,2010,73
+country/NRU,Nauru,2014,46
+country/NZL,New Zealand,2010,83
+country/NZL,New Zealand,2011,100
+country/NZL,New Zealand,2012,90
+country/NZL,New Zealand,2013,100
+country/NZL,New Zealand,2014,100
+country/NZL,New Zealand,2015,100
+country/NZL,New Zealand,2016,100
+country/NZL,New Zealand,2017,100
+country/OMN,Oman,2010,63
+country/OMN,Oman,2011,100
+country/OMN,Oman,2012,100
+country/OMN,Oman,2013,100
+country/OMN,Oman,2014,100
+country/OMN,Oman,2015,100
+country/OMN,Oman,2016,100
+country/OMN,Oman,2017,100
+country/PAK,Pakistan,2010,38
+country/PAK,Pakistan,2012,30
+country/PAK,Pakistan,2013,46
+country/PAK,Pakistan,2014,56
+country/PAK,Pakistan,2016,100
+country/PAK,Pakistan,2017,100
+country/PAN,Panama,2011,83
+country/PAN,Panama,2012,73
+country/PAN,Panama,2013,83
+country/PAN,Panama,2014,100
+country/PAN,Panama,2015,100
+country/PAN,Panama,2016,100
+country/PAN,Panama,2017,100
+country/PER,Peru,2012,50
+country/PER,Peru,2013,56
+country/PER,Peru,2014,83
+country/PER,Peru,2015,100
+country/PER,Peru,2016,80
+country/PER,Peru,2017,100
+country/PHL,Philippines,2010,48
+country/PHL,Philippines,2011,80
+country/PHL,Philippines,2012,100
+country/PHL,Philippines,2013,100
+country/PHL,Philippines,2014,73
+country/PHL,Philippines,2015,80
+country/PHL,Philippines,2016,90
+country/PHL,Philippines,2017,90
+country/PLW,Palau,2010,71
+country/PLW,Palau,2011,63
+country/PLW,Palau,2012,70
+country/PLW,Palau,2013,53
+country/PLW,Palau,2014,100
+country/PLW,Palau,2015,100
+country/PLW,Palau,2016,100
+country/PLW,Palau,2017,100
+country/PNG,Papua New Guinea,2011,40
+country/PNG,Papua New Guinea,2012,73
+country/PNG,Papua New Guinea,2013,73
+country/PNG,Papua New Guinea,2014,90
+country/POL,Poland,2010,48
+country/POL,Poland,2011,100
+country/POL,Poland,2012,100
+country/POL,Poland,2013,100
+country/POL,Poland,2014,100
+country/POL,Poland,2016,100
+country/POL,Poland,2017,100
+country/PRK,North Korea,2010,46
+country/PRK,North Korea,2011,20
+country/PRK,North Korea,2012,46
+country/PRK,North Korea,2013,80
+country/PRK,North Korea,2014,80
+country/PRK,North Korea,2015,70
+country/PRK,North Korea,2016,70
+country/PRK,North Korea,2017,70
+country/PRT,Portugal,2011,100
+country/PRT,Portugal,2014,100
+country/PRT,Portugal,2015,100
+country/PRT,Portugal,2016,100
+country/PRT,Portugal,2017,100
+country/PRY,Paraguay,2011,80
+country/PRY,Paraguay,2012,80
+country/PRY,Paraguay,2013,90
+country/PRY,Paraguay,2015,100
+country/PRY,Paraguay,2016,100
+country/PRY,Paraguay,2017,100
+country/QAT,Qatar,2010,35
+country/QAT,Qatar,2011,100
+country/QAT,Qatar,2012,83
+country/QAT,Qatar,2013,90
+country/QAT,Qatar,2014,100
+country/QAT,Qatar,2017,100
+country/ROU,Romania,2010,75
+country/ROU,Romania,2011,83
+country/ROU,Romania,2013,46
+country/ROU,Romania,2014,66
+country/ROU,Romania,2015,83
+country/ROU,Romania,2016,83
+country/ROU,Romania,2017,83
+country/RUS,Russia,2010,91
+country/RUS,Russia,2011,100
+country/RUS,Russia,2014,90
+country/RUS,Russia,2015,90
+country/RUS,Russia,2016,100
+country/RWA,Rwanda,2013,16
+country/RWA,Rwanda,2014,26
+country/RWA,Rwanda,2015,10
+country/RWA,Rwanda,2017,73
+country/SAU,Saudi Arabia,2010,100
+country/SAU,Saudi Arabia,2011,100
+country/SAU,Saudi Arabia,2012,100
+country/SAU,Saudi Arabia,2013,100
+country/SAU,Saudi Arabia,2014,100
+country/SAU,Saudi Arabia,2016,100
+country/SAU,Saudi Arabia,2017,100
+country/SDN,Sudan,2010,48
+country/SDN,Sudan,2011,46
+country/SDN,Sudan,2012,56
+country/SDN,Sudan,2013,100
+country/SDN,Sudan,2014,100
+country/SDN,Sudan,2017,100
+country/SEN,Senegal,2011,53
+country/SEN,Senegal,2012,53
+country/SEN,Senegal,2017,10
+country/SGP,Singapore,2010,100
+country/SGP,Singapore,2011,100
+country/SGP,Singapore,2012,100
+country/SGP,Singapore,2013,100
+country/SGP,Singapore,2014,100
+country/SGP,Singapore,2015,100
+country/SGP,Singapore,2016,100
+country/SGP,Singapore,2017,100
+country/SLB,Solomon Islands,2012,63
+country/SLB,Solomon Islands,2013,90
+country/SLB,Solomon Islands,2014,56
+country/SLB,Solomon Islands,2015,57
+country/SLB,Solomon Islands,2017,57
+country/SLE,Sierra Leone,2010,58
+country/SLE,Sierra Leone,2011,73
+country/SLE,Sierra Leone,2013,53
+country/SLE,Sierra Leone,2014,70
+country/SLE,Sierra Leone,2016,27
+country/SLE,Sierra Leone,2017,100
+country/SLV,El Salvador,2011,100
+country/SLV,El Salvador,2012,90
+country/SLV,El Salvador,2013,100
+country/SLV,El Salvador,2014,100
+country/SLV,El Salvador,2015,100
+country/SLV,El Salvador,2016,100
+country/SLV,El Salvador,2017,100
+country/SMR,San Marino,2010,61
+country/SMR,San Marino,2017,37
+country/SOM,Somalia,2013,10
+country/SOM,Somalia,2014,10
+country/SOM,Somalia,2017,10
+country/SRB,Serbia,2011,10
+country/SRB,Serbia,2014,30
+country/SRB,Serbia,2016,20
+country/SRB,Serbia,2017,20
+country/SSD,South Sudan,2013,46
+country/SSD,South Sudan,2014,63
+country/SSD,South Sudan,2015,80
+country/SSD,South Sudan,2017,57
+country/STP,São Tomé and Príncipe,2010,38
+country/STP,São Tomé and Príncipe,2011,73
+country/STP,São Tomé and Príncipe,2012,36
+country/STP,São Tomé and Príncipe,2013,46
+country/STP,São Tomé and Príncipe,2014,46
+country/STP,São Tomé and Príncipe,2015,47
+country/STP,São Tomé and Príncipe,2016,47
+country/STP,São Tomé and Príncipe,2017,47
+country/SUR,Suriname,2011,66
+country/SUR,Suriname,2012,66
+country/SUR,Suriname,2013,83
+country/SUR,Suriname,2014,83
+country/SUR,Suriname,2015,83
+country/SUR,Suriname,2016,83
+country/SUR,Suriname,2017,83
+country/SVK,Slovakia,2010,71
+country/SVK,Slovakia,2011,100
+country/SVK,Slovakia,2012,100
+country/SVK,Slovakia,2013,100
+country/SVK,Slovakia,2014,100
+country/SVK,Slovakia,2015,100
+country/SVK,Slovakia,2016,100
+country/SVK,Slovakia,2017,100
+country/SVN,Slovenia,2010,40
+country/SVN,Slovenia,2011,20
+country/SVN,Slovenia,2012,30
+country/SVN,Slovenia,2013,20
+country/SVN,Slovenia,2014,53
+country/SVN,Slovenia,2015,73
+country/SVN,Slovenia,2016,73
+country/SVN,Slovenia,2017,90
+country/SWE,Sweden,2010,83
+country/SWE,Sweden,2011,100
+country/SWE,Sweden,2012,100
+country/SWE,Sweden,2013,73
+country/SWE,Sweden,2014,73
+country/SWE,Sweden,2015,73
+country/SWE,Sweden,2016,73
+country/SWE,Sweden,2017,73
+country/SWZ,Eswatini,2010,56
+country/SWZ,Eswatini,2011,53
+country/SWZ,Eswatini,2012,26
+country/SWZ,Eswatini,2013,36
+country/SWZ,Eswatini,2014,36
+country/SWZ,Eswatini,2015,47
+country/SWZ,Eswatini,2017,100
+country/SYC,Seychelles,2010,30
+country/SYC,Seychelles,2011,20
+country/SYC,Seychelles,2012,20
+country/SYC,Seychelles,2013,73
+country/SYC,Seychelles,2014,100
+country/SYC,Seychelles,2015,100
+country/SYC,Seychelles,2016,100
+country/SYC,Seychelles,2017,100
+country/SYR,Syria,2010,20
+country/SYR,Syria,2011,36
+country/SYR,Syria,2012,53
+country/SYR,Syria,2013,53
+country/SYR,Syria,2014,63
+country/SYR,Syria,2017,43
+country/TCD,Chad,2011,20
+country/TCD,Chad,2013,30
+country/TCD,Chad,2014,46
+country/TCD,Chad,2015,47
+country/TCD,Chad,2016,47
+country/TCD,Chad,2017,57
+country/TGO,Togo,2010,10
+country/TGO,Togo,2011,36
+country/TGO,Togo,2013,83
+country/TGO,Togo,2014,90
+country/TGO,Togo,2015,100
+country/TGO,Togo,2017,83
+country/THA,Thailand,2010,100
+country/THA,Thailand,2011,100
+country/THA,Thailand,2012,90
+country/THA,Thailand,2013,100
+country/THA,Thailand,2014,90
+country/THA,Thailand,2016,90
+country/THA,Thailand,2017,80
+country/TJK,Tajikistan,2011,100
+country/TJK,Tajikistan,2012,90
+country/TJK,Tajikistan,2014,100
+country/TJK,Tajikistan,2015,100
+country/TKM,Turkmenistan,2011,100
+country/TKM,Turkmenistan,2014,100
+country/TLS,East Timor,2010,26
+country/TLS,East Timor,2011,30
+country/TLS,East Timor,2012,46
+country/TLS,East Timor,2013,63
+country/TLS,East Timor,2014,70
+country/TLS,East Timor,2015,70
+country/TLS,East Timor,2016,70
+country/TLS,East Timor,2017,100
+country/TON,Tonga,2010,100
+country/TON,Tonga,2011,83
+country/TON,Tonga,2012,100
+country/TON,Tonga,2013,100
+country/TTO,Trinidad and Tobago,2010,83
+country/TTO,Trinidad and Tobago,2012,56
+country/TTO,Trinidad and Tobago,2013,40
+country/TTO,Trinidad and Tobago,2014,56
+country/TTO,Trinidad and Tobago,2015,57
+country/TTO,Trinidad and Tobago,2016,57
+country/TTO,Trinidad and Tobago,2017,63
+country/TUN,Tunisia,2011,90
+country/TUN,Tunisia,2012,100
+country/TUN,Tunisia,2013,80
+country/TUN,Tunisia,2014,80
+country/TUN,Tunisia,2016,63
+country/TUN,Tunisia,2017,47
+country/TUR,Turkey,2010,40
+country/TUR,Turkey,2012,100
+country/TUR,Turkey,2014,73
+country/TUR,Turkey,2016,100
+country/TUR,Turkey,2017,100
+country/TUV,Tuvalu,2012,100
+country/TUV,Tuvalu,2013,83
+country/TUV,Tuvalu,2015,100
+country/TUV,Tuvalu,2017,83
+country/TZA,Tanzania,2011,20
+country/TZA,Tanzania,2012,20
+country/TZA,Tanzania,2013,40
+country/TZA,Tanzania,2014,66
+country/TZA,Tanzania,2015,57
+country/TZA,Tanzania,2017,80
+country/UGA,Uganda,2010,55
+country/UGA,Uganda,2011,100
+country/UGA,Uganda,2012,70
+country/UGA,Uganda,2013,100
+country/UGA,Uganda,2017,53
+country/UKR,Ukraine,2015,100
+country/UKR,Ukraine,2017,30
+country/URY,Uruguay,2013,83
+country/URY,Uruguay,2015,100
+country/URY,Uruguay,2016,100
+country/URY,Uruguay,2017,100
+country/USA,United States,2010,75
+country/USA,United States,2011,100
+country/USA,United States,2012,100
+country/USA,United States,2013,100
+country/USA,United States,2014,100
+country/USA,United States,2015,100
+country/USA,United States,2016,100
+country/USA,United States,2017,100
+country/UZB,Uzbekistan,2011,100
+country/UZB,Uzbekistan,2014,46
+country/VAT,Vatican City,2016,10
+country/VCT,Saint Vincent and the Grenadines,2012,46
+country/VCT,Saint Vincent and the Grenadines,2013,83
+country/VCT,Saint Vincent and the Grenadines,2014,73
+country/VCT,Saint Vincent and the Grenadines,2015,63
+country/VCT,Saint Vincent and the Grenadines,2016,67
+country/VEN,Venezuela,2011,73
+country/VEN,Venezuela,2012,73
+country/VEN,Venezuela,2013,90
+country/VEN,Venezuela,2014,90
+country/VEN,Venezuela,2015,90
+country/VEN,Venezuela,2016,90
+country/VEN,Venezuela,2017,90
+country/VNM,Vietnam,2010,71
+country/VNM,Vietnam,2011,100
+country/VNM,Vietnam,2012,46
+country/VNM,Vietnam,2013,83
+country/VNM,Vietnam,2014,100
+country/VNM,Vietnam,2015,100
+country/VNM,Vietnam,2016,100
+country/VNM,Vietnam,2017,100
+country/VUT,Vanuatu,2010,30
+country/VUT,Vanuatu,2012,0
+country/VUT,Vanuatu,2013,100
+country/VUT,Vanuatu,2015,100
+country/VUT,Vanuatu,2017,50
+country/WSM,Samoa,2011,80
+country/WSM,Samoa,2012,90
+country/WSM,Samoa,2013,100
+country/WSM,Samoa,2014,100
+country/WSM,Samoa,2015,100
+country/YEM,Yemen,2012,56
+country/YEM,Yemen,2013,46
+country/YEM,Yemen,2014,46
+country/YEM,Yemen,2017,47
+country/ZAF,South Africa,2010,83
+country/ZAF,South Africa,2011,73
+country/ZAF,South Africa,2012,73
+country/ZAF,South Africa,2013,73
+country/ZAF,South Africa,2014,100
+country/ZAF,South Africa,2015,100
+country/ZAF,South Africa,2017,100
+country/ZMB,Zambia,2011,50
+country/ZMB,Zambia,2012,83
+country/ZMB,Zambia,2013,100
+country/ZMB,Zambia,2014,100
+country/ZMB,Zambia,2017,63
+country/ZWE,Zimbabwe,2011,26
+country/ZWE,Zimbabwe,2014,56
+country/ZWE,Zimbabwe,2016,73
+country/ZWE,Zimbabwe,2017,67

@@ -1,0 +1,942 @@
+place,name,date,value
+country/AFG,Afghanistan,2000,0.00277
+country/AFG,Afghanistan,2005,0.02684
+country/AFG,Afghanistan,2010,0.01241
+country/AFG,Afghanistan,2015,0.00874
+country/AFG,Afghanistan,2019,0.01618
+country/AGO,Angola,2000,5.18632
+country/AGO,Angola,2005,6.68614
+country/AGO,Angola,2010,8.3199
+country/AGO,Angola,2015,7.75884
+country/AGO,Angola,2019,6.17199
+country/ALB,Albania,2000,4.431
+country/ALB,Albania,2005,5.2974
+country/ALB,Albania,2010,5.90031
+country/ALB,Albania,2015,5.03752
+country/ALB,Albania,2019,5.10935
+country/AND,Andorra,2000,12.54881
+country/AND,Andorra,2005,12.25667
+country/AND,Andorra,2010,10.77698
+country/AND,Andorra,2015,10.76055
+country/AND,Andorra,2019,11.05154
+country/ARE,United Arab Emirates,2000,1.75983
+country/ARE,United Arab Emirates,2005,1.76984
+country/ARE,United Arab Emirates,2010,1.95895
+country/ARE,United Arab Emirates,2015,2.36656
+country/ARE,United Arab Emirates,2019,2.36873
+country/ARG,Argentina,2000,6.72978
+country/ARG,Argentina,2005,6.16791
+country/ARG,Argentina,2010,7.69025
+country/ARG,Argentina,2015,8.5713
+country/ARG,Argentina,2019,8.03999
+country/ARM,Armenia,2000,3.71295
+country/ARM,Armenia,2005,4.84032
+country/ARM,Armenia,2010,5.05579
+country/ARM,Armenia,2015,4.97721
+country/ARM,Armenia,2019,4.98389
+country/ATG,Antigua and Barbuda,2000,5.29374
+country/ATG,Antigua and Barbuda,2005,5.95229
+country/ATG,Antigua and Barbuda,2010,5.73723
+country/ATG,Antigua and Barbuda,2015,7.38706
+country/ATG,Antigua and Barbuda,2019,8.51359
+country/AUS,Australia,2000,10.55397
+country/AUS,Australia,2005,10.8197
+country/AUS,Australia,2010,11.1012
+country/AUS,Australia,2015,10.3903
+country/AUS,Australia,2019,10.0908
+country/AUT,Austria,2000,12.8907
+country/AUT,Austria,2005,12.6126
+country/AUT,Austria,2010,12.23209
+country/AUT,Austria,2015,12.19174
+country/AUT,Austria,2019,11.97275
+country/AZE,Azerbaijan,2000,1.56995
+country/AZE,Azerbaijan,2005,1.8068
+country/AZE,Azerbaijan,2010,1.81272
+country/AZE,Azerbaijan,2015,1.43723
+country/AZE,Azerbaijan,2019,1.96779
+country/BDI,Burundi,2000,7.48272
+country/BDI,Burundi,2005,6.38538
+country/BDI,Burundi,2010,6.17353
+country/BDI,Burundi,2015,4.1854
+country/BDI,Burundi,2019,4.12798
+country/BEL,Belgium,2000,11.41915
+country/BEL,Belgium,2005,11.24895
+country/BEL,Belgium,2010,11.3319
+country/BEL,Belgium,2015,11.2362
+country/BEL,Belgium,2019,10.28089
+country/BEN,Benin,2000,2.51799
+country/BEN,Benin,2005,2.38999
+country/BEN,Benin,2010,6.61282
+country/BEN,Benin,2015,8.09811
+country/BEN,Benin,2019,8.34555
+country/BFA,Burkina Faso,2000,7.86246
+country/BFA,Burkina Faso,2005,8.41397
+country/BFA,Burkina Faso,2010,8.10846
+country/BFA,Burkina Faso,2015,9.66342
+country/BFA,Burkina Faso,2019,9.81281
+country/BGD,Bangladesh,2000,0.00375
+country/BGD,Bangladesh,2005,0.00244
+country/BGD,Bangladesh,2010,0.0038
+country/BGD,Bangladesh,2015,0.00483
+country/BGD,Bangladesh,2019,0.00516
+country/BGR,Bulgaria,2000,11.3699
+country/BGR,Bulgaria,2005,10.67911
+country/BGR,Bulgaria,2010,10.65968
+country/BGR,Bulgaria,2015,11.44063
+country/BGR,Bulgaria,2019,11.91963
+country/BHR,Bahrain,2000,2.68516
+country/BHR,Bahrain,2005,2.28207
+country/BHR,Bahrain,2010,2.34833
+country/BHR,Bahrain,2015,1.89326
+country/BHR,Bahrain,2019,1.58154
+country/BHS,Bahamas,2000,4.82975
+country/BHS,Bahamas,2005,4.68659
+country/BHS,Bahamas,2010,4.32577
+country/BHS,Bahamas,2015,4.36107
+country/BHS,Bahamas,2019,4.39408
+country/BIH,Bosnia and Herzegovina,2000,4.91776
+country/BIH,Bosnia and Herzegovina,2005,5.58877
+country/BIH,Bosnia and Herzegovina,2010,5.73725
+country/BIH,Bosnia and Herzegovina,2015,5.95437
+country/BIH,Bosnia and Herzegovina,2019,6.3848
+country/BLR,Belarus,2000,12.63263
+country/BLR,Belarus,2005,12.7944
+country/BLR,Belarus,2010,14.98951
+country/BLR,Belarus,2015,11.04492
+country/BLR,Belarus,2019,10.90107
+country/BLZ,Belize,2000,4.67903
+country/BLZ,Belize,2005,5.93156
+country/BLZ,Belize,2010,6.13009
+country/BLZ,Belize,2015,6.34192
+country/BLZ,Belize,2019,5.71321
+country/BOL,Bolivia,2000,3.13691
+country/BOL,Bolivia,2005,3.81242
+country/BOL,Bolivia,2010,4.66137
+country/BOL,Bolivia,2015,4.30981
+country/BOL,Bolivia,2019,4.09584
+country/BRA,Brazil,2000,8.71482
+country/BRA,Brazil,2005,8.27579
+country/BRA,Brazil,2010,8.63131
+country/BRA,Brazil,2015,8.19602
+country/BRA,Brazil,2019,7.67496
+country/BRB,Barbados,2000,7.02093
+country/BRB,Barbados,2005,7.80357
+country/BRB,Barbados,2010,8.2722
+country/BRB,Barbados,2015,9.1816
+country/BRB,Barbados,2019,9.46831
+country/BRN,Brunei,2000,0.21266
+country/BRN,Brunei,2005,0.17581
+country/BRN,Brunei,2010,0.28235
+country/BRN,Brunei,2015,0.40985
+country/BRN,Brunei,2019,0.4118
+country/BTN,Bhutan,2000,3.15778
+country/BTN,Bhutan,2005,2.04339
+country/BTN,Bhutan,2010,0.67886
+country/BTN,Bhutan,2015,0.32406
+country/BTN,Bhutan,2019,0.19989
+country/BWA,Botswana,2000,6.93629
+country/BWA,Botswana,2005,7.44481
+country/BWA,Botswana,2010,7.4687
+country/BWA,Botswana,2015,7.07851
+country/BWA,Botswana,2019,8.16316
+country/CAF,Central African Republic,2000,2.35645
+country/CAF,Central African Republic,2005,2.29231
+country/CAF,Central African Republic,2010,2.45055
+country/CAF,Central African Republic,2015,1.93608
+country/CAF,Central African Republic,2019,1.98657
+country/CAN,Canada,2000,9.37614
+country/CAN,Canada,2005,9.75363
+country/CAN,Canada,2010,10.21275
+country/CAN,Canada,2015,9.91687
+country/CAN,Canada,2019,9.89647
+country/CHE,Switzerland,2000,12.48461
+country/CHE,Switzerland,2005,11.66147
+country/CHE,Switzerland,2010,11.31707
+country/CHE,Switzerland,2015,10.69437
+country/CHE,Switzerland,2019,10.39688
+country/CHL,Chile,2000,6.55045
+country/CHL,Chile,2005,7.47088
+country/CHL,Chile,2010,7.79076
+country/CHL,Chile,2015,7.75342
+country/CHL,Chile,2019,6.74572
+country/CHN,China,2000,3.62488
+country/CHN,China,2005,3.45674
+country/CHN,China,2010,5.90146
+country/CHN,China,2015,7.34536
+country/CHN,China,2019,5.72525
+country/CIV,Côte d'Ivoire,2000,4.21117
+country/CIV,Côte d'Ivoire,2005,4.25585
+country/CIV,Côte d'Ivoire,2010,2.82185
+country/CIV,Côte d'Ivoire,2015,2.5693
+country/CIV,Côte d'Ivoire,2019,2.80459
+country/CMR,Cameroon,2000,10.74426
+country/CMR,Cameroon,2005,11.46478
+country/CMR,Cameroon,2010,12.54593
+country/CMR,Cameroon,2015,10.72374
+country/CMR,Cameroon,2019,10.1012
+country/COD,Congo [DRC],2000,8.29227
+country/COD,Congo [DRC],2005,5.52034
+country/COD,Congo [DRC],2010,3.06342
+country/COD,Congo [DRC],2015,2.44432
+country/COD,Congo [DRC],2019,2.11786
+country/COG,Congo [Republic],2000,2.83255
+country/COG,Congo [Republic],2005,3.02925
+country/COG,Congo [Republic],2010,4.65036
+country/COG,Congo [Republic],2015,5.67254
+country/COG,Congo [Republic],2019,6.39562
+country/COK,Cook Islands,2000,2.58439
+country/COK,Cook Islands,2005,6.40119
+country/COK,Cook Islands,2010,8.49229
+country/COK,Cook Islands,2015,10.48172
+country/COK,Cook Islands,2019,10.55834
+country/COL,Colombia,2000,5.33948
+country/COL,Colombia,2005,5.22725
+country/COL,Colombia,2010,5.06869
+country/COL,Colombia,2015,5.01742
+country/COL,Colombia,2019,4.91572
+country/COM,Comoros,2000,0.15673
+country/COM,Comoros,2005,0.43136
+country/COM,Comoros,2010,0.19504
+country/COM,Comoros,2015,0.20396
+country/COM,Comoros,2019,0.25281
+country/CPV,Cape Verde,2000,4.57175
+country/CPV,Cape Verde,2005,5.10052
+country/CPV,Cape Verde,2010,5.63441
+country/CPV,Cape Verde,2015,5.82264
+country/CPV,Cape Verde,2019,6.27088
+country/CRI,Costa Rica,2000,4.61119
+country/CRI,Costa Rica,2005,4.5435
+country/CRI,Costa Rica,2010,3.9975
+country/CRI,Costa Rica,2015,3.50244
+country/CRI,Costa Rica,2019,3.45249
+country/CUB,Cuba,2000,5.43431
+country/CUB,Cuba,2005,5.75006
+country/CUB,Cuba,2010,5.49872
+country/CUB,Cuba,2015,5.85164
+country/CUB,Cuba,2019,6.01384
+country/CYP,Cyprus,2000,8.86417
+country/CYP,Cyprus,2005,9.88054
+country/CYP,Cyprus,2010,9.1191
+country/CYP,Cyprus,2015,8.11866
+country/CYP,Cyprus,2019,8.05289
+country/CZE,Czech Republic,2000,14.22081
+country/CZE,Czech Republic,2005,13.9892
+country/CZE,Czech Republic,2010,13.3274
+country/CZE,Czech Republic,2015,13.21968
+country/CZE,Czech Republic,2019,13.28805
+country/DEU,Germany,2000,13.81996
+country/DEU,Germany,2005,13.00788
+country/DEU,Germany,2010,12.41432
+country/DEU,Germany,2015,12.14919
+country/DEU,Germany,2019,12.21997
+country/DJI,Djibouti,2000,0.65219
+country/DJI,Djibouti,2005,0.67377
+country/DJI,Djibouti,2010,0.69242
+country/DJI,Djibouti,2015,0.53441
+country/DJI,Djibouti,2019,0.40234
+country/DMA,Dominica,2000,8.11513
+country/DMA,Dominica,2005,7.9088
+country/DMA,Dominica,2010,6.55489
+country/DMA,Dominica,2015,6.3121
+country/DMA,Dominica,2019,6.09709
+country/DNK,Denmark,2000,11.68806
+country/DNK,Denmark,2005,11.32966
+country/DNK,Denmark,2010,10.38865
+country/DNK,Denmark,2015,9.61349
+country/DNK,Denmark,2019,9.40172
+country/DOM,Dominican Republic,2000,7.90557
+country/DOM,Dominican Republic,2005,6.96088
+country/DOM,Dominican Republic,2010,6.83664
+country/DOM,Dominican Republic,2015,6.57202
+country/DOM,Dominican Republic,2019,6.76339
+country/DZA,Algeria,2000,0.30323
+country/DZA,Algeria,2005,0.4741
+country/DZA,Algeria,2010,0.43874
+country/DZA,Algeria,2015,0.5844
+country/DZA,Algeria,2019,0.61271
+country/ECU,Ecuador,2000,4.17153
+country/ECU,Ecuador,2005,3.76136
+country/ECU,Ecuador,2010,4.12051
+country/ECU,Ecuador,2015,3.84909
+country/ECU,Ecuador,2019,3.25713
+country/EGY,Egypt,2000,0.13731
+country/EGY,Egypt,2005,0.15779
+country/EGY,Egypt,2010,0.20168
+country/EGY,Egypt,2015,0.17949
+country/EGY,Egypt,2019,0.14772
+country/ERI,Eritrea,2000,1.00396
+country/ERI,Eritrea,2005,1.24925
+country/ERI,Eritrea,2010,1.44598
+country/ERI,Eritrea,2015,1.32212
+country/ERI,Eritrea,2019,1.22926
+country/ESP,Spain,2000,11.66679
+country/ESP,Spain,2005,11.95362
+country/ESP,Spain,2010,9.48963
+country/ESP,Spain,2015,9.94182
+country/ESP,Spain,2019,10.91336
+country/EST,Estonia,2000,10.45458
+country/EST,Estonia,2005,15.25045
+country/EST,Estonia,2010,14.22937
+country/EST,Estonia,2015,15.05872
+country/EST,Estonia,2019,11.26302
+country/ETH,Ethiopia,2000,1.20279
+country/ETH,Ethiopia,2005,1.39794
+country/ETH,Ethiopia,2010,1.66882
+country/ETH,Ethiopia,2015,2.51883
+country/ETH,Ethiopia,2019,3.36259
+country/FIN,Finland,2000,10.00369
+country/FIN,Finland,2005,10.94859
+country/FIN,Finland,2010,10.73588
+country/FIN,Finland,2015,9.43487
+country/FIN,Finland,2019,9.15577
+country/FJI,Fiji,2000,2.40679
+country/FJI,Fiji,2005,2.67437
+country/FJI,Fiji,2010,2.84961
+country/FJI,Fiji,2015,3.05805
+country/FJI,Fiji,2019,3.44896
+country/FRA,France,2000,13.71902
+country/FRA,France,2005,12.81452
+country/FRA,France,2010,12.25158
+country/FRA,France,2015,11.72756
+country/FRA,France,2019,11.30123
+country/FSM,Federated States of Micronesia,2000,3.38574
+country/FSM,Federated States of Micronesia,2005,2.51241
+country/FSM,Federated States of Micronesia,2010,2.49966
+country/FSM,Federated States of Micronesia,2015,2.09332
+country/FSM,Federated States of Micronesia,2019,2.12472
+country/GAB,Gabon,2000,9.64371
+country/GAB,Gabon,2005,8.89378
+country/GAB,Gabon,2010,8.91396
+country/GAB,Gabon,2015,8.60308
+country/GAB,Gabon,2019,7.33414
+country/GBR,United Kingdom,2000,12.27756
+country/GBR,United Kingdom,2005,12.37859
+country/GBR,United Kingdom,2010,10.95399
+country/GBR,United Kingdom,2015,10.51561
+country/GBR,United Kingdom,2019,10.8168
+country/GEO,Georgia,2000,10.56528
+country/GEO,Georgia,2005,12.26199
+country/GEO,Georgia,2010,14.83722
+country/GEO,Georgia,2015,13.94713
+country/GEO,Georgia,2019,14.32856
+country/GHA,Ghana,2000,5.32188
+country/GHA,Ghana,2005,5.10609
+country/GHA,Ghana,2010,5.45291
+country/GHA,Ghana,2015,5.00805
+country/GHA,Ghana,2019,4.54779
+country/GIN,Guinea,2000,0.29239
+country/GIN,Guinea,2005,0.35966
+country/GIN,Guinea,2010,0.30785
+country/GIN,Guinea,2015,0.49733
+country/GIN,Guinea,2019,0.46907
+country/GMB,Gambia,2000,3.73916
+country/GMB,Gambia,2005,3.82935
+country/GMB,Gambia,2010,3.16961
+country/GMB,Gambia,2015,2.07011
+country/GMB,Gambia,2019,1.11406
+country/GNB,Guinea-Bissau,2000,4.147
+country/GNB,Guinea-Bissau,2005,4.44712
+country/GNB,Guinea-Bissau,2010,3.88285
+country/GNB,Guinea-Bissau,2015,3.98813
+country/GNB,Guinea-Bissau,2019,4.14307
+country/GNQ,Equatorial Guinea,2000,7.75002
+country/GNQ,Equatorial Guinea,2005,9.11411
+country/GNQ,Equatorial Guinea,2010,9.16365
+country/GNQ,Equatorial Guinea,2015,8.71247
+country/GNQ,Equatorial Guinea,2019,6.94451
+country/GRC,Greece,2000,8.72506
+country/GRC,Greece,2005,9.27097
+country/GRC,Greece,2010,8.71981
+country/GRC,Greece,2015,7.4752
+country/GRC,Greece,2019,7.11519
+country/GRD,Grenada,2000,7.6851
+country/GRD,Grenada,2005,7.93838
+country/GRD,Grenada,2010,7.55081
+country/GRD,Grenada,2015,7.76515
+country/GRD,Grenada,2019,8.05902
+country/GTM,Guatemala,2000,2.41236
+country/GTM,Guatemala,2005,2.27228
+country/GTM,Guatemala,2010,2.04364
+country/GTM,Guatemala,2015,1.64841
+country/GTM,Guatemala,2019,1.62539
+country/GUY,Guyana,2000,5.38478
+country/GUY,Guyana,2005,5.82427
+country/GUY,Guyana,2010,5.76731
+country/GUY,Guyana,2015,5.74604
+country/GUY,Guyana,2019,5.34695
+country/HND,Honduras,2000,3.09442
+country/HND,Honduras,2005,3.39414
+country/HND,Honduras,2010,3.1297
+country/HND,Honduras,2015,2.85145
+country/HND,Honduras,2019,3.1686
+country/HRV,Croatia,2000,10.94054
+country/HRV,Croatia,2005,9.4624
+country/HRV,Croatia,2010,9.47901
+country/HRV,Croatia,2015,8.59113
+country/HRV,Croatia,2019,8.54359
+country/HTI,Haiti,2000,4.14456
+country/HTI,Haiti,2005,4.01783
+country/HTI,Haiti,2010,3.1354
+country/HTI,Haiti,2015,3.2231
+country/HTI,Haiti,2019,3.45064
+country/HUN,Hungary,2000,12.38419
+country/HUN,Hungary,2005,12.58286
+country/HUN,Hungary,2010,10.83775
+country/HUN,Hungary,2015,10.67668
+country/HUN,Hungary,2019,10.59925
+country/IDN,Indonesia,2000,0.08298
+country/IDN,Indonesia,2005,0.08199
+country/IDN,Indonesia,2010,0.10398
+country/IDN,Indonesia,2015,0.11112
+country/IDN,Indonesia,2019,0.11037
+country/IND,India,2000,1.97474
+country/IND,India,2005,2.38698
+country/IND,India,2010,4.61673
+country/IND,India,2015,4.95978
+country/IND,India,2019,4.92498
+country/IRL,Ireland,2000,15.03272
+country/IRL,Ireland,2005,14.14072
+country/IRL,Ireland,2010,12.21442
+country/IRL,Ireland,2015,11.71409
+country/IRL,Ireland,2019,11.7039
+country/IRN,Iran,2000,0.02131
+country/IRN,Iran,2005,0.08456
+country/IRN,Iran,2010,1.1239
+country/IRN,Iran,2015,0.43723
+country/IRN,Iran,2019,0.70015
+country/IRQ,Iraq,2000,0.18899
+country/IRQ,Iraq,2005,0.14291
+country/IRQ,Iraq,2010,0.23983
+country/IRQ,Iraq,2015,0.2307
+country/IRQ,Iraq,2019,0.24048
+country/ISL,Iceland,2000,6.91687
+country/ISL,Iceland,2005,7.52491
+country/ISL,Iceland,2010,7.47418
+country/ISL,Iceland,2015,7.84791
+country/ISL,Iceland,2019,8.07439
+country/ISR,Israel,2000,2.92545
+country/ISR,Israel,2005,2.8461
+country/ISR,Israel,2010,3.16162
+country/ISR,Israel,2015,2.94125
+country/ISR,Israel,2019,3.00583
+country/ITA,Italy,2000,9.95187
+country/ITA,Italy,2005,8.31721
+country/ITA,Italy,2010,7.21902
+country/ITA,Italy,2015,7.67835
+country/ITA,Italy,2019,7.96607
+country/JAM,Jamaica,2000,3.33738
+country/JAM,Jamaica,2005,3.13045
+country/JAM,Jamaica,2010,3.04422
+country/JAM,Jamaica,2015,3.38755
+country/JAM,Jamaica,2019,3.60021
+country/JOR,Jordan,2000,0.49358
+country/JOR,Jordan,2005,0.5001
+country/JOR,Jordan,2010,0.47996
+country/JOR,Jordan,2015,0.36628
+country/JOR,Jordan,2019,0.30566
+country/JPN,Japan,2000,7.65855
+country/JPN,Japan,2005,7.41497
+country/JPN,Japan,2010,6.77009
+country/JPN,Japan,2015,6.71821
+country/JPN,Japan,2019,6.68016
+country/KAZ,Kazakhstan,2000,6.64084
+country/KAZ,Kazakhstan,2005,7.4132
+country/KAZ,Kazakhstan,2010,4.20016
+country/KAZ,Kazakhstan,2015,4.17174
+country/KAZ,Kazakhstan,2019,4.52228
+country/KEN,Kenya,2000,2.15626
+country/KEN,Kenya,2005,2.15478
+country/KEN,Kenya,2010,2.51236
+country/KEN,Kenya,2015,2.781
+country/KEN,Kenya,2019,2.86537
+country/KGZ,Kyrgyzstan,2000,5.53183
+country/KGZ,Kyrgyzstan,2005,6.74098
+country/KGZ,Kyrgyzstan,2010,6.3873
+country/KGZ,Kyrgyzstan,2015,6.16956
+country/KGZ,Kyrgyzstan,2019,4.95335
+country/KHM,Cambodia,2000,1.80814
+country/KHM,Cambodia,2005,2.80631
+country/KHM,Cambodia,2010,4.70848
+country/KHM,Cambodia,2015,7.06241
+country/KHM,Cambodia,2019,8.48211
+country/KIR,Kiribati,2000,1.46528
+country/KIR,Kiribati,2005,1.11892
+country/KIR,Kiribati,2010,0.65397
+country/KIR,Kiribati,2015,0.70904
+country/KIR,Kiribati,2019,0.75599
+country/KNA,Saint Kitts and Nevis,2000,6.45746
+country/KNA,Saint Kitts and Nevis,2005,7.78943
+country/KNA,Saint Kitts and Nevis,2010,6.46794
+country/KNA,Saint Kitts and Nevis,2015,6.11651
+country/KNA,Saint Kitts and Nevis,2019,6.34118
+country/KOR,South Korea,2000,10.92941
+country/KOR,South Korea,2005,9.507
+country/KOR,South Korea,2010,9.37587
+country/KOR,South Korea,2015,8.52494
+country/KOR,South Korea,2019,8.18953
+country/KWT,Kuwait,2000,0
+country/KWT,Kuwait,2005,0
+country/KWT,Kuwait,2010,0
+country/KWT,Kuwait,2015,0
+country/KWT,Kuwait,2019,0
+country/LAO,Laos,2000,8.17678
+country/LAO,Laos,2005,7.82161
+country/LAO,Laos,2010,10.41566
+country/LAO,Laos,2015,11.30905
+country/LAO,Laos,2019,11.52024
+country/LBN,Lebanon,2000,2.28251
+country/LBN,Lebanon,2005,1.93744
+country/LBN,Lebanon,2010,1.81577
+country/LBN,Lebanon,2015,1.53351
+country/LBN,Lebanon,2019,1.48062
+country/LBR,Liberia,2000,4.49717
+country/LBR,Liberia,2005,4.32343
+country/LBR,Liberia,2010,3.89923
+country/LBR,Liberia,2015,3.62643
+country/LBR,Liberia,2019,3.64307
+country/LBY,Libya,2000,0.00703
+country/LBY,Libya,2005,0.02729
+country/LBY,Libya,2010,0.00691
+country/LBY,Libya,2015,0.01084
+country/LBY,Libya,2019,0.0084
+country/LCA,Saint Lucia,2000,10.34978
+country/LCA,Saint Lucia,2005,11.53567
+country/LCA,Saint Lucia,2010,9.59824
+country/LCA,Saint Lucia,2015,8.63178
+country/LCA,Saint Lucia,2019,9.47123
+country/LKA,Sri Lanka,2000,1.87767
+country/LKA,Sri Lanka,2005,2.0569
+country/LKA,Sri Lanka,2010,2.60332
+country/LKA,Sri Lanka,2015,2.86093
+country/LKA,Sri Lanka,2019,2.82954
+country/LSO,Lesotho,2000,3.75571
+country/LSO,Lesotho,2005,3.64693
+country/LSO,Lesotho,2010,3.38959
+country/LSO,Lesotho,2015,3.28338
+country/LSO,Lesotho,2019,4.54072
+country/LTU,Lithuania,2000,11.5037
+country/LTU,Lithuania,2005,13.52593
+country/LTU,Lithuania,2010,14.05427
+country/LTU,Lithuania,2015,14.1729
+country/LTU,Lithuania,2019,11.7853
+country/LUX,Luxembourg,2000,13.65228
+country/LUX,Luxembourg,2005,12.74918
+country/LUX,Luxembourg,2010,12.13358
+country/LUX,Luxembourg,2015,11.71343
+country/LUX,Luxembourg,2019,11.5288
+country/LVA,Latvia,2000,8.89898
+country/LVA,Latvia,2005,10.86991
+country/LVA,Latvia,2010,10.99456
+country/LVA,Latvia,2015,11.60985
+country/LVA,Latvia,2019,13.09042
+country/MAR,Morocco,2000,0.46336
+country/MAR,Morocco,2005,0.48119
+country/MAR,Morocco,2010,0.50344
+country/MAR,Morocco,2015,0.40654
+country/MAR,Morocco,2019,0.48891
+country/MDA,Moldova,2000,10.36363
+country/MDA,Moldova,2005,12.94856
+country/MDA,Moldova,2010,11.4277
+country/MDA,Moldova,2015,11.34843
+country/MDA,Moldova,2019,11.36078
+country/MDG,Madagascar,2000,1.46215
+country/MDG,Madagascar,2005,0.93599
+country/MDG,Madagascar,2010,1.06442
+country/MDG,Madagascar,2015,1.00935
+country/MDG,Madagascar,2019,1.02054
+country/MDV,Maldives,2000,1.74565
+country/MDV,Maldives,2005,1.36587
+country/MDV,Maldives,2010,1.55865
+country/MDV,Maldives,2015,1.35468
+country/MDV,Maldives,2019,1.42565
+country/MEX,Mexico,2000,6.16331
+country/MEX,Mexico,2005,6.19044
+country/MEX,Mexico,2010,5.23485
+country/MEX,Mexico,2015,5.15441
+country/MEX,Mexico,2019,5.71942
+country/MKD,Macedonia [FYROM],2000,4.46226
+country/MKD,Macedonia [FYROM],2005,4.75787
+country/MKD,Macedonia [FYROM],2010,4.32093
+country/MKD,Macedonia [FYROM],2015,4.29946
+country/MKD,Macedonia [FYROM],2019,4.61578
+country/MLI,Mali,2000,0.81598
+country/MLI,Mali,2005,0.77394
+country/MLI,Mali,2010,3.4041
+country/MLI,Mali,2015,4.58867
+country/MLI,Mali,2019,4.34772
+country/MLT,Malta,2000,5.69825
+country/MLT,Malta,2005,6.76578
+country/MLT,Malta,2010,6.90897
+country/MLT,Malta,2015,7.71665
+country/MLT,Malta,2019,8.52383
+country/MMR,Myanmar,2000,0.37324
+country/MMR,Myanmar,2005,0.7068
+country/MMR,Myanmar,2010,1.09515
+country/MMR,Myanmar,2015,1.61673
+country/MMR,Myanmar,2019,2.11591
+country/MNE,Montenegro,2010,10.3988
+country/MNE,Montenegro,2015,9.55367
+country/MNE,Montenegro,2019,10.34273
+country/MNG,Mongolia,2000,2.83312
+country/MNG,Mongolia,2005,4.50856
+country/MNG,Mongolia,2010,7.7572
+country/MNG,Mongolia,2015,9.65784
+country/MNG,Mongolia,2019,7.93383
+country/MOZ,Mozambique,2000,1.09
+country/MOZ,Mozambique,2005,1.04532
+country/MOZ,Mozambique,2010,1.23083
+country/MOZ,Mozambique,2015,1.75973
+country/MOZ,Mozambique,2019,2.02949
+country/MRT,Mauritania,2000,0
+country/MRT,Mauritania,2005,0
+country/MRT,Mauritania,2010,0
+country/MRT,Mauritania,2015,0
+country/MRT,Mauritania,2019,0
+country/MUS,Mauritius,2000,8.0134
+country/MUS,Mauritius,2005,7.86182
+country/MUS,Mauritius,2010,7.67242
+country/MUS,Mauritius,2015,7.40097
+country/MUS,Mauritius,2019,7.52215
+country/MWI,Malawi,2000,3.00077
+country/MWI,Malawi,2005,3.13159
+country/MWI,Malawi,2010,3.57067
+country/MWI,Malawi,2015,3.37375
+country/MWI,Malawi,2019,3.23678
+country/MYS,Malaysia,2000,0.62349
+country/MYS,Malaysia,2005,0.58713
+country/MYS,Malaysia,2010,0.60138
+country/MYS,Malaysia,2015,0.65486
+country/MYS,Malaysia,2019,0.75939
+country/NAM,Namibia,2000,4.65141
+country/NAM,Namibia,2005,4.45443
+country/NAM,Namibia,2010,4.95945
+country/NAM,Namibia,2015,6.00647
+country/NAM,Namibia,2019,5.92607
+country/NER,Niger,2000,0.13822
+country/NER,Niger,2005,0.1403
+country/NER,Niger,2010,0.1657
+country/NER,Niger,2015,0.1825
+country/NER,Niger,2019,0.13121
+country/NGA,Nigeria,2000,7.93168
+country/NGA,Nigeria,2005,7.90863
+country/NGA,Nigeria,2010,5.06426
+country/NGA,Nigeria,2015,4.38764
+country/NGA,Nigeria,2019,4.21026
+country/NIC,Nicaragua,2000,3.92988
+country/NIC,Nicaragua,2005,4.1123
+country/NIC,Nicaragua,2010,3.74944
+country/NIC,Nicaragua,2015,4.11369
+country/NIC,Nicaragua,2019,4.17178
+country/NIU,Niue,2000,7.70725
+country/NIU,Niue,2005,7.2588
+country/NIU,Niue,2010,6.7315
+country/NIU,Niue,2015,9.07508
+country/NIU,Niue,2019,9.34831
+country/NLD,Netherlands,2000,11.13971
+country/NLD,Netherlands,2005,10.74507
+country/NLD,Netherlands,2010,10.19669
+country/NLD,Netherlands,2015,9.3835
+country/NLD,Netherlands,2019,9.30324
+country/NOR,Norway,2000,6.6346
+country/NOR,Norway,2005,7.26719
+country/NOR,Norway,2010,7.42912
+country/NOR,Norway,2015,6.82976
+country/NOR,Norway,2019,6.80397
+country/NPL,Nepal,2000,0.19932
+country/NPL,Nepal,2005,0.31087
+country/NPL,Nepal,2010,0.95337
+country/NPL,Nepal,2015,1.21792
+country/NPL,Nepal,2019,1.36347
+country/NRU,Nauru,2000,4.46581
+country/NRU,Nauru,2005,2.75773
+country/NRU,Nauru,2010,4.1628
+country/NRU,Nauru,2015,2.94498
+country/NRU,Nauru,2019,2.94225
+country/NZL,New Zealand,2000,9.77084
+country/NZL,New Zealand,2005,10.15271
+country/NZL,New Zealand,2010,10.27561
+country/NZL,New Zealand,2015,9.69342
+country/NZL,New Zealand,2019,9.88698
+country/OMN,Oman,2000,0.81881
+country/OMN,Oman,2005,1.0419
+country/OMN,Oman,2010,0.88015
+country/OMN,Oman,2015,0.80973
+country/OMN,Oman,2019,0.87812
+country/PAK,Pakistan,2000,0.03306
+country/PAK,Pakistan,2005,0.05025
+country/PAK,Pakistan,2010,0.0792
+country/PAK,Pakistan,2015,0.09552
+country/PAK,Pakistan,2019,0.10347
+country/PAN,Panama,2000,5.37223
+country/PAN,Panama,2005,5.38225
+country/PAN,Panama,2010,6.50525
+country/PAN,Panama,2015,6.59
+country/PAN,Panama,2019,6.5962
+country/PER,Peru,2000,6.02938
+country/PER,Peru,2005,6.17756
+country/PER,Peru,2010,7.53994
+country/PER,Peru,2015,7.54729
+country/PER,Peru,2019,7.45063
+country/PHL,Philippines,2000,5.82457
+country/PHL,Philippines,2005,5.63677
+country/PHL,Philippines,2010,6.1214
+country/PHL,Philippines,2015,5.85233
+country/PHL,Philippines,2019,6.1811
+country/PNG,Papua New Guinea,2000,2.17703
+country/PNG,Papua New Guinea,2005,1.87577
+country/PNG,Papua New Guinea,2010,1.401
+country/PNG,Papua New Guinea,2015,1.72634
+country/PNG,Papua New Guinea,2019,1.69582
+country/POL,Poland,2000,9.6517
+country/POL,Poland,2005,10.71499
+country/POL,Poland,2010,11.30438
+country/POL,Poland,2015,11.46278
+country/POL,Poland,2019,11.62513
+country/PRK,North Korea,2000,3.873
+country/PRK,North Korea,2005,4.08559
+country/PRK,North Korea,2010,4.42827
+country/PRK,North Korea,2015,4.44885
+country/PRK,North Korea,2019,4.28537
+country/PRT,Portugal,2000,12.77447
+country/PRT,Portugal,2005,12.17916
+country/PRT,Portugal,2010,11.40099
+country/PRT,Portugal,2015,10.53851
+country/PRT,Portugal,2019,10.44538
+country/PRY,Paraguay,2000,5.67541
+country/PRY,Paraguay,2005,5.88308
+country/PRY,Paraguay,2010,6.37117
+country/PRY,Paraguay,2015,5.41486
+country/PRY,Paraguay,2019,5.60061
+country/QAT,Qatar,2000,0.94173
+country/QAT,Qatar,2005,1.30372
+country/QAT,Qatar,2010,1.17065
+country/QAT,Qatar,2015,1.16877
+country/QAT,Qatar,2019,1.14628
+country/ROU,Romania,2000,19.04727
+country/ROU,Romania,2005,18.31993
+country/ROU,Romania,2010,17.61868
+country/ROU,Romania,2015,16.85203
+country/ROU,Romania,2019,16.98964
+country/RUS,Russia,2000,13.85576
+country/RUS,Russia,2005,14.50008
+country/RUS,Russia,2010,13.75669
+country/RUS,Russia,2015,11.63634
+country/RUS,Russia,2019,10.42279
+country/RWA,Rwanda,2000,1.42785
+country/RWA,Rwanda,2005,1.3965
+country/RWA,Rwanda,2010,1.24794
+country/RWA,Rwanda,2015,1.37332
+country/RWA,Rwanda,2019,1.87832
+country/SAU,Saudi Arabia,2000,0
+country/SAU,Saudi Arabia,2005,0
+country/SAU,Saudi Arabia,2010,0
+country/SAU,Saudi Arabia,2015,0
+country/SAU,Saudi Arabia,2019,0
+country/SDN,Sudan,2000,0
+country/SDN,Sudan,2005,0
+country/SDN,Sudan,2010,0.04509
+country/SDN,Sudan,2015,0.18558
+country/SDN,Sudan,2019,0.00506
+country/SEN,Senegal,2000,0.47277
+country/SEN,Senegal,2005,0.47006
+country/SEN,Senegal,2010,0.41237
+country/SEN,Senegal,2015,0.37351
+country/SEN,Senegal,2019,0.40913
+country/SGP,Singapore,2000,2.27639
+country/SGP,Singapore,2005,1.61736
+country/SGP,Singapore,2010,1.92265
+country/SGP,Singapore,2015,1.91192
+country/SGP,Singapore,2019,1.87287
+country/SLB,Solomon Islands,2000,0.75746
+country/SLB,Solomon Islands,2005,1.04491
+country/SLB,Solomon Islands,2010,1.11571
+country/SLB,Solomon Islands,2015,1.0704
+country/SLB,Solomon Islands,2019,1.61601
+country/SLE,Sierra Leone,2000,0.22448
+country/SLE,Sierra Leone,2005,0.22447
+country/SLE,Sierra Leone,2010,0.31206
+country/SLE,Sierra Leone,2015,0.30534
+country/SLE,Sierra Leone,2019,0.26448
+country/SLV,El Salvador,2000,3.14422
+country/SLV,El Salvador,2005,3.09464
+country/SLV,El Salvador,2010,2.70792
+country/SLV,El Salvador,2015,2.88672
+country/SLV,El Salvador,2019,3.28108
+country/SOM,Somalia,2000,0
+country/SOM,Somalia,2005,0
+country/SOM,Somalia,2010,0
+country/SOM,Somalia,2015,0
+country/SOM,Somalia,2019,0
+country/SRB,Serbia,2010,9.93455
+country/SRB,Serbia,2015,7.84315
+country/SRB,Serbia,2019,7.88971
+country/STP,São Tomé and Príncipe,2000,6.73692
+country/STP,São Tomé and Príncipe,2005,7.25627
+country/STP,São Tomé and Príncipe,2010,5.91618
+country/STP,São Tomé and Príncipe,2015,5.92774
+country/STP,São Tomé and Príncipe,2019,5.00744
+country/SUR,Suriname,2000,4.73893
+country/SUR,Suriname,2005,4.96837
+country/SUR,Suriname,2010,5.70046
+country/SUR,Suriname,2015,5.67636
+country/SUR,Suriname,2019,6.63315
+country/SVK,Slovakia,2000,11.09334
+country/SVK,Slovakia,2005,10.61838
+country/SVK,Slovakia,2010,10.54253
+country/SVK,Slovakia,2015,10.31864
+country/SVK,Slovakia,2019,10.47519
+country/SVN,Slovenia,2000,12.09817
+country/SVN,Slovenia,2005,11.8105
+country/SVN,Slovenia,2010,11.14347
+country/SVN,Slovenia,2015,11.57815
+country/SVN,Slovenia,2019,10.97589
+country/SWE,Sweden,2000,9.3746
+country/SWE,Sweden,2005,9.31084
+country/SWE,Sweden,2010,9.78872
+country/SWE,Sweden,2015,9.4453
+country/SWE,Sweden,2019,9.29617
+country/SWZ,Eswatini,2000,9.42971
+country/SWZ,Eswatini,2005,8.09138
+country/SWZ,Eswatini,2010,7.15288
+country/SWZ,Eswatini,2015,7.7307
+country/SWZ,Eswatini,2019,8.09183
+country/SYC,Seychelles,2000,7.41475
+country/SYC,Seychelles,2005,8.08049
+country/SYC,Seychelles,2010,7.76804
+country/SYC,Seychelles,2015,12.03243
+country/SYC,Seychelles,2019,11.98621
+country/SYR,Syria,2000,1.2907
+country/SYR,Syria,2005,1.10844
+country/SYR,Syria,2010,0.99178
+country/SYR,Syria,2015,0.29004
+country/SYR,Syria,2019,0.19829
+country/TCD,Chad,2000,2.51123
+country/TCD,Chad,2005,3.08073
+country/TCD,Chad,2010,3.85514
+country/TCD,Chad,2015,4.57617
+country/TCD,Chad,2019,3.73055
+country/TGO,Togo,2000,1.49688
+country/TGO,Togo,2005,1.69345
+country/TGO,Togo,2010,1.79366
+country/TGO,Togo,2015,1.72385
+country/TGO,Togo,2019,1.42014
+country/THA,Thailand,2000,8.61376
+country/THA,Thailand,2005,9.35967
+country/THA,Thailand,2010,7.56742
+country/THA,Thailand,2015,8.16237
+country/THA,Thailand,2019,7.84894
+country/TJK,Tajikistan,2000,0.90118
+country/TJK,Tajikistan,2005,0.76232
+country/TJK,Tajikistan,2010,0.69156
+country/TJK,Tajikistan,2015,0.88627
+country/TJK,Tajikistan,2019,0.86628
+country/TKM,Turkmenistan,2000,2.63152
+country/TKM,Turkmenistan,2005,2.65514
+country/TKM,Turkmenistan,2010,2.66016
+country/TKM,Turkmenistan,2015,3.20481
+country/TKM,Turkmenistan,2019,2.92752
+country/TLS,East Timor,2000,0.54794
+country/TLS,East Timor,2005,0.3132
+country/TLS,East Timor,2010,0.29577
+country/TLS,East Timor,2015,0.47328
+country/TLS,East Timor,2019,0.40188
+country/TON,Tonga,2000,1.46143
+country/TON,Tonga,2005,1.64124
+country/TON,Tonga,2010,1.18253
+country/TON,Tonga,2015,0.36311
+country/TON,Tonga,2019,0.37713
+country/TTO,Trinidad and Tobago,2000,5.011
+country/TTO,Trinidad and Tobago,2005,5.99176
+country/TTO,Trinidad and Tobago,2010,6.15249
+country/TTO,Trinidad and Tobago,2015,6.23252
+country/TTO,Trinidad and Tobago,2019,6.06472
+country/TUN,Tunisia,2000,1.6287
+country/TUN,Tunisia,2005,1.70784
+country/TUN,Tunisia,2010,1.66206
+country/TUN,Tunisia,2015,2.02867
+country/TUN,Tunisia,2019,2.01463
+country/TUR,Turkey,2000,2.46224
+country/TUR,Turkey,2005,2.0562
+country/TUR,Turkey,2010,2.12205
+country/TUR,Turkey,2015,1.89513
+country/TUR,Turkey,2019,1.82036
+country/TUV,Tuvalu,2000,1.75872
+country/TUV,Tuvalu,2005,1.80488
+country/TUV,Tuvalu,2010,1.59136
+country/TUV,Tuvalu,2015,1.86243
+country/TUV,Tuvalu,2019,1.24819
+country/TZA,Tanzania,2000,11.43022
+country/TZA,Tanzania,2005,11.5285
+country/TZA,Tanzania,2010,11.92389
+country/TZA,Tanzania,2015,11.64543
+country/TZA,Tanzania,2019,10.35652
+country/UGA,Uganda,2000,17.78958
+country/UGA,Uganda,2005,17.15943
+country/UGA,Uganda,2010,13.99821
+country/UGA,Uganda,2015,13.28192
+country/UGA,Uganda,2019,12.2144
+country/UKR,Ukraine,2000,10.5825
+country/UKR,Ukraine,2005,10.27644
+country/UKR,Ukraine,2010,11.65607
+country/UKR,Ukraine,2015,9.72957
+country/UKR,Ukraine,2019,8.69842
+country/URY,Uruguay,2000,6.97211
+country/URY,Uruguay,2005,6.39501
+country/URY,Uruguay,2010,6.31048
+country/URY,Uruguay,2015,6.02212
+country/URY,Uruguay,2019,5.45265
+country/USA,United States,2000,9.05296
+country/USA,United States,2005,9.29658
+country/USA,United States,2010,9.34309
+country/USA,United States,2015,9.48589
+country/USA,United States,2019,9.56731
+country/UZB,Uzbekistan,2000,3.53753
+country/UZB,Uzbekistan,2005,4.33527
+country/UZB,Uzbekistan,2010,1.78629
+country/UZB,Uzbekistan,2015,2.54709
+country/UZB,Uzbekistan,2019,2.60223
+country/VCT,Saint Vincent and the Grenadines,2000,4.5908
+country/VCT,Saint Vincent and the Grenadines,2005,5.39126
+country/VCT,Saint Vincent and the Grenadines,2010,6.65703
+country/VCT,Saint Vincent and the Grenadines,2015,7.00715
+country/VCT,Saint Vincent and the Grenadines,2019,7.15801
+country/VEN,Venezuela,2000,8.17039
+country/VEN,Venezuela,2005,8.43051
+country/VEN,Venezuela,2010,7.74988
+country/VEN,Venezuela,2015,6.05004
+country/VEN,Venezuela,2019,3.01625
+country/VNM,Vietnam,2000,3.28119
+country/VNM,Vietnam,2005,4.80995
+country/VNM,Vietnam,2010,7.36591
+country/VNM,Vietnam,2015,8.85372
+country/VNM,Vietnam,2019,9.33984
+country/VUT,Vanuatu,2000,1.26851
+country/VUT,Vanuatu,2005,1.17162
+country/VUT,Vanuatu,2010,1.66663
+country/VUT,Vanuatu,2015,1.68768
+country/VUT,Vanuatu,2019,1.87288
+country/WSM,Samoa,2000,4.04168
+country/WSM,Samoa,2005,3.88371
+country/WSM,Samoa,2010,2.59398
+country/WSM,Samoa,2015,2.18089
+country/WSM,Samoa,2019,2.39054
+country/YEM,Yemen,2000,0.12236
+country/YEM,Yemen,2005,0.07173
+country/YEM,Yemen,2010,0.05843
+country/YEM,Yemen,2015,0.04023
+country/YEM,Yemen,2019,0.02778
+country/ZAF,South Africa,2000,8.96411
+country/ZAF,South Africa,2005,8.74658
+country/ZAF,South Africa,2010,8.67807
+country/ZAF,South Africa,2015,8.88007
+country/ZAF,South Africa,2019,8.76621
+country/ZMB,Zambia,2000,3.5577
+country/ZMB,Zambia,2005,3.3306
+country/ZMB,Zambia,2010,3.30821
+country/ZMB,Zambia,2015,3.72765
+country/ZMB,Zambia,2019,3.85176
+country/ZWE,Zimbabwe,2000,3.0261
+country/ZWE,Zimbabwe,2005,2.74545
+country/ZWE,Zimbabwe,2010,3.31307
+country/ZWE,Zimbabwe,2015,3.74794
+country/ZWE,Zimbabwe,2019,3.62809

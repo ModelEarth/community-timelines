@@ -1,0 +1,191 @@
+place,name,date,value
+country/AFG,Afghanistan,2016,0.4
+country/AGO,Angola,2016,6
+country/ALB,Albania,2016,5.9
+country/AND,Andorra,2016,5.9
+country/ARE,United Arab Emirates,2016,0.7
+country/ARG,Argentina,2016,6.8
+country/ARM,Armenia,2016,5.7
+country/ATG,Antigua and Barbuda,2016,6.5
+country/AUS,Australia,2016,4.4
+country/AUT,Austria,2016,12
+country/AZE,Azerbaijan,2016,6
+country/BDI,Burundi,2016,6.8
+country/BEL,Belgium,2016,8.1
+country/BEN,Benin,2016,6.4
+country/BFA,Burkina Faso,2016,1.8
+country/BGD,Bangladesh,2016,0.8
+country/BGR,Bulgaria,2016,6.9
+country/BHR,Bahrain,2016,1.6
+country/BHS,Bahamas,2016,6.7
+country/BIH,Bosnia and Herzegovina,2016,6
+country/BLR,Belarus,2016,18.8
+country/BLZ,Belize,2016,7.3
+country/BOL,Bolivia,2016,6.7
+country/BRA,Brazil,2016,4.2
+country/BRB,Barbados,2016,6.7
+country/BRN,Brunei,2016,2.3
+country/BTN,Bhutan,2016,2.1
+country/BWA,Botswana,2016,7.1
+country/CAF,Central African Republic,2016,3.8
+country/CAN,Canada,2016,8
+country/CHE,Switzerland,2016,9.5
+country/CHL,Chile,2016,6
+country/CHN,China,2016,4.4
+country/CIV,Côte d'Ivoire,2016,10
+country/CMR,Cameroon,2016,7
+country/COD,Congo [DRC],2016,5
+country/COG,Congo [Republic],2016,2.1
+country/COK,Cook Islands,2016,5.3
+country/COL,Colombia,2016,7
+country/COM,Comoros,2016,0.7
+country/CPV,Cape Verde,2016,6.3
+country/CRI,Costa Rica,2016,6.9
+country/CUB,Cuba,2016,6.6
+country/CYP,Cyprus,2016,6.9
+country/CZE,Czech Republic,2016,6
+country/DEU,Germany,2016,6.8
+country/DJI,Djibouti,2016,0.8
+country/DMA,Dominica,2016,6.8
+country/DNK,Denmark,2016,7.5
+country/DOM,Dominican Republic,2016,6.8
+country/DZA,Algeria,2016,0.8
+country/ECU,Ecuador,2016,6.7
+country/EGY,Egypt,2016,1.4
+country/ERI,Eritrea,2016,2.2
+country/ESP,Spain,2016,1.5
+country/EST,Estonia,2016,12.2
+country/ETH,Ethiopia,2016,2.5
+country/FIN,Finland,2016,9.1
+country/FJI,Fiji,2016,5.4
+country/FRA,France,2016,7
+country/FSM,Federated States of Micronesia,2016,5.3
+country/GAB,Gabon,2016,6.9
+country/GBR,United Kingdom,2016,8.7
+country/GEO,Georgia,2016,4.6
+country/GHA,Ghana,2016,4.1
+country/GIN,Guinea,2016,0.7
+country/GMB,Gambia,2016,1
+country/GNB,Guinea-Bissau,2016,1
+country/GNQ,Equatorial Guinea,2016,6.8
+country/GRC,Greece,2016,6.1
+country/GRD,Grenada,2016,6.6
+country/GTM,Guatemala,2016,6.4
+country/GUY,Guyana,2016,7.2
+country/HND,Honduras,2016,6.7
+country/HRV,Croatia,2016,5.8
+country/HTI,Haiti,2016,6.9
+country/HUN,Hungary,2016,21.2
+country/IDN,Indonesia,2016,0.8
+country/IND,India,2016,4.9
+country/IRL,Ireland,2016,8.5
+country/IRN,Iran,2016,1
+country/IRQ,Iraq,2016,0.4
+country/ISL,Iceland,2016,4.4
+country/ISR,Israel,2016,5.9
+country/ITA,Italy,2016,1.3
+country/JAM,Jamaica,2016,5.2
+country/JOR,Jordan,2016,0.4
+country/JPN,Japan,2016,3.4
+country/KAZ,Kazakhstan,2016,6
+country/KEN,Kenya,2016,4
+country/KGZ,Kyrgyzstan,2016,5.9
+country/KHM,Cambodia,2016,5.1
+country/KIR,Kiribati,2016,5.2
+country/KNA,Saint Kitts and Nevis,2016,6.6
+country/KOR,South Korea,2016,13.9
+country/KWT,Kuwait,2016,0.4
+country/LAO,Laos,2016,5.2
+country/LBN,Lebanon,2016,8.7
+country/LBR,Liberia,2016,5.2
+country/LBY,Libya,2016,0.3
+country/LCA,Saint Lucia,2016,6.5
+country/LKA,Sri Lanka,2016,3.1
+country/LSO,Lesotho,2016,5.2
+country/LTU,Lithuania,2016,11
+country/LUX,Luxembourg,2016,6.6
+country/LVA,Latvia,2016,15.5
+country/MAR,Morocco,2016,0.4
+country/MDA,Moldova,2016,6
+country/MDG,Madagascar,2016,2.6
+country/MDV,Maldives,2016,2.3
+country/MEX,Mexico,2016,2.3
+country/MKD,Macedonia [FYROM],2016,6
+country/MLI,Mali,2016,0.8
+country/MLT,Malta,2016,3.6
+country/MMR,Myanmar,2016,1.9
+country/MNE,Montenegro,2016,6
+country/MNG,Mongolia,2016,7.8
+country/MOZ,Mozambique,2016,3.2
+country/MRT,Mauritania,2016,0.4
+country/MUS,Mauritius,2016,5.5
+country/MWI,Malawi,2016,3.5
+country/MYS,Malaysia,2016,3
+country/NAM,Namibia,2016,6.3
+country/NER,Niger,2016,0.7
+country/NGA,Nigeria,2016,0.6
+country/NIC,Nicaragua,2016,6.6
+country/NIU,Niue,2016,5.3
+country/NLD,Netherlands,2016,1.5
+country/NOR,Norway,2016,7.2
+country/NPL,Nepal,2016,1.8
+country/NRU,Nauru,2016,5.3
+country/NZL,New Zealand,2016,4
+country/OMN,Oman,2016,0.4
+country/PAK,Pakistan,2016,0.4
+country/PAN,Panama,2016,6.8
+country/PER,Peru,2016,8.9
+country/PHL,Philippines,2016,5.3
+country/PLW,Palau,2016,5.3
+country/PNG,Papua New Guinea,2016,5.3
+country/POL,Poland,2016,12.8
+country/PRK,North Korea,2016,3.5
+country/PRT,Portugal,2016,6.8
+country/PRY,Paraguay,2016,7
+country/QAT,Qatar,2016,0.3
+country/ROU,Romania,2016,2.8
+country/RUS,Russia,2016,20.9
+country/RWA,Rwanda,2016,7
+country/SAU,Saudi Arabia,2016,0.3
+country/SDN,Sudan,2016,1.3
+country/SEN,Senegal,2016,0.7
+country/SGP,Singapore,2016,1.1
+country/SLB,Solomon Islands,2016,5.3
+country/SLE,Sierra Leone,2016,3.5
+country/SLV,El Salvador,2016,6.2
+country/SOM,Somalia,2016,0.4
+country/SRB,Serbia,2016,5.9
+country/STP,São Tomé and Príncipe,2016,6.4
+country/SUR,Suriname,2016,6.9
+country/SVK,Slovakia,2016,12.2
+country/SVN,Slovenia,2016,13.9
+country/SWE,Sweden,2016,11
+country/SWZ,Eswatini,2016,7.1
+country/SYC,Seychelles,2016,7.3
+country/SYR,Syria,2016,0.6
+country/TCD,Chad,2016,0.7
+country/TGO,Togo,2016,9.5
+country/THA,Thailand,2016,5.4
+country/TJK,Tajikistan,2016,0.9
+country/TKM,Turkmenistan,2016,5.9
+country/TLS,East Timor,2016,1.8
+country/TON,Tonga,2016,5.2
+country/TTO,Trinidad and Tobago,2016,6.7
+country/TUN,Tunisia,2016,0.6
+country/TUR,Turkey,2016,4.8
+country/TUV,Tuvalu,2016,5.3
+country/TZA,Tanzania,2016,6.8
+country/UGA,Uganda,2016,7.1
+country/UKR,Ukraine,2016,6
+country/URY,Uruguay,2016,6.4
+country/USA,United States,2016,13.9
+country/UZB,Uzbekistan,2016,5.9
+country/VCT,Saint Vincent and the Grenadines,2016,6.9
+country/VEN,Venezuela,2016,6.9
+country/VNM,Vietnam,2016,5.4
+country/VUT,Vanuatu,2016,5.2
+country/WSM,Samoa,2016,5.4
+country/YEM,Yemen,2016,0.4
+country/ZAF,South Africa,2016,7
+country/ZMB,Zambia,2016,5.5
+country/ZWE,Zimbabwe,2016,6.4
